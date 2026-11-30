@@ -568,3 +568,20 @@
   identical. This uses the existing installed Python/TeX runtimes, not a fresh
   dependency installation. API refreshes and model retraining were not run.
   Details: `results/evidence_20261020/clean_clone_verification.json`.
+
+## 2026-11-23 — Advisor review: second referee report
+
+- Advisor comment addressed: none. This entry records the advisor's second review; the
+  comments to address are now listed in `notes/advisor_feedback.md` (N1-N7, V1, V2, minor).
+- Files created: `notes/referee_report_2026-11-23/` (`referee_report_round2.pdf`,
+  `referee_report_round2.tex`, `revision_checklist.md`, and `audit_scripts/` with five
+  read-only scripts, a README, and their outputs in `output/`).
+- Files changed: `notes/advisor_feedback.md` (second-round comment list appended).
+- Sections changed: none. The manuscript, data, and result files were not modified.
+- Empirical numbers changed: none. The report contains diagnostic calculations (labelled as
+  such) that are not specifications of the paper; each is traceable to a script in
+  `audit_scripts/`.
+- Not verified: the manuscript PDF was not recompiled; the news sources added in round 2 were
+  not rechecked; the chronology facts and candidate-event list in the report come from web
+  sources that the author must recheck before citing.
+- Audited version: commit `eaae859`.

@@ -1,0 +1,53 @@
+OK  M8 déficit del corte (días-usuario)                            archivo=8145.2441 texto=8145
+OK  M8 área negativa hasta Sep 4                                   archivo=13526.2740 texto=13526
+OK  M8 área positiva hasta Sep 4                                   archivo=9893.4652 texto=9893
+OK  M8 déficit neto al Sep 4                                       archivo=3632.8088 texto=3633
+OK  M8 mínimo acumulado                                            archivo=13236.5674 texto=13237
+OK  M8 días post bajo el sintético                                 archivo=15.0000 texto=15
+OK  M1 base de seis días (commits ponderados)                      archivo=33787.4972 texto=33787.5
+OK  M1 base con igual duración                                     archivo=30038.2622 texto=30038.26
+OK  M1 caída frente a base de igual duración (%)                   archivo=96.3480 texto=96.35
+OK  M1 caída de la cohorte calendario (%)                          archivo=91.3222 texto=91.32
+OK  M1 rezago calendario, % de lo normal                           archivo=2.4536 texto=2.45
+OK  M1 rezago cohorte de inicio, % de lo normal                    archivo=2.5035 texto=2.5
+OK  Auditoría: pushes con automatización directa                   archivo=113.0000 texto=113
+OK  Auditoría: cuentas con automatización directa                  archivo=18.0000 texto=18
+OK  Auditoría: tasa residual original (%)                          archivo=0.2124 texto=0.212
+OK  Auditoría: tasa residual sin automatizados (%)                 archivo=0.1172 texto=0.117
+OK  Auditoría: autores con marcador de aprendizaje                 archivo=83.0000 texto=83
+OK  Auditoría: commits con marcador de aprendizaje                 archivo=384.0000 texto=384
+OK  Dominios: ATT mínimo entre los 8 con soporte                   archivo=-16.8390 texto=-16.84
+OK  Dominios: ATT máximo entre los 8 con soporte                   archivo=-11.3144 texto=-11.31
+OK  Dominios: cuentas en los 8 con soporte                         archivo=1822.0000 texto=1822
+OK  Dominios: contribución ponderada (pp)                          archivo=-2.5667 texto=-2.57
+OK  Dominios: % de elegibles con soporte                           archivo=17.7912 texto=17.8
+OK  Dominios: cuentas sin clasificar                               archivo=8078.0000 texto=8078
+
+Efecto relativo por dominio (%): {'Retail': -91.8, 'Transport': -96.8, 'Information': -90.4, 'Finance': -85.8, 'Professional services': -89.6, 'Education': -88.2, 'Health': -91.8, 'Arts and recreation': -94.7}
+rango relativo: -96.8 a -85.8; sin clasificar -85.8
+
+Sensibilidad a predictores (archivo):
+        specification  predictors  ATT_pp  counterfactual_pct  relative_pct  pre_RMSPE_pp  validation_RMSPE_pp
+    All 78 daily lags          78  -13.26               15.28        -86.77          3.26                 7.25
+Complete weekly means          11  -14.14               16.17        -87.50          3.46                 6.80
+   Last 28 daily lags          28  -14.70               16.72        -87.91          3.82                 7.52
+   Last 14 daily lags          14  -15.37               17.39        -88.38          4.25                 7.17
+        Weekday means           7  -12.00               14.02        -85.58          3.74                 6.40
+
+Cifras cruzadas: 24 coinciden, 0 no coinciden
+
+== Manuscrito
+resumen: 319 palabras, 25 cifras
+texto principal: 14370 palabras (fuente LaTeX) en 11 archivos
+texto principal: 12 tablas, 6 figuras; apéndice: 27 tablas, 28 figuras
+lenguaje de proceso en el texto principal: {'archived': 1, 'original': 22, 'retained': 8, 'older': 6, 'advisor': 8, 'unchanged': 6, 'preserved': 1, 'stored': 4, 'unresolved': 4, 'replication materials': 0, 'not interpreted': 4, 'does not establish': 2}
+  'three designs' en ['06_results']: §6 anuncia tres diseños con figura y tabla; el RDiT está en el apéndice
+  'Philippines alone' en ['08_robustness']: §8.1 compara con 'the Philippines alone', comparación que el texto no presenta
+  'temporal discontinuity analyses point' en ['10_conclusion']: la conclusión cita el RDiT como evidencia concordante
+  'more volatile than any donor' en ['05_empirical_strategy', '06_results']: 'más volátil que cualquier donante': ver SD diaria de Kenia
+
+SD diaria del preperíodo (donor_audit.csv), los tres mayores:
+Unnamed: 0  eligible_users  pre_mean_pct  pre_sd_pp  SC_weight
+     Kenya            3553     18.584872   3.698926   0.199334
+Bangladesh           10241     17.254550   3.595399   0.000000
+   Morocco            1651     15.801612   2.934374   0.000000

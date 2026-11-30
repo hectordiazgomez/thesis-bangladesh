@@ -1,0 +1,567 @@
+% Segundo informe de arbitraje (ronda 2) y verificación de replicación.
+% Compilar dentro de esta carpeta:  tectonic referee_report_round2.tex
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.4cm]{geometry}
+\usepackage{fontspec}
+\setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,
+  ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+\setmonofont{lmmono10-regular.otf}[Scale=0.92]
+\usepackage{unicode-math}
+\setmathfont{texgyretermes-math.otf}
+\usepackage[spanish,es-nodecimaldot,es-noshorthands,es-tabla,es-nolists,es-nosectiondot]{babel}
+\usepackage{booktabs,longtable,array,tabularx,xcolor,enumitem,caption}
+\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=black,urlcolor=blue!45!black]{hyperref}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt}
+\setlist{itemsep=2pt,topsep=3pt,parsep=0pt,leftmargin=1.5em}
+\captionsetup{font=small,labelfont=bf,justification=raggedright,singlelinecheck=false,skip=4pt}
+\renewcommand{\arraystretch}{1.12}
+\emergencystretch=2em
+
+\newcommand{\coment}[2]{\medskip\noindent\textbf{#1.\enspace #2}\par\nopagebreak}
+\newcommand{\pide}{\par\noindent\textbf{Qué se pide.}\enspace}
+\newcommand{\cod}[1]{\texttt{#1}}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+
+\begin{document}
+
+\begin{center}
+{\Large\bfseries Segundo informe de arbitraje}\\[4pt]
+{\large Qué falta para enviar el paper a una revista}\\[8pt]
+{\large \emph{Internet Shutdowns and Software Development: Evidence from Bangladesh}}\\[10pt]
+\begin{tabular}{@{}ll@{}}
+Autor del manuscrito: & Hector Alberto Diaz Gomez \\
+Revisión solicitada por: & Alexander Quispe (asesor) \\
+Versión revisada: & commit \cod{eaae859}, \path{paper/latex/main.tex} \\
+Informe anterior: & 7 de octubre de 2026, sobre el commit \cod{7346f22} \\
+Fecha: & 23 de noviembre de 2026 \\
+\end{tabular}
+\end{center}
+
+\smallskip
+{\small Este informe se elaboró con Claude Code ejecutando el repositorio en un clon limpio. Las cifras
+que no provienen del manuscrito salen de los scripts de \path{audit_scripts/}, con salidas en
+\path{audit_scripts/output/}. Los cálculos marcados como \emph{diagnóstico} son verificaciones de
+arbitraje; no son especificaciones nuevas del paper. Los identificadores N1 a N7 son nuevos; R y M
+remiten al primer informe.\par}
+
+\section{Resumen}
+
+\textbf{Veredicto.} La ronda 2 dejó el paper correcto y reproducible a partir de los datos
+almacenados. No lo dejó más publicable. Tal como está no pasaría una revista top-5, y ninguna
+robustez adicional sobre el mismo diseño lo cambia. Con otra pregunta y más de un evento puede
+aspirar a una revista top de campo.
+
+\textbf{Lo que quedó resuelto.} El error de muestra de los outcomes secundarios (R1). La definición
+del outcome primario, recuperada y validada contra 799,417 registros usuario-día (R2, en parte). El
+mecanismo en niveles y con la cohorte desde el corte total (M1). El segundo corte de agosto (R5). Las
+tablas y figuras corren en un clon limpio (R3). El trabajo de la ronda fue cuidadoso: ningún cambio se
+adoptó por dar resultados más fuertes y cada conflicto quedó registrado.
+
+\textbf{Lo que impide enviarlo.}
+\begin{enumerate}
+\item El resultado principal es casi mecánico, y el propio paper lo muestra ahora con más claridad
+(N1).
+\item La cifra de persistencia que el resumen destaca cambia de signo según la ventana de ajuste (N2).
+\item La muestra no se puede reconstruir: 1,571 exclusiones sin regla, 14 donantes sin criterio previo
+(N5).
+\item Es un solo evento, simultáneo con disturbios, con inferencia limitada a $1/15$ (N3, N4).
+\item El manuscrito creció a 94 páginas y se lee como una bitácora de auditoría (N7).
+\end{enumerate}
+
+\textbf{Cinco prioridades, en orden.}
+\begin{enumerate}
+\item Reconstruir la muestra desde GH Archive con reglas escritas y elegibilidad anterior a mayo (N5).
+\item Cambiar la pregunta: de «¿cayó la actividad?» a «¿el trabajo se perdió o se pospuso?» (N1, N2,
+N6).
+\item Poner al frente la secuencia de conectividad y disturbios, con fuentes (N3).
+\item Añadir más eventos (N4).
+\item Recortar y reescribir (N7).
+\end{enumerate}
+
+\textbf{Decisión del asesor.} La prioridad 1 cambia la muestra principal. El asesor la aprueba como
+cambio de diseño, no de resultado: se reporta la muestra anterior junto a la nueva y se adopta la
+nueva aunque el efecto sea menor. Las prioridades 1 y 4 necesitan consultas nuevas a GH Archive.
+
+\section{Verificación de la ronda 2}
+
+\subsection{Procedimiento}
+
+Cloné el repositorio en el commit \cod{eaae859}, creé un entorno de Python 3.12 instalando solo
+\path{requirements.txt} y ejecuté \path{scripts/check_clean_clone.py}. Comparé cada tabla, cada CSV de
+resultados y cada figura regenerados con los versionados. Crucé 24 cifras nuevas del texto con sus
+archivos de resultados. No recompilé el PDF ni verifiqué de nuevo las fuentes periodísticas añadidas
+en la ronda 2.
+
+\subsection{Estado}
+
+\begin{table}[h]
+\small
+\begin{tabularx}{\textwidth}{@{}L{4.6cm}L{3.4cm}Y@{}}
+\toprule
+Componente & Resultado & Detalle \\
+\midrule
+Scripts de análisis (43) & 34 pasan & 7 fallan por dependencias no declaradas (V1); 2 son procesos externos que solo se prueban con \cod{--help} \\
+Tablas LaTeX (36) & 36 idénticas & Byte a byte \\
+CSV de resultados (139) & 133 idénticos & 6 difieren en menos de $10^{-8}$ (tablas secundarias; ruido del optimizador) \\
+Figuras (15) & 15 idénticas & Píxel a píxel a 150 ppp; mismo texto \\
+Cifras nuevas del texto (24) & 24 coinciden & Persistencia, mecanismo en niveles, auditoría de automatización, dominios \\
+Resultado principal & Sin cambio & $-13.256$ pp ($-86.8$\%), mismos pesos \\
+Datos crudos a resultados & No reproducible & Ver N5 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Hallazgos de verificación}
+
+\coment{V1}{Dependencias sin declarar}
+Siete scripts de \path{analysis/advisor_20261019/} y \path{analysis/evidence_20261020/} fallan con
+\cod{ModuleNotFoundError}: seis por \cod{requests} y uno por \cod{google.cloud}. Son los que
+descargan datos. El script de verificación los registra como «blocked\_or\_failed», lo que oculta
+que el motivo es un paquete ausente.
+\pide Declarar esas dependencias en un archivo de requisitos y separar en el informe de verificación
+«falla por red o credenciales» de «falla por paquete ausente».
+
+\coment{V2}{Inconsistencias que quedaron en el texto}
+\begin{itemize}
+\item La sección 6 anuncia «three designs» con figura y tabla en las subsecciones siguientes; el RDiT
+está en el apéndice.
+\item La sección 8.1 dice que el control sintético mejora el ajuste «relative to using the Philippines
+alone», una comparación que el texto ya no presenta.
+\item La conclusión cita «temporal discontinuity analyses» como evidencia que apunta en la misma
+dirección; la grilla del RDiT va de $-4.45$ a $-19.52$ pp y el corte está en el día equivocado.
+\item Las secciones 5.2 y 6.2 dicen que el preperíodo de Bangladesh es «more volatile than any
+donor's». Vale para los coeficientes semanales del estudio de eventos. En la serie diaria la
+desviación estándar de Kenia (3.70 pp) supera a la de Bangladesh (3.60 pp), según la Tabla A1 del
+propio manuscrito.
+\item La sección 8.3 del texto principal discute el análisis sectorial que ya pasó al apéndice.
+\end{itemize}
+
+\subsection{Comentarios del primer informe}
+
+\begin{table}[h]
+\small
+\begin{tabularx}{\textwidth}{@{}L{1.5cm}L{3.2cm}Y@{}}
+\toprule
+ID & Estado & Lo que falta \\
+\midrule
+R1, R3, R5 & Resuelto & Nada \\
+M1, M5, M8 & Resuelto & M8 depende de la ventana de ajuste (N2); M1 no tiene grupo de control (N6) \\
+R2 & Parcial & Regla de bots y de las 1,571 exclusiones: no recuperable (N5) \\
+R6 & Parcial & Falta el código original de varias etapas; se resuelve reconstruyendo (N5) \\
+M2 & Diagnosticado & No adoptado: la elegibilidad sigue solapada con la estimación (N5) \\
+M4 & Diagnosticado & No adoptado: mismos 14 donantes, misma inferencia (N4, N5) \\
+M3 & Diagnosticado & Cronología y serie horaria existen; no están en el argumento del paper (N3) \\
+M6 & Sin decidir & El RDiT sigue en la Tabla 3 del texto principal (N7) \\
+M7 & Empeoró & Se añadió un segundo análisis sectorial en vez de retirar el primero (N7) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Evaluación para una revista}
+
+Un árbitro de una revista general resumiría el paper así: cuando se corta Internet, casi nadie publica
+en GitHub. Lo aceptaría como cierto y preguntaría qué se aprende. Hoy el manuscrito no responde,
+porque dedica su extensión a defender ese resultado desde once ángulos en lugar de usarlo como punto
+de partida.
+
+El paper tiene, dispersos, los elementos de una pregunta mejor. Git separa el momento en que se
+escribe el código del momento en que se publica. Eso permite preguntar si el trabajo se detuvo o solo
+se dejó de ver, y cuánto se recuperó después. Es la versión para trabajo digital de la pregunta de
+Allcott, Collard-Wexler y O'Connell (2016) sobre cortes de electricidad: cuánto del insumo
+interrumpido se puede almacenar. La respuesta preliminar del manuscrito es interesante y poco obvia:
+los commits con fecha de autoría durante el corte caen 96\% y lo publicado con retraso equivale a
+2.5\% del volumen normal. Es decir, sin conexión casi no se escribió código que luego se publicara,
+aunque escribirlo no requiere conexión.
+
+Esa es la contribución. Para sostenerla faltan un grupo de control en la serie por fecha de autoría,
+una medida de persistencia robusta y una separación creíble entre el corte y los disturbios.
+
+\section{Comentarios mayores}
+
+\coment{N1}{El resultado principal es mecánico y el paper ya lo demuestra}
+Tres resultados nuevos de la ronda 2 apuntan en la misma dirección.
+\begin{itemize}
+\item Del 19 al 22 de julio la tasa observada es 0.212\%, frente a 14.687\% del sintético: una caída
+de 98.6\%.
+\item De los 180 pushes de esos días, 113 tienen evidencia directa de automatización. Sin ellos la
+tasa es 0.117\%.
+\item Los ocho dominios con soporte caen entre $-11.31$ y $-16.84$ pp, que en términos relativos es
+entre $-85.8$\% y $-96.8$\%. No hay heterogeneidad que explicar.
+\end{itemize}
+El efecto sobre la actividad humana publicada es, en la práctica, $-100$\%. Un efecto de $-100$\% en
+una variable que requiere el insumo retirado no es un hallazgo. Tampoco puede variar entre grupos,
+por lo que todo análisis de heterogeneidad dentro de la ventana del corte está condenado a mostrar
+uniformidad.
+\pide Tratar la caída durante el corte como primera etapa: una sección corta que establece el choque.
+Llevar el peso del paper a tres resultados que no son mecánicos: (i) la creación de código por fecha
+de autoría, (ii) la recuperación y la persistencia, (iii) la heterogeneidad en la recuperación, no en
+la caída.
+
+\coment{N2}{La persistencia cambia de signo con la ventana de ajuste}
+El resumen afirma que el déficit de 8,145 días-usuario «is only partly offset by September 4», con un
+déficit neto de 3,633. Repetí ese cálculo con las cuatro ventanas de ajuste que el manuscrito ya usa
+para el ATT (diagnóstico; misma función, mismos donantes, misma cohorte).
+
+\begin{table}[h]
+\small
+\centering
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Ventana de ajuste & ATT (pp) & Déficit del corte & Neto al 4 de sept. & Compensado \\
+\midrule
+1 may.–17 jul. (manuscrito) & $-13.26$ & $-8{,}145$ & $-3{,}633$ & 55\% \\
+1 may.–30 jun. & $-11.32$ & $-6{,}954$ & $+4{,}494$ & 165\% \\
+20 jun.–17 jul. & $-14.70$ & $-9{,}035$ & $-6{,}885$ & 24\% \\
+1 jul.–17 jul. & $-15.57$ & $-9{,}569$ & $-10{,}241$ & $-7$\% \\
+\bottomrule
+\end{tabular}
+\caption*{\footnotesize Días-usuario activos, cohorte de 10,241 cuentas. «Compensado» es el saldo del
+24 de julio al 4 de septiembre como porcentaje del déficit del corte. Fuente:
+\path{04_persistence_fit_window.py}.}
+\end{table}
+
+Según la ventana, el trabajo perdido se recuperó con creces, se recuperó a medias o no se recuperó
+nada. El ATT del corte es estable porque la caída es enorme frente al error de ajuste. La
+persistencia no lo es, porque acumula durante 43 días una brecha del mismo tamaño que ese error: el
+error fuera de muestra del 1 al 17 de julio está entre 6.40 y 7.52 pp. El origen es el quiebre del 2
+de julio (M2), que sigue sin resolverse.
+\pide Retirar del resumen y de la conclusión las cifras de 3,633 y de compensación parcial mientras
+dependan de la ventana. Resolver N5 primero. Después, reportar la persistencia con la tabla completa
+de ventanas y con una medida que no dependa del sintético, como la comparación de cada usuario consigo
+mismo en una cohorte fijada antes de mayo.
+
+\coment{N3}{El mejor argumento de identificación está disperso en notas de figuras}
+La amenaza principal es que los disturbios, y no el corte, expliquen la caída. El repositorio ya
+contiene la evidencia para responder, pero el manuscrito la reparte entre la nota de la Figura 1, un
+párrafo de la sección 8.4 y un archivo de diagnóstico. Ordenada por fases, con los pesos originales:
+
+\begin{table}[h]
+\small
+\centering
+\begin{tabular}{@{}L{7.2cm}rrrr@{}}
+\toprule
+Fase & Días & Bangladesh & Sintético & BD/sintético \\
+\midrule
+1 may.–30 jun.: preperíodo antes del quiebre & 61 & 15.89\% & 15.80\% & 101\% \\
+1–13 jul.: preperíodo tras el quiebre & 13 & 22.60\% & 17.75\% & 127\% \\
+14–17 jul.: choques, sin corte total & 4 & 20.69\% & 15.95\% & 130\% \\
+19–22 jul.: corte total & 4 & 0.21\% & 14.69\% & 1\% \\
+24–27 jul.: banda fija parcial, sin móvil & 4 & 10.13\% & 15.11\% & 67\% \\
+28 jul.–3 ago.: vuelve el móvil & 7 & 13.22\% & 14.02\% & 94\% \\
+4–5 ago.: segundo corte & 2 & 7.14\% & 12.31\% & 58\% \\
+6–12 ago. & 7 & 12.45\% & 13.20\% & 94\% \\
+13 ago.–4 sept. & 23 & 16.19\% & 12.49\% & 130\% \\
+\bottomrule
+\end{tabular}
+\caption*{\footnotesize Tasa diaria media de usuarios activos. Fuente:
+\path{02_connectivity_phases.py}, sobre
+\path{results/synthetic_control/reproduced/sc_daily_path_full.csv}.}
+\end{table}
+
+Tres hechos sostienen la lectura de conectividad. Durante los choques del 14 al 17 de julio, antes del
+corte total, la actividad no cae: se mantiene en el nivel elevado de julio. El quiebre horario del 18
+de julio, de 130 a 2.4 usuarios activos por hora en ventanas de 12 horas, es anterior al toque de
+queda nacional. Y la actividad vuelve por etapas con cada red, mientras las restricciones seguían
+vigentes. En el segundo corte de agosto la actividad vuelve a caer: el 5 de agosto Bangladesh marca
+4.93\% frente a 13.89\% del sintético.
+
+El toque de queda nacional empezó unas 27 horas después del corte total y siguió vigente, con
+pausas, cuando volvió la banda fija (sección~\ref{sec:fuentes}). Entre el 24 y el 27 de julio, con
+toque de queda y sin red móvil, la actividad ya estaba en 67\% del sintético.
+
+Hay dos reservas que el texto debe decir. La primera: el corte de banda ancha del 5 de agosto duró
+unas tres horas, de modo que la caída de ese día no es una réplica limpia del experimento de julio
+(sección~\ref{sec:fuentes}). La segunda:
+el 94\% de fines de julio se mide contra un sintético que ya estaba 27\% por debajo de Bangladesh
+antes del corte; contra el nivel de julio la recuperación es de alrededor de 60\%. Es el mismo
+problema de N2.
+\pide Convertir esta secuencia en la figura principal de identificación: serie horaria o diaria con
+las fechas de cada red y de cada medida de orden público marcadas, todas con fuente. Para las fechas
+del toque de queda, ver la sección~\ref{sec:fuentes}.
+
+\coment{N4}{Un solo evento no alcanza; GH Archive tiene muchos}
+Con un país tratado la inferencia no baja de $1/15$ y la validez externa es nula. GH Archive cubre
+todo el mundo, de modo que el mismo procedimiento se puede aplicar a otros cortes. Bangladesh pasaría
+a ser el caso estudiado en profundidad dentro de un diseño con varios eventos. No encontré ningún
+paper que use GitHub para estudiar cortes de Internet (seis búsquedas web; no es una revisión
+sistemática). Lo más cercano es Hu et al.\ (2023), ya citado, y Fan et al.\ (2024) sobre sanciones.
+
+La Tabla siguiente lista candidatos documentados. Cada fila proviene de una página abierta durante
+esta revisión; las horas y duraciones deben comprobarse contra la fuente antes de citarlas.
+
+{\small
+\begin{longtable}{@{}L{3.0cm}L{3.3cm}L{5.5cm}L{2.6cm}@{}}
+\toprule
+País & Fechas & Alcance y causa declarada & Fuente \\
+\midrule
+\endhead
+\multicolumn{4}{@{}l}{\emph{A. Cortes ordenados, de varios días y casi totales (comparables a Bangladesh)}} \\
+Irán & 16–21 nov.\ 2019 & Todas las redes, conectividad de 4–7\%; protestas & NetBlocks \\
+Etiopía & 30 jun.–23 jul.\ 2020 & Móvil y fija; disturbios & NetBlocks \\
+Uganda & 13–18 ene.\ 2021 & Todos los proveedores; elección & NetBlocks \\
+Kazajistán & 5–11 ene.\ 2022 & Tráfico cercano a cero, con restauraciones breves; protestas & CF 2022-T1 \\
+Gabón & 26–30 ago.\ 2023 & Nacional, tráfico en cero; elección & CF 2023-T3 \\
+\addlinespace
+\multicolumn{4}{@{}l}{\emph{B. Pérdida de conectividad sin disturbios}} \\
+Venezuela & Desde 7 mar.\ 2019 & Colapso de la red eléctrica; conectividad cerca de 2\% & NetBlocks \\
+Yemen & 20–24 ene.\ 2022 & Daño a infraestructura de telecomunicaciones; tráfico cercano a cero & CF 2022-T1 \\
+Pakistán & 23–24 ene.\ 2023 & Falla de la red eléctrica, unas 20 horas; caída de hasta 50\% & CF 2023-T1 \\
+Cuba & 18–22 oct.\ 2024 & Colapso de la red eléctrica; caída de más de la mitad & CF 2024-T4 \\
+Venezuela & 30 ago.\ 2024 & Apagón nacional, unas 19 horas; caída de 82\% & CF 2024-T3 \\
+\addlinespace
+\multicolumn{4}{@{}l}{\emph{C. Cortes por exámenes: pocas horas, programados (requieren datos horarios)}} \\
+Siria & Mayo–junio y julio–agosto de 2024; junio de 2023 & Nacional y completo, unas 3 horas por la mañana & CF exámenes; CF 2024-T3 \\
+Irak (sin Kurdistán) & Junio–septiembre de 2023; junio–septiembre de 2024 & Varias redes, 2 a 4 horas por la mañana; caída de hasta 87\% & CF 2023-T2, T3; CF 2024-T2, T3 \\
+\addlinespace
+\multicolumn{4}{@{}l}{\emph{D. Cortes solo de red móvil (otro tratamiento: la banda fija sigue activa)}} \\
+Pakistán & 9–12 may.\ 2023; 8 feb.\ 2024 & Móvil nacional; protestas; día de elección & CF 2023-T2; CF 2024-T1 \\
+Senegal & Junio y julio–agosto de 2023; febrero de 2024 & Móvil; protestas & CF 2023-T2, T3; CF 2024-T1 \\
+Mauritania & 2–24 jul.\ 2024 & Móvil; protestas postelectorales & ISOC Pulse \\
+\bottomrule
+\end{longtable}
+}
+
+Tres observaciones sobre la lista. Los grupos A y B permiten el contraste que este paper no puede
+hacer solo: el mismo choque de conectividad con y sin disturbios. El grupo C es corto y matutino, por
+lo que casi no se verá en datos diarios; sirve como prueba horaria. Varias economías pequeñas con
+cortes largos (Tonga, Palaos, Vanuatu) quedaron fuera porque probablemente no tienen suficientes
+cuentas. Pakistán, que pesa 47.6\% en el sintético actual, aparece tres veces en la lista: ninguna de
+esas fechas cae en la ventana de estimación, pero confirma que el grupo de donantes necesita una regla
+de conectividad (N5).
+\pide Fijar por escrito, antes de mirar resultados, la regla de inclusión de eventos (duración mínima,
+alcance, tamaño mínimo de la cohorte). Construir la cohorte de cada país con el script de N5. Estimar
+un diseño apilado y reportar por separado los cortes con y sin disturbios. Si el tiempo no alcanza
+para todos, empezar por Irán 2019, Kazajistán 2022 y Venezuela 2019.
+
+
+\coment{N5}{La muestra no se puede reconstruir}
+Es el único punto que por sí solo produce un rechazo editorial. El manuscrito declara, con honestidad,
+que:
+\begin{itemize}
+\item 1,571 cuentas se excluyeron por una regla de automatización cuyos umbrales «remain unknown»;
+\item los 14 países donantes son los que el proyecto original tenía disponibles, sin criterio previo;
+\item la grilla archivada del RDiT tiene procedencia «unresolved»;
+\item la muestra del RDiT difiere de la principal en 174 y 86 cuentas.
+\end{itemize}
+Un editor de datos no acepta una muestra cuyas reglas se perdieron. Además, la elegibilidad se define
+con actividad del 1 de mayo al 17 de julio, la misma ventana en que se estiman los pesos, y esa
+ventana contiene el quiebre de julio. La ronda 2 lo diagnosticó: con elegibilidad fijada en mayo la
+cohorte baja de 10,241 a 5,140 cuentas y el efecto es $-16.01$ pp, frente a $-13.32$ en la muestra
+original con el mismo ajuste desde junio. El resultado no es frágil. La muestra sí lo es.
+\pide Reconstruir todo desde GH Archive con un único script versionado:
+\begin{enumerate}
+\item Elegibilidad en una ventana anterior a la estimación: actividad de enero a abril de 2024,
+estimación desde mayo.
+\item Regla de automatización escrita, con umbrales, y aplicada también a los donantes. La auditoría de
+la ronda 2 da los criterios: identidad del autor y del committer, mensajes y archivos cambiados.
+\item Grupo de donantes por regla previa: todos los países con al menos 1,000 cuentas elegibles y sin
+corte nacional documentado en el período. La regla propuesta en
+\path{notes/advisor_decisions_round2.md} sirve.
+\item Una sola muestra para todos los diseños.
+\item Reportar la muestra anterior y la nueva lado a lado, una vez.
+\end{enumerate}
+Con más donantes, el rango exacto deja de estar acotado en $1/15$. La inferencia conformal queda como
+complemento una vez que el preperíodo no tenga quiebre: hoy la autocorrelación de los residuos es
+0.674 y el propio autor advierte que no está calibrada.
+
+\coment{N6}{La serie por fecha de autoría no tiene control y su base es corta}
+El resultado más interesante del paper, la caída de 96\% en commits por fecha de autoría, es un
+antes-después dentro de Bangladesh.
+\begin{itemize}
+\item La serie empieza el 1 de julio. Las seis ventanas de referencia van del 1 al 12 de julio y se
+solapan: es una sola quincena, la de actividad anómala.
+\item Antes del 18 de julio se consultaron metadatos para 17,000 de 134,479 commits (12.64\%) y la
+serie se repondera. El nivel diario reponderado tiene un coeficiente de variación de 0.28 y un máximo
+de 10,382 el 2 de julio, frente a una media de 5,503.
+\item No hay serie equivalente para ningún donante.
+\end{itemize}
+Una comprobación favorable: tras la restauración (28 de julio a 3 de agosto) los commits por fecha de
+autoría están en 53.5\% del nivel del 1 al 17 de julio y la tasa de usuarios activos en 59.7\%. Las
+dos medidas cuentan la misma historia, lo que sugiere que la reponderación no distorsiona el nivel.
+\pide Consultar los metadatos de los 117,479 commits previos que faltan, para no reponderar. Extender
+la serie a mayo y junio. Construir la misma serie para los donantes con peso positivo y estimar el
+efecto sobre commits por fecha de autoría con el mismo control sintético. Ese es el resultado que
+debe ir en el resumen.
+
+\coment{N7}{El manuscrito creció en la dirección contraria}
+\begin{itemize}
+\item El PDF tiene 94 páginas: 44 de texto y referencias, 50 de apéndice. El texto principal tiene 12
+tablas y 6 figuras; el apéndice, 27 tablas y 28 figuras, de las cuales más de 20 páginas son un atlas por
+país.
+\item El resumen tiene 319 palabras y 25 cifras.
+\item El texto usa vocabulario del proceso de revisión. En las secciones principales «original»
+aparece 22 veces, «retained» 8, «unchanged» 6, «unresolved» 4; hay expresiones como «archived
+preferred specification» y «the older Bangladesh recovery analysis», y etiquetas de tablas con el
+prefijo \cod{advisor}.
+\item Casi cada párrafo de resultados termina con una reserva. Un lector no distingue las tres
+reservas que importan de las treinta que no.
+\end{itemize}
+El origen es comprensible: el primer informe pidió conservar todo lo anterior junto a lo nuevo. Eso
+vale para la bitácora y para el paquete de replicación, no para el paper.
+\pide
+\begin{enumerate}
+\item \textbf{RDiT:} eliminarlo del paper. Sale de la Tabla 3, de la conclusión y del apéndice.
+\item \textbf{SDID:} una nota al pie.
+\item \textbf{Recuperación sectorial dentro de Bangladesh:} eliminarla. Asigna sector a 32,491 de 168,875
+repositorios con un clasificador cuya ficha advierte que la mitad de lo que etiqueta con confianza no pertenece a
+ningún sector, y no tiene control.
+\item \textbf{Controles sintéticos por dominio:} una frase («el efecto es uniforme entre dominios») y
+una tabla de apéndice.
+\item \textbf{Atlas por país:} al paquete de replicación.
+\item \textbf{Auditoría de automatización:} un párrafo en el texto y una tabla en el apéndice. Para
+que cuente como evidencia, una persona debe codificar de forma independiente una muestra y reportar
+la concordancia; hoy el texto la describe como revisión asistida por IA sin validar.
+\item \textbf{Resumen:} 150 palabras como máximo y tres cifras.
+\item \textbf{Reservas:} una sola sección de limitaciones. En resultados, solo la reserva que cambia
+la lectura de la cifra.
+\item \textbf{Vocabulario:} quitar toda referencia a versiones anteriores, archivos y rondas.
+\end{enumerate}
+Meta: 30 a 35 páginas de texto, 5 tablas y 5 figuras, y un apéndice en línea.
+
+\section{Comentarios menores}
+
+\begin{enumerate}
+\item Corregir las cinco inconsistencias de V2.
+\item La Tabla 1 del manuscrito no incluye el toque de queda ni el segundo corte de agosto. Deben
+estar, con fuente.
+\item La sección 2.1 dice que el diseño se apoya en comparaciones «within-Bangladesh». Tras los
+recortes de N7 ya no habrá ninguna en el texto principal.
+\item La introducción enumera cuatro contribuciones y luego «several complementary designs». Con la
+nueva pregunta deben ser tres, en el orden de N1.
+\item Los rangos de la Figura 4 del manuscrito (dominios) son estimaciones al excluir un donante. El
+texto lo aclara, pero el lector los leerá como intervalos. Si la figura sobrevive, usar puntos.
+\item El párrafo sobre empresas que enviaron desarrolladores al extranjero (sección 7.4) se apoya en
+una sola nota de prensa. Es una hipótesis sobre la actividad residual; debe presentarse como tal o
+salir.
+\item La sección 3 cita a Aceto y Pescapé y a Schachenhofer et al.\ sin que aporten al argumento.
+\end{enumerate}
+
+\section{Estructura propuesta y revistas}
+
+\begin{table}[h]
+\small
+\begin{tabularx}{\textwidth}{@{}L{0.5cm}L{4.4cm}Yr@{}}
+\toprule
+ & Sección & Contenido & Págs. \\
+\midrule
+1 & Introducción & Pregunta: ¿se pierde o se pospone el trabajo digital sin conexión? Tres resultados & 4 \\
+2 & Contexto y datos & Cronología con fuentes; Git separa autoría y publicación; muestra reconstruida & 6 \\
+3 & El choque & Caída durante el corte, serie horaria, fases de restauración (N1, N3) & 5 \\
+4 & ¿Se siguió escribiendo código? & Commits por fecha de autoría con control; rezago en niveles (N6) & 6 \\
+5 & Recuperación y persistencia & Déficit acumulado; cohorte propia; heterogeneidad en la recuperación (N2) & 5 \\
+6 & Otros cortes & Diseño apilado; cortes sin disturbios (N4) & 5 \\
+7 & Limitaciones y conclusión & Público frente a privado; ubicación; disturbios & 3 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\textbf{Revistas.} Con N1, N2, N3, N5, N6 y N7, y un solo país: \emph{Journal of Development
+Economics}, \emph{Journal of Economic Behavior \& Organization}, \emph{Research Policy} o
+\emph{Information Economics and Policy}. Con N4 además: \emph{AEJ: Applied Economics}, \emph{Journal
+of Public Economics}, \emph{Review of Economics and Statistics} o \emph{Management Science}. Una
+revista top-5 es improbable en cualquier escenario; lo digo para fijar la expectativa, no para
+desalentar el trabajo.
+
+\section{Hechos verificados para la cronología}
+\label{sec:fuentes}
+
+Durante esta revisión se abrieron las fuentes siguientes. Hector debe releerlas antes de citarlas.
+
+\begin{itemize}
+\item \textbf{Toque de queda.} Empezó a las 00:00 del sábado 20 de julio, hora local (18:00 UTC del
+19), con despliegue del ejército: unas 27 horas después del corte total. Tuvo pausas de 2, 3 y 4
+horas los días siguientes y de 7 horas el 24 y 25 de julio en Daca y tres distritos cercanos; oficinas
+y bancos reabrieron con horario reducido el 24. Fuentes:
+\url{https://www.aljazeera.com/news/2024/7/19/bangladesh-imposes-curfew-deploys-army-as-job-quota-protests-continue},
+\url{https://en.prothomalo.com/bangladesh/g3ez1qdw2q},
+\url{https://www.voanews.com/a/bangladesh-factories-banks-reopen-as-curfew-is-eased-after-protests-taper-off-/7710981.html}.
+La fecha de levantamiento total no quedó verificada: \cod{[CITATION NEEDED]}.
+\item \textbf{Segundo corte.} El 4 de agosto se suspendió la red móvil hacia el mediodía local. El 5
+de agosto la banda ancha se cortó hacia las 10:30 y volvió hacia las 13:30; la móvil volvió hacia las
+14:00. Fuentes: \url{https://blog.cloudflare.com/q3-2024-internet-disruption-summary/} y
+\url{https://ooni.org/post/2025-bangladesh-report/}.
+\item \textbf{Horas del corte de julio.} El informe de OONI y Digitally Right sitúa el corte de banda
+ancha hacia las 20:30 locales del 18 de julio y la restauración limitada hacia las 21:00 locales del
+23, es decir, las 15:00 UTC; Cloudflare da las 12:00 o 13:00 UTC. El manuscrito ya registra la
+discrepancia entre las dos publicaciones de Cloudflare; falta esta tercera.
+\item \textbf{GitHub Innovation Graph.} Asigna la actividad por dirección IP, no por la ubicación del
+perfil, y publica datos trimestrales. Bangladesh tiene 1,248,660 pushes en 2024-T2 y 1,573,666 en
+2024-T3. Es demasiado agregado para ver seis días, pero da una medida de ubicación independiente del
+perfil para discutir el error de localización. No quedó verificado si incluye repositorios privados.
+Fuente: \url{https://github.com/github/innovationgraph/blob/main/docs/datasheet.md}.
+\end{itemize}
+
+\textbf{Consecuencia para N3.} El corte de banda ancha del 5 de agosto duró unas tres horas. La tasa
+diaria de ese día, 4.93\% frente a 13.89\% del sintético, no puede explicarse solo por ese corte. El 5
+de agosto no es entonces una réplica del experimento de julio, y el texto no debe presentarlo así sin
+documentar qué más ocurrió ese día: \cod{[CITATION NEEDED]}.
+
+\textbf{Fuentes de la Tabla de eventos.} CF son los resúmenes trimestrales de Cloudflare, con la
+forma \url{https://blog.cloudflare.com/q3-2024-internet-disruption-summary/} (cambiando trimestre y
+año); «CF exámenes» es
+\url{https://blog.cloudflare.com/syria-iraq-algeria-exam-internet-shutdown/}. NetBlocks:
+\url{https://netblocks.org/reports/internet-disrupted-in-iran-amid-fuel-protests-in-multiple-cities-pA25L18b},
+\url{https://netblocks.org/reports/internet-cut-in-ethiopia-amid-unrest-following-killing-of-singer-pA25Z28b},
+\url{https://netblocks.org/reports/social-media-and-messaging-platforms-restricted-in-uganda-ahead-of-general-election-XB7aaO87},
+\url{https://netblocks.org/reports/venezuela-knocked-offline-amid-nationwide-power-outage-PW801YAK}.
+ISOC Pulse: \url{https://pulse.internetsociety.org/en/shutdowns/internet-suspended-in-mauritania-2-july-2024/}.
+Fan et al.\ (2024): \url{https://arxiv.org/abs/2404.05489}.
+
+
+\section{Plan de trabajo}
+
+Prioridad 1: bloquea el envío. Prioridad 2: define a qué revista se puede enviar. Prioridad 3:
+redacción.
+
+{\small\renewcommand{\arraystretch}{1.35}
+\begin{longtable}{@{}L{0.9cm}L{6.1cm}L{4.3cm}L{2.2cm}c@{}}
+\toprule
+ID & Qué hacer & Dónde & ¿Datos nuevos? & Prior. \\
+\midrule
+\endhead
+N5 & Reconstruir la muestra con reglas escritas: elegibilidad de enero a abril, regla de automatización, donantes por regla & Script único nuevo; sección 4; todas las tablas & Sí, GH Archive & 1 \\
+N2 & Retirar las cifras de persistencia del resumen y la conclusión; reportar la tabla por ventana de ajuste & Resumen; secciones 6.1, 9 y 10 & No & 1 \\
+N6 & Metadatos completos del preperíodo; serie por fecha de autoría desde mayo y para donantes; control sintético de esa serie & Sección 7; \path{analysis/round2/m1_levels.py} & Sí, API de GitHub & 1 \\
+N3 & Figura de fases de conectividad con fuentes; serie horaria del outcome primario & Sección nueva 3; Tabla 1 & Sí, horario & 2 \\
+N1 & Reordenar el paper alrededor de la nueva pregunta & Resumen; introducción; estructura & No & 2 \\
+N4 & Lista de eventos por regla; diseño apilado; contraste con y sin disturbios & Sección nueva 6 & Sí, GH Archive & 2 \\
+N7 & Eliminar RDiT, recuperación sectorial y atlas; reducir dominios y auditoría; resumen de 150 palabras & Todo el manuscrito & No & 3 \\
+V1 & Declarar \cod{requests} y el cliente de BigQuery; distinguir tipos de falla & \path{requirements*.txt}; \path{scripts/check_clean_clone.py} & No & 3 \\
+V2 & Corregir cinco inconsistencias & Secciones 5.2, 6, 6.2, 8.1, 8.3 y 10 & No & 3 \\
+Men. & Comentarios menores 1 a 7 & Varios & No & 3 \\
+\bottomrule
+\end{longtable}
+}
+
+\textbf{Orden sugerido.} N5 primero, porque todo lo demás se recalcula sobre la muestra nueva. N2 y
+N7 se pueden hacer en paralelo: no requieren datos. N6 y N3 después de N5. N4 al final; decide la
+revista pero no bloquea un primer envío.
+
+\appendix
+\section{Scripts de auditoría}
+
+Están en \path{audit_scripts/} y solo leen el repositorio. Requisitos: los de
+\path{requirements.txt} del repositorio.
+
+\begin{table}[h]
+\small
+\begin{tabularx}{\textwidth}{@{}L{6.0cm}Y@{}}
+\toprule
+Script & Qué verifica \\
+\midrule
+\path{01_regenerated_vs_versioned.py} & Tablas y CSV regenerados en un clon limpio frente a los versionados (sección 2) \\
+\path{02_connectivity_phases.py} & Brecha Bangladesh–sintético por fase de conectividad; ventanas horarias (N3) \\
+\path{03_author_levels.py} & Niveles de commits por fecha de autoría antes y después; variabilidad de la serie reponderada (N6) \\
+\path{04_persistence_fit_window.py} & Déficit acumulado con cuatro ventanas de ajuste (N2) \\
+\path{05_text_and_manuscript_checks.py} & 24 cifras del texto frente a archivos; extensión y vocabulario del manuscrito (V2, N1, N7) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Las figuras se compararon con \path{../referee_report_2026-10-07/audit_scripts/09_compare_figures.py}.
+
+\end{document}
