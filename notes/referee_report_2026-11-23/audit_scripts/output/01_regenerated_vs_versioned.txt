@@ -1,0 +1,11 @@
+== Tablas LaTeX (paper/latex/tables)
+tablas: 36  idénticas byte a byte: 36  distintas: []
+
+== CSV de resultados (results/**): diferencia numérica máxima
+CSV comparados: 139  idénticos byte a byte: 133  con diferencias: 6
+   results/final/table_secondary_SC_weights_eligible.csv max|dif|=9.53e-09 texto_igual=True
+   results/final/table_secondary_archived_vs_eligible.csv max|dif|=9.87e-10 texto_igual=True
+   results/final/table_secondary_fixed_SC_eligible.csv max|dif|=4.26e-14 texto_igual=True
+   results/final/table_secondary_placebo_summary_eligible.csv max|dif|=6.21e-11 texto_igual=True
+   results/final/table_secondary_placebos_all_eligible.csv max|dif|=7.80e-10 texto_igual=True
+   results/final/table_secondary_specific_SC_eligible.csv max|dif|=6.21e-11 texto_igual=True

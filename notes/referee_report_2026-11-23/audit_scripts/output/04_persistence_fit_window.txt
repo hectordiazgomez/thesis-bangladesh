@@ -1,0 +1,7 @@
+       ajuste  ATT pp  déficit corte  saldo Jul 24-Sep 4  neto al Sep 4  mínimo acumulado fecha mínimo  días post bajo sintético  % del déficit del corte compensado
+05-01 a 07-17  -13.26       -8145.24             4512.44       -3632.81         -13236.57   2024-08-09                        15                               55.40
+05-01 a 06-30  -11.32       -6954.11            11447.74        4493.63          -8971.81   2024-08-08                         8                              164.62
+06-20 a 07-17  -14.70       -9034.81             2149.32       -6885.49         -15436.81   2024-08-09                        15                               23.79
+07-01 a 07-17  -15.57       -9569.09             -672.36      -10241.45         -17195.93   2024-08-09                        16                               -7.03
+
+Referencia del manuscrito (ajuste 05-01 a 07-17): déficit del corte 8,145; neto al 4 de septiembre 3,633.
