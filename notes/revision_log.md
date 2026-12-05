@@ -589,3 +589,24 @@ The current-manuscript link now resolves to the December LaTeX source and PDF.
 The October manuscript remains linked for replication of the previous design.
 The dependency list and clean-clone check include the packages and failure
 classifications requested in the second referee report.
+
+## 2026-12-05 — Sri Lanka screens, author-date fit and Figure 5
+
+Aligned the four public CSV entries for Sri Lanka with the May 18, 2024
+IODA BGP alert at 19:00 UTC, which lasted 30 minutes, and recorded that no
+qualifying national STOP entry matched. The correction concerns the
+documentation. The sample-activity README records the checksum of the
+corrected donor screen alongside the historical run input.
+
+Refitted the author-date comparison on May 1–June 28 with the same
+three candidate donors. Follow-up for every fitted author date finishes
+by July 16, before the mobile suspension. During July 18–23, the estimated
+decline is 88.49% with this fit and 88.96% with the full fit. The
+authorship supplement reproduces both fits and publishes their weights
+and rates in a single CSV.
+
+Marked the March 25 and 29, 2019 Venezuelan outages at days +18 and +22
+of Figure 5, cited the two NetBlocks reports, and clarified that those
+interruptions are part of the late follow-up for Venezuela. Verified
+the authorship replay, all 26 activity and recovery tables, and the
+compiled manuscript. The PDF links to the versioned supplement.
