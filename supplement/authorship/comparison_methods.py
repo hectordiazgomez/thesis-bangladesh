@@ -9,6 +9,8 @@ from scipy.optimize import minimize, nnls
 
 AUTHOR_START = "2024-05-01"
 AUTHOR_END = "2024-09-04"
+AUTHOR_FIT_END = "2024-07-17"
+PRE_SUSPENSION_FIT_END = "2024-06-28"
 PUSH_END = "2024-09-22"
 HORIZON = 18
 CUT = pd.Timestamp("2024-07-18T15:00:00Z")
@@ -132,14 +134,35 @@ def fixed_comparison(panel, weights):
     return comparison.reset_index(), pd.DataFrame(rows)
 
 
-def refit_author_weights(panel, donors):
+def refit_author_weights(panel, donors, fit_end=AUTHOR_FIT_END):
     levels = panel.pivot(
         index="author_date", columns="country", values="weighted_known_commits_per_1000_stable_accounts"
-    ).loc[AUTHOR_START:"2024-07-17", [BD, *donors]]
-    if len(levels) != 78 or levels.isna().any().any():
+    ).loc[AUTHOR_START:fit_end, [BD, *donors]]
+    if not levels.index.equals(pd.date_range(AUTHOR_START, fit_end)) or levels.isna().any().any():
         return None
     fitted = simplex_weights(levels[BD].to_numpy(), levels.loc[:, donors].to_numpy())
     return pd.Series(fitted, index=donors, name="weight")
+
+
+def author_fit_window_sensitivity(panel, full_weights):
+    early_weights = refit_author_weights(panel, full_weights.index, PRE_SUSPENSION_FIT_END)
+    if early_weights is None:
+        raise ValueError("The author-date panel lacks complete pre-suspension fitting dates.")
+    rows = []
+    for fit_end, weights in ((AUTHOR_FIT_END, full_weights), (PRE_SUSPENSION_FIT_END, early_weights)):
+        _, phases = fixed_comparison(panel, weights)
+        shutdown = phases.set_index("phase").loc["shutdown_calendar"]
+        rows.append({
+            "fit_start_utc": AUTHOR_START,
+            "fit_end_utc": fit_end,
+            "fit_days": len(pd.date_range(AUTHOR_START, fit_end)),
+            "latest_publication_date_utc": (pd.Timestamp(fit_end) + pd.Timedelta(days=HORIZON)).date().isoformat(),
+            "bangladesh_shutdown_rate": shutdown.bangladesh,
+            "synthetic_shutdown_rate": shutdown.n5_fixed_weighted_comparator,
+            "relative_shutdown_gap_pct": shutdown.relative_gap_percent,
+            **{f"weight_{country}": weight for country, weight in weights.items()},
+        })
+    return pd.DataFrame(rows)
 
 
 def ht_variance_by_country(sample, values):

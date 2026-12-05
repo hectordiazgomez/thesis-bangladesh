@@ -14,13 +14,15 @@ python -B make_pilot_figure.py \
   --output reproduced/fig_authorship.pdf
 ```
 
-The runner checks the regenerated data against the supplied reference CSVs. It needs no account, token or network access. It reproduces the historical matched-window estimates and missing-metadata bounds, as well as the comparative daily series, synthetic weights, phase estimates, backlog counts, lookup-design standard errors and half-draw results.
+The runner checks the regenerated data against the supplied reference CSVs. It needs no account, token or network access. It reproduces the historical matched-window estimates and missing-metadata bounds, as well as the comparative series, synthetic weights, phase estimates, backlog counts, lookup-design standard errors and sensitivity to the lookup draws and fitting window.
 
 ## Four-country comparison
 
 GH Archive is the source for public push timing and reported commit lists. Within each country, the pipeline selects the earliest listed push for each repository–commit pair in May 1–September 22, giving preference to stable repository IDs for deduplication. It then requires a complete positive-size push list. Existing exact metadata matches enter with certainty. From the remaining pairs, it draws up to 32 per country and UTC push date and weights qualifying observations by the inverse draw probability. Among 18,560 sampled lookups, 15,549 returned an exact commit object. Counted commits require matching stable author and publisher IDs and a publication delay of zero to 18 days. Author dates run from May 1 to September 4, with full publication follow-up through September 22. Country rates use the fixed count of eligible accounts with stable GitHub IDs.
 
 The refit uses Sri Lanka, Morocco and Vietnam, the three countries with positive weights in the active-account comparison. The fit window is May 1–July 17. Both comparison paths, phase and delay summaries, the sampling plan and lookup coverage appear under [comparison/](comparison/). Sampling standard errors are conditional on the frozen frame, realised lookup outcomes and fixed weights. Missing pushes and metadata affect the interpretation of the level estimates.
+
+The [fitting-window sensitivity](comparison/author-date-fit-window-sensitivity.csv) refits the same donor set through June 28. This gives the last fitting date its full 18 days of publication follow-up by July 16, before the July 17 mobile-data suspension. The estimated July 18–23 decline is 88.96% with the full fit and 88.49% with the shorter fit. Table rates are daily commits per 1,000 eligible accounts, and the signed gap is the percentage difference from the fitted comparison.
 
 `count_inputs/comparative_counts.parquet` groups 71,426 observed lookup or cache records into 5,012 rows. It keeps country and UTC push date, the qualifying UTC author date and the indicator for the July 18 15:00 UTC cutoff on that date. Other columns record lookup status, sampling stratum sizes and weights, odd/even draw parity and analysis eligibility flags. Cached observations and fully sampled strata stay in both half-draw checks. The final column `count` gives the number of observations sharing that analytical signature.
 

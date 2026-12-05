@@ -91,6 +91,7 @@ def comparative_benchmark(output):
         "author-date-refitted-pilot.csv": refitted.rename(columns=refitted_columns),
         "author-date-phase-pilot.csv": summary,
         "author-date-refitted-phase-pilot.csv": refitted_summary.rename(columns=refitted_columns),
+        "author-date-fit-window-sensitivity.csv": comparison.author_fit_window_sensitivity(panel, refitted_weights),
         "author-date-fixed-design-se.csv": comparison.fixed_phase_standard_errors(
             summary, rows, panel, weights,
         ),
@@ -102,7 +103,7 @@ def comparative_benchmark(output):
     }
     for name, table in result.items():
         checked_csv(table, reference / name, output)
-    print("Comparative authorship, backlog, variance and half-draw checks verified.")
+    print("Comparative authorship, backlog, variance, half-draw and fit-window checks verified.")
 
 
 def main():

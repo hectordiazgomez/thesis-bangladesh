@@ -16,6 +16,8 @@ The main analysis fixes country membership and account eligibility using January
 | `legacy_summary.csv`, `common_donor_diagnostic.csv`, `primary_legacy_comparison.csv` | Comparisons with the May–July eligibility design. The common-roster diagnostic fits new weights for each cohort using the same candidate countries. |
 | `behavior-run.json`, `behavior_*_summary.csv`, `behavior_*_weights.csv`, `comparison_*.csv`, `sensitivity_counts.csv` | Sensitivity to prespecified January–April timing patterns, using aggregate country counts and model results. Timing rules identify unusually intense activity. |
 
+The `donor_screen_sha256` field in `data/n5-run.json` records the screen input used for the historical run (`a9a03e79864acab67b4b3d9601a15faa5971ed065686e759374320a55c99f177`). The published `data/donor_screen.csv` has SHA-256 `f0ddbd6cac67516b812be86744defa86029dadc5c9ebc9c498431cee585e9ffd`. The correction is limited to the documentary note for Sri Lanka. The recorded alert was a 30-minute BGP routing alert on May 18, 2024 at 19:00 UTC, with no matching qualifying STOP entry. The corrected CSV preserves the country classifications, account counts, and analytical results. [Source alert inventory](../connectivity/ioda_events.csv)
+
 ## Reproduce from released counts
 
 Keep this directory next to [`recovery`](../recovery/README.md). With Python 3.12, install [the recorded environment](requirements.txt) and run these commands from `sample-activity`:

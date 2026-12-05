@@ -16,6 +16,12 @@ ax.axhline(100, color=".65", lw=.8)
 ax.axvline(0, color=".55", lw=1, ls="--")
 ax.plot(daily.event_day, daily.treated_index_pct_of_own_prefit, color="#082a45", lw=1.6, label="Outage countries")
 ax.plot(daily.event_day, daily.comparison_index_pct_of_own_prefit, color="#a65a25", lw=1.6, label="Calendar comparisons")
+for index, day in enumerate((18, 22)):
+    label = "Renewed outages in Venezuela" if index == 0 else None
+    ax.axvline(day, color="#70445f", lw=1.1, ls=":", label=label)
+    ax.annotate(f"+{day}", (day, 1), xycoords=ax.get_xaxis_transform(),
+                xytext=(0, 3), textcoords="offset points", ha="center", va="bottom",
+                fontsize=8, color="#70445f")
 ax.set(ylabel="Activity (pre-period mean = 100)", xlabel="Days from onset")
-ax.legend(loc="lower right", frameon=False)
+ax.legend(loc="lower left", frameon=False)
 fig.savefig(args.output)

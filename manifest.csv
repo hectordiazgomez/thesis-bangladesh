@@ -661,8 +661,8 @@ results_synth/synthetic_control_weights.png,results/synthetic_control/synthetic_
 ,scripts/package_sector_inputs.py,package_sector_inputs.py,.py,1757,0.0016756057739257812
 ,scripts/update_manifest.py,update_manifest.py,.py,1149,0.0010957717895507812
 ,supplement/README.md,README.md,.md,2286,0.0021800994873046875
-,supplement/SHA256SUMS,SHA256SUMS,,19358,0.018461227416992188
-,supplement/authorship/README.md,README.md,.md,6328,0.00603485107421875
+,supplement/SHA256SUMS,SHA256SUMS,,19367,0.018469810485839844
+,supplement/authorship/README.md,README.md,.md,6844,0.006526947021484375
 ,supplement/authorship/build_count_inputs.py,build_count_inputs.py,.py,3033,0.0028924942016601562
 ,supplement/authorship/census/daily_authorship_observation_bounds.csv,daily_authorship_observation_bounds.csv,.csv,3342,0.0031871795654296875
 ,supplement/authorship/census/different-repository-timestamps-summary.json,different-repository-timestamps-summary.json,.json,2524,0.002407073974609375
@@ -674,6 +674,7 @@ results_synth/synthetic_control_weights.png,results/synthetic_control/synthetic_
 ,supplement/authorship/census/matched_duration_comparisons.csv,matched_duration_comparisons.csv,.csv,1504,0.001434326171875
 ,supplement/authorship/census/status_by_push_day_and_source.csv,status_by_push_day_and_source.csv,.csv,16308,0.015552520751953125
 ,supplement/authorship/comparison/author-date-backlog-pilot.csv,author-date-backlog-pilot.csv,.csv,361,0.00034427642822265625
+,supplement/authorship/comparison/author-date-fit-window-sensitivity.csv,author-date-fit-window-sensitivity.csv,.csv,453,0.00043201446533203125
 ,supplement/authorship/comparison/author-date-fixed-design-se.csv,author-date-fixed-design-se.csv,.csv,784,0.0007476806640625
 ,supplement/authorship/comparison/author-date-fixed-weight-pilot.csv,author-date-fixed-weight-pilot.csv,.csv,8581,0.008183479309082031
 ,supplement/authorship/comparison/author-date-half-sample-sensitivity.csv,author-date-half-sample-sensitivity.csv,.csv,6301,0.006009101867675781
@@ -687,12 +688,12 @@ results_synth/synthetic_control_weights.png,results/synthetic_control/synthetic_
 ,supplement/authorship/comparison/sampling-manifest.json,sampling-manifest.json,.json,1588,0.001514434814453125
 ,supplement/authorship/comparison/sampling-plan.csv,sampling-plan.csv,.csv,16778,0.016000747680664062
 ,supplement/authorship/comparison/weighted-pilot-status.json,weighted-pilot-status.json,.json,7349,0.007008552551269531
-,supplement/authorship/comparison_methods.py,comparison_methods.py,.py,13767,0.013129234313964844
+,supplement/authorship/comparison_methods.py,comparison_methods.py,.py,15033,0.014336585998535156
 ,supplement/authorship/count_inputs/comparative_counts.parquet,comparative_counts.parquet,.parquet,28104,0.02680206298828125
 ,supplement/authorship/count_inputs/historical_counts.parquet,historical_counts.parquet,.parquet,52266,0.04984474182128906
 ,supplement/authorship/historical_methods.py,historical_methods.py,.py,6551,0.006247520446777344
 ,supplement/authorship/make_pilot_figure.py,make_pilot_figure.py,.py,2376,0.00226593017578125
-,supplement/authorship/reproduce.py,reproduce.py,.py,5553,0.005295753479003906
+,supplement/authorship/reproduce.py,reproduce.py,.py,5682,0.0054187774658203125
 ,supplement/automation/README.md,README.md,.md,3006,0.0028667449951171875
 ,supplement/automation/audit_counts.csv,audit_counts.csv,.csv,222,0.0002117156982421875
 ,supplement/automation/pyup-example.json,pyup-example.json,.json,1160,0.00110626220703125
@@ -736,7 +737,7 @@ results_synth/synthetic_control_weights.png,results/synthetic_control/synthetic_
 ,supplement/colombia-2019/results/weights.csv,weights.csv,.csv,2486,0.0023708343505859375
 ,supplement/connectivity/README.md,README.md,.md,4226,0.0040302276611328125
 ,supplement/connectivity/accessnow-stop-focus.csv,accessnow-stop-focus.csv,.csv,200843,0.19153881072998047
-,supplement/connectivity/donor_screen.csv,donor_screen.csv,.csv,7682,0.0073261260986328125
+,supplement/connectivity/donor_screen.csv,donor_screen.csv,.csv,7660,0.007305145263671875
 ,supplement/connectivity/download-manifest.csv,download-manifest.csv,.csv,3666,0.0034961700439453125
 ,supplement/connectivity/event-chronology-utc.csv,event-chronology-utc.csv,.csv,7528,0.00717926025390625
 ,supplement/connectivity/fetch_connectivity.py,fetch_connectivity.py,.py,6891,0.006571769714355469
@@ -747,7 +748,7 @@ results_synth/synthetic_control_weights.png,results/synthetic_control/synthetic_
 ,supplement/connectivity/n4-case-selection.csv,n4-case-selection.csv,.csv,1515,0.0014448165893554688
 ,supplement/connectivity/source-report-manifest.csv,source-report-manifest.csv,.csv,5347,0.005099296569824219
 ,supplement/connectivity/wdi-connectivity.csv,wdi-connectivity.csv,.csv,45935,0.043807029724121094
-,supplement/other-outages/README.md,README.md,.md,6292,0.006000518798828125
+,supplement/other-outages/README.md,README.md,.md,6629,0.006321907043457031
 ,supplement/other-outages/archive_hour_checks.csv,archive_hour_checks.csv,.csv,89197,0.08506488800048828
 ,supplement/other-outages/event_extraction.template.sql,event_extraction.template.sql,.sql,3886,0.0037059783935546875
 ,supplement/other-outages/expanded-common-six/calendar_comparison_paths.csv,calendar_comparison_paths.csv,.csv,113063,0.10782527923583984
@@ -762,12 +763,12 @@ results_synth/synthetic_control_weights.png,results/synthetic_control/synthetic_
 ,supplement/other-outages/expanded/calendar_country_day.csv,calendar_country_day.csv,.csv,500944,0.4777374267578125
 ,supplement/other-outages/expanded/calendar_coverage.json,calendar_coverage.json,.json,921,0.0008783340454101562
 ,supplement/other-outages/expanded/calendar_exploratory_weights.csv,calendar_exploratory_weights.csv,.csv,3934,0.0037517547607421875
-,supplement/other-outages/fig_n4_stack.pdf,fig_n4_stack.pdf,.pdf,21102,0.020124435424804688
+,supplement/other-outages/fig_n4_stack.pdf,fig_n4_stack.pdf,.pdf,22532,0.021488189697265625
 ,supplement/other-outages/n4_control_screen_frozen.csv,n4_control_screen_frozen.csv,.csv,15537,0.014817237854003906
 ,supplement/other-outages/n4_control_stop_overlap.csv,n4_control_stop_overlap.csv,.csv,36456,0.03476715087890625
 ,supplement/other-outages/pilot/ioda_phase_profiles.csv,ioda_phase_profiles.csv,.csv,6134,0.0058498382568359375
 ,supplement/other-outages/pilot/phase_profiles.csv,phase_profiles.csv,.csv,2814,0.0026836395263671875
-,supplement/other-outages/plot_n4_stack.py,plot_n4_stack.py,.py,1036,0.000988006591796875
+,supplement/other-outages/plot_n4_stack.py,plot_n4_stack.py,.py,1409,0.0013437271118164062
 ,supplement/other-outages/reproduce.py,reproduce.py,.py,17834,0.017007827758789062
 ,supplement/other-outages/roster_provenance.json,roster_provenance.json,.json,1634,0.0015583038330078125
 ,supplement/other-outages/stacked_descriptive_indices.csv,stacked_descriptive_indices.csv,.csv,6515,0.006213188171386719
@@ -791,7 +792,7 @@ results_synth/synthetic_control_weights.png,results/synthetic_control/synthetic_
 ,supplement/recovery/data/recovery_strata_daily.csv,recovery_strata_daily.csv,.csv,33832,0.03226470947265625
 ,supplement/recovery/data/recovery_strata_phases.csv,recovery_strata_phases.csv,.csv,2565,0.0024461746215820312
 ,supplement/recovery/data/strata_weekday_support.csv,strata_weekday_support.csv,.csv,976,0.0009307861328125
-,supplement/sample-activity/README.md,README.md,.md,6940,0.006618499755859375
+,supplement/sample-activity/README.md,README.md,.md,7579,0.007227897644042969
 ,supplement/sample-activity/code/analyze_timing.py,analyze_timing.py,.py,11910,0.011358261108398438
 ,supplement/sample-activity/code/behavior_sensitivity.py,behavior_sensitivity.py,.py,7427,0.007082939147949219
 ,supplement/sample-activity/code/common_donor_diagnostic.py,common_donor_diagnostic.py,.py,1727,0.0016469955444335938
@@ -816,7 +817,7 @@ results_synth/synthetic_control_weights.png,results/synthetic_control/synthetic_
 ,supplement/sample-activity/data/country_day_panel.csv,country_day_panel.csv,.csv,104036,0.09921646118164062
 ,supplement/sample-activity/data/cutoff_hour_comparison.csv,cutoff_hour_comparison.csv,.csv,383,0.00036525726318359375
 ,supplement/sample-activity/data/daily_path.csv,daily_path.csv,.csv,12018,0.011461257934570312
-,supplement/sample-activity/data/donor_screen.csv,donor_screen.csv,.csv,7682,0.0073261260986328125
+,supplement/sample-activity/data/donor_screen.csv,donor_screen.csv,.csv,7660,0.007305145263671875
 ,supplement/sample-activity/data/frozen_roster_manifest.json,frozen_roster_manifest.json,.json,3286,0.0031337738037109375
 ,supplement/sample-activity/data/hourly_activity.csv,hourly_activity.csv,.csv,99797,0.09517383575439453
 ,supplement/sample-activity/data/hourly_country_counts.csv,hourly_country_counts.csv,.csv,186557,0.17791461944580078
@@ -830,8 +831,8 @@ results_synth/synthetic_control_weights.png,results/synthetic_control/synthetic_
 ,supplement/sample-activity/data/placebo_in_time.csv,placebo_in_time.csv,.csv,1343,0.0012807846069335938
 ,supplement/sample-activity/data/primary_legacy_comparison.csv,primary_legacy_comparison.csv,.csv,906,0.0008640289306640625
 ,supplement/sample-activity/data/sample_comparison.csv,sample_comparison.csv,.csv,394,0.0003757476806640625
-,supplement/sample-activity/data/sample_counts.csv,sample_counts.csv,.csv,8592,0.0081939697265625
-,supplement/sample-activity/data/sensitivity_counts.csv,sensitivity_counts.csv,.csv,8765,0.008358955383300781
+,supplement/sample-activity/data/sample_counts.csv,sample_counts.csv,.csv,8570,0.008172988891601562
+,supplement/sample-activity/data/sensitivity_counts.csv,sensitivity_counts.csv,.csv,8743,0.008337974548339844
 ,supplement/sample-activity/data/summary.csv,summary.csv,.csv,517,0.0004930496215820312
 ,supplement/sample-activity/data/weights.csv,weights.csv,.csv,89,8.487701416015625e-05
 ,supplement/sample-activity/requirements.txt,requirements.txt,.txt,90,8.58306884765625e-05
