@@ -572,3 +572,20 @@
 ## 2026-12-05 — Public supplement for the December manuscript
 
 The [public supplement](../supplement/) groups analyses and supporting data for the December draft by topic. It includes the country-day and hourly series, sample and connectivity checks, authorship and automation results, recovery diagnostics, and the comparative outage extension. The detailed appendices from the May–July eligibility design are available separately within the supplement. The manuscript cites the versioned directories next to the estimates they support.
+
+## 2026-12-05 — December manuscript and Colombia comparison
+
+The [December manuscript](../paper/december-2026/thesis.pdf) incorporates the
+Colombia sensitivity in the international section. Its [versioned supplement](https://github.com/hectordiazgomez/thesis-bangladesh/tree/a1c6b38743e30c96d63529aa4ebf88945793ea9c/supplement/colombia-2019) contains the daily aggregate data, estimation code, source coverage and diagnostic results.
+
+The expanded cohort contains 2,995 eligible Colombian accounts. The March 8–11
+Venezuela gap changes from −5.409 to −5.436 percentage points when Colombia joins
+the eight-country comparison. The new donor receives 8.24% of the weight. The
+holdout RMSPE changes from 1.190 to 1.185 points. The supplement reports both
+regional fits and the sensitivity that omits two incomplete eligibility dates
+across all countries. The comparative analysis remains exploratory.
+
+The current-manuscript link now resolves to the December LaTeX source and PDF.
+The October manuscript remains linked for replication of the previous design.
+The dependency list and clean-clone check include the packages and failure
+classifications requested in the second referee report.

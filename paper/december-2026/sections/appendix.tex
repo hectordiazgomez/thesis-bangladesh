@@ -1,0 +1,59 @@
+\section{Sample support and supplementary results}
+\label{sec:appendix}
+
+\subsection{Support for the national comparison}
+
+The country screening distinguishes account support from evidentiary support for the connectivity comparison. \Cref{tab:donorsupport} reports the January--April eligible counts and the disposition of each candidate. The size threshold applies to the observed profile list. The limited country searches in four cases cover specific account-creation strata and are consequently interpreted within those strata. The connectivity distinction concerns the evidence available for the estimation and recovery period.
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption{Account support and disposition of national donor candidates}
+\label{tab:donorsupport}
+\begin{threeparttable}
+\begin{tabular}{@{}lrl@{}}
+\toprule
+Country & Eligible accounts & Disposition \\
+\midrule
+Morocco & 2,372 & Included in the screened pool \\
+Peru & 3,502 & Included in the screened pool \\
+Sri Lanka & 3,693 & Included in the screened pool \\
+Vietnam & 4,398 & Included in the screened pool \\
+\addlinespace
+Colombia & 667 & Below account minimum \\
+Egypt & 513 & Below account minimum \\
+Jordan & 627 & Below account minimum \\
+\addlinespace
+Kenya & 4,685 & Documented national disruption \\
+Pakistan & 9,393 & Documented national disruption \\
+\addlinespace
+Brazil & 1,184 & Connectivity assessment incomplete \\
+Ghana & 1,607 & Connectivity assessment incomplete \\
+India & 1,480 & Connectivity assessment incomplete \\
+Indonesia & 13,171 & Connectivity assessment incomplete \\
+Malaysia & 1,875 & Connectivity assessment incomplete \\
+Nepal & 2,974 & Connectivity assessment incomplete \\
+Nigeria & 8,969 & Connectivity assessment incomplete \\
+Philippines & 4,013 & Connectivity assessment incomplete \\
+Thailand & 3,463 & Connectivity assessment incomplete \\
+Tunisia & 1,455 & Connectivity assessment incomplete \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[flushleft]\footnotesize
+\item Counts use public activity through April 30 among the identified profile lists. Bangladesh has 12,586 eligible accounts. The Brazil, Colombia, Egypt and India profile lists come from limited searches. The independent sources for assessing national disruptions include the STOP inventory, IODA alerts and Cloudflare reporting \citep{accessnowstop,ioda,cloudflare2024,belson2024q3}.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+Among the eligible accounts, I examine an additional screen for high-frequency activity around the clock. Any flagged account must first have at least 1,200 qualifying actions during January--April. One branch of the rule then requires at least 365 active UTC hours in that period and ten dates with activity in 22 hours or more. The alternate branch requires at least 500 UTC minutes with four or more actions and activity in all six four-hour UTC blocks on at least ten days. Both branches use archive timestamps in the eligibility window.
+
+The screen flags 36 accounts among the 82,627 eligible accounts across the profile lists, including two in Bangladesh. The flag indicates a timing pattern and can capture users who mix personal work with scheduled activity. Excluding these accounts and refitting the weights yields a shutdown gap of $-8.44$ percentage points in the screened pool, compared with $-8.48$ points using the account-identity rule alone. In the broader pool of 14 candidates with adequate account support and without a documented qualifying disruption, the corresponding gaps are $-9.37$ and $-9.32$ points. Fitting over the broader pool allows countries with incomplete coverage into the comparison. The change in the estimates from removing timing outliers is small within each pool.
+
+\subsection{Comparisons by repository domain}
+\label{sec:domains}
+
+A separate exercise uses the May--July eligibility cohort and places users into groups based on their most active repository before the shutdown. The classification uses available historical README text and an assignment score of at least 0.80. The labels describe the domain of a project. Among the 10,241 Bangladesh accounts in this exercise, 2,163 receive a domain label and 1,822 belong to the eight named domains with sufficient support for their own synthetic comparisons. The large unclassified group remains a distinct category.
+
+\Cref{tab:sector_sc} reports the supported groups. The estimated immediate gaps are negative across the eight named domains and the unclassified group. The groups vary substantially in size, the number of comparable countries, and the quality of pre-period fit. Retail and Information, for example, have smaller pre-period prediction errors than Health. Group differences in the size of a shutdown gap should be read in the context of this variation in fit and support. The cohort, weights and question in this exercise are distinct from the recovery groups based on intensity of pre-May activity. The \supplementlink{previous-design}{detailed appendices for the May--July design} include the country atlas, domain diagnostics and other sensitivity analyses.
+
+\input{tables/tab_sector_sc}

@@ -1,0 +1,93 @@
+\section{The shock}
+\label{sec:shock}
+
+\subsection{Country comparison}
+
+I estimate the immediate loss of public GitHub activity by comparing Bangladesh with a weighted combination of countries that passed the donor screen in \cref{sec:data}. Let $Y_{ct}$ be the percentage of eligible accounts in country $c$ that performed at least one of the seven public actions on UTC date $t$. Let $\mathcal{D}$ denote the four candidate donors and $\mathcal{P}$ the 78 dates from May 1 through July 17. The synthetic-control weights solve the constrained least-squares problem
+\begin{equation}
+  \widehat{w}=\arg\min_{\substack{w_j\geq 0\ (j\in\mathcal{D})\\
+                                  \sum_{j\in\mathcal{D}}w_j=1}}
+     \frac{1}{|\mathcal{P}|}\sum_{t\in\mathcal{P}}
+     \left(Y_{\mathrm{BD},t}-\sum_{j\in\mathcal{D}} w_jY_{jt}\right)^2.
+  \label{eq:sc_minimization}
+\end{equation}
+Each pre-shutdown date receives equal weight. Daily outcomes are the only predictors, and the weights are constant over time. The nonnegativity and adding-up constraints keep the fitted rate inside the donor range on each date. There is no intercept, and shutdown and recovery outcomes are held out of the fit. This specification makes the comparison explicit and lets the pre-period show which movements a convex combination can reproduce \citep{abadie2010,abadie2021}.
+
+Write $\widehat{Y}^0_{\mathrm{BD},t}=\sum_{j\in\mathcal D}\widehat w_jY_{jt}$ and $g_t=Y_{\mathrm{BD},t}-\widehat{Y}^0_{\mathrm{BD},t}$. The main estimate averages these daily gaps over the six calendar dates $\mathcal{S}$ from July 18 to 23. The relative estimate scales the resulting difference by the mean synthetic rate over those same dates.
+\begin{equation}
+  \widehat{\tau}_{\mathrm{SC}}=\frac{1}{|\mathcal{S}|}\sum_{t\in\mathcal{S}}g_t,
+  \qquad
+  \mathrm{Relative\ gap}=100\,\frac{\widehat{\tau}_{\mathrm{SC}}}
+      {|\mathcal S|^{-1}\sum_{t\in\mathcal S}\widehat{Y}^0_{\mathrm{BD},t}}.
+  \label{eq:att_sc}
+\end{equation}
+The six dates include the initial loss of national connectivity and the day of limited fixed-network restoration. I also report July 19--22 using the same weights.
+
+Vietnam receives 48.4\% of the weight, Sri Lanka 29.0\%, and Morocco 22.6\%. Peru receives zero weight in the main fit and remains in the screened set. The fit has a root mean squared prediction error (RMSPE) of 2.09 percentage points before July 18. Its quality varies within the pre-period. The mean gap was $-0.20$ percentage points in May--June and $+2.94$ points on July 1--17, when Bangladesh's rate rose to 13.29\% and the synthetic rate averaged 10.36\%. Fitting through June 30 and predicting July 1--17 gives a mean gap of $+3.51$ points and an RMSPE of 3.75 points. Thus the early-July divergence remains visible when the days are held out. It matters especially for comparisons with the later recovery. The change in the rate began during a period of domestic labor action and growing protests \citep{unb2024strike,amnesty2024protests}. The cause of the early-July rise remains uncertain.
+
+During July 18--23, the observed rate was 1.39\% and the synthetic rate was 9.86\%. The gap of $-8.48$ percentage points is an 85.9\% reduction relative to the synthetic rate. On the four interior dates the observed rate was 0.40\%, or about 50 active accounts per day, against a synthetic rate of 9.53\%. The gap on those dates is $-9.13$ percentage points. Residual public actions during the lowest-connectivity days can include publication by accounts outside Bangladesh, use of earlier work or exceptional connectivity, and automation under ordinary account names. The archive records a public action by a profile-associated account. Its numerator alone cannot distinguish these possibilities.
+
+I also compare changes from May 1--July 17 to July 18--23 with an equally weighted difference-in-differences. With $\bar Y_{c,W}$ denoting country $c$'s mean rate on dates $W$, this check is
+\begin{equation}
+  \widehat{\tau}_{\mathrm{DiD}} =
+    \left(\bar{Y}_{\mathrm{BD},\mathcal{S}}-\bar{Y}_{\mathrm{BD},\mathcal{P}}\right)
+    -\frac{1}{|\mathcal D|}\sum_{j\in\mathcal D}
+       \left(\bar{Y}_{j,\mathcal{S}}-\bar{Y}_{j,\mathcal{P}}\right).
+  \label{eq:did_agg}
+\end{equation}
+It gives $-8.85$ percentage points. Every screened donor contributes equally and the pre-period gap is differenced out. The large decline is also visible under this alternative weighting and baseline.\footnote{Synthetic difference-in-differences also estimates weights over pre-treatment dates \citep{arkhangelsky2021}. With May--July eligibility, the diagnostic gives a gap of $-17.95$ percentage points using those time weights and $-13.86$ using uniform time weights with the same unit weights. The comparison illustrates the influence of the early-July baseline in that cohort.} A causal interpretation of the comparison in changes would require parallel untreated changes. The early-July divergence counsels caution about extending that assumption across periods. In the synthetic-control comparison, a causal interpretation also requires the fitted pre-period relationship to remain informative at the cutoff, limited spillovers to the donors, and no coincident domestic shock that could generate a similar break \citep{abadie2021,ferman2021}.
+
+\subsection{Fit diagnostics and inference}
+
+Leaving out one donor and refitting the weights gives gaps from $-8.74$ to $-8.29$ percentage points. The endpoints come from excluding Morocco and Vietnam, respectively. A broader comparison using 14 donor countries and the same January--April Bangladesh cohort yields $-9.32$ points. That roster includes countries with connectivity concerns and serves as a sensitivity check. Applying the pre-May behavior filter within the screened donor set shifts the gap by 0.037 percentage points.
+
+The change from the May--July eligibility estimate in \cref{tab:sample-estimates} reflects both cohort and donor changes. Using Sri Lanka, Morocco and Vietnam as the common candidate set gives $-10.95$ points for the May--July cohort and $-8.48$ for the January--April cohort. On July 2, the corresponding Bangladesh rates are 25.49\% and 16.03\%. Fixing eligibility before May prevents July activity from determining inclusion. The two cohorts also differ in covered identities and screening rules, which prevents isolating the change due to eligibility dates alone.
+
+For the country placebo exercise I treat each donor in turn as if it faced the shutdown and refit using the other screened donors. Bangladesh is excluded from those placebo donor pools because it experienced the actual shutdown. I calculate the rank fraction as the number of the five assignments with a statistic at least as large as Bangladesh's, divided by five. I use both the absolute six-day mean gap and the ratio of shutdown to pre-period RMSPE \citep{abadie2015}. Bangladesh ranks first on both statistics. The four placebo gaps range from $-1.42$ to $+1.08$ percentage points. Bangladesh's RMSPE rises from 2.09 to 8.70 points, a ratio of 4.17. The largest donor ratio is 1.00. The pre-period RMSPE ranges from 1.33 to 2.06 across placebos. The exact observed rank fraction $1/5$ gives the finest resolution of this comparison. Different donor supports and imperfect comparability across countries limit a randomization interpretation. The treatment varies at the country level, yielding one treated unit.
+
+To assess the size of the break against earlier movements in Bangladesh, I also hold out eight nonoverlapping six-day intervals between May 31 and July 17 and fit each comparison on dates preceding that interval. The pre-shutdown gaps range from $-2.23$ to $+3.71$ percentage points, smaller in absolute value than the shutdown gap. The positive gaps in early July are large enough to matter for recovery, where the differences are measured over many more dates. These placebo windows use different lengths of pre-fit data and calendar circumstances, so they provide a measure of historical variation in the gap.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{fig_n3_activity.pdf}
+\caption{Public GitHub activity and the Bangladesh connectivity timeline}
+\label{fig:timing}
+\fignote{Markers in the daily panel indicate 1 initial mobile suspension, 2 national traffic near zero, 3 curfew begins, 4 first fixed-network recovery, 5 curfew eases and offices reopen, 6 mobile data returns, 7 August mobile suspension and 8 the August broadband outage and staged return. The hourly panel uses the daily donor weights. Chronology and source precision appear in \cref{tab:timeline}.}
+\end{figure}
+
+\subsection{The sequence of disruptions}
+
+\Cref{fig:timing} aligns both activity series with the documented restrictions in \cref{tab:timeline}. The period of clashes on July 14--17 came with a decline from 13.63\% to 12.20\% relative to the preceding July days. Activity still exceeded the synthetic rate by 2.00 percentage points. Nationwide mobile data was initially suspended on July 17 at 19:29 UTC. National traffic fell near zero as broadband failed around 14:30--15:00 UTC on July 18. The national curfew began about 27 hours later at 18:00 UTC on July 19 \citep{raso2025,belson2024,euaa2025curfew}.
+
+I count distinct members of the fixed cohort active in each UTC hour and carry over the weights fitted to the daily rates. In the 24 hours on either side of 15:00 UTC on July 18, Bangladesh's hourly rate fell from 0.83\% to 0.05\%, approximately 105 to 6 accounts per hour. The synthetic rate fell from 0.99\% to 0.90\%, giving a differential change of $-0.70$ percentage points. Six- and twelve-hour comparisons give $-0.39$ and $-0.29$ points. The end of the 24-hour window precedes the start of the curfew by about three hours. Hourly activity follows local work patterns and the donors span several time zones. The short-window contrasts locate the break in time, with magnitudes sensitive to which hours are compared. Daily rates count each account once and may remain positive even after hours of very low activity.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Activity by phase of the episode}
+\label{tab:phases}
+\begin{threeparttable}
+\begin{tabular}{@{}p{.44\linewidth}rrrr@{}}
+\toprule
+Phase (UTC) & BD (\%) & Synthetic (\%) & Gap (pp) & July ref. (\%) \\
+\midrule
+1--13 Jul. & 13.63 & 10.40 & 3.22 & 102.5 \\
+14--17 Jul. & 12.20 & 10.21 & 2.00 & 91.8 \\
+18 Jul., cutoff & 5.86 & 10.35 & $-4.49$ & 44.1 \\
+19--22 Jul., complete days & 0.40 & 9.53 & $-9.13$ & 3.0 \\
+23 Jul., limited fixed recovery & 0.85 & 10.72 & $-9.87$ & 6.4 \\
+24--27 Jul., fixed restoration & 6.93 & 9.47 & $-2.54$ & 52.1 \\
+28 Jul.--3 Aug., mobile returns & 9.30 & 9.29 & 0.01 & 70.0 \\
+4--5 Aug., renewed restrictions & 5.41 & 8.78 & $-3.36$ & 40.7 \\
+6--12 Aug. & 8.92 & 9.24 & $-0.33$ & 67.1 \\
+13 Aug.--4 Sep. & 11.63 & 8.88 & 2.75 & 87.5 \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[flushleft]\footnotesize
+\item Phases use daily averages. July ref. expresses Bangladesh's activity as a percentage of its own average from July 1 to 17. At this frequency the partial cutoff and recovery hours enter their full-day rates.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\Cref{tab:phases} shows that the return of activity took several stages. National activity remained low on July 23, when traffic measurements began to recover and limited fixed service became available. During July 24--27 the rate rose to 6.93\%, or 73.2\% of the synthetic rate, as fixed access widened and reopening proceeded on reduced hours. The curfew continued with periods of relaxation, and the mobile network was still suspended \citep{belson2024,raso2025,prothom2024reopening}. In the seven days beginning with the July 28 return of mobile data the rate reached 9.30\%, essentially level with the synthetic average of 9.29\% over the same week. This was 70.0\% of Bangladesh's own July 1--17 average. The choice of reference matters because Bangladesh entered the episode at a higher rate than its weighted donors.
+
+The renewed restrictions in August coincide with a second dip. On August 5 Bangladesh's daily rate was 3.88\%, versus 9.47\% in the synthetic series. The national broadband outage that day lasted about three hours and occurred during renewed mobile restrictions, a public holiday and the prime minister's resignation \citep{raso2025,belson2024q3,bss2024reopen}. The daily difference therefore measures a distinct bundle of events. The July collapse before the nationwide curfew, together with the increases as fixed and mobile networks returned, supports a central role for connectivity. The July estimate remains a combined change during an episode with overlapping disruptions to connectivity and daily routines.

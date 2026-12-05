@@ -1,0 +1,85 @@
+\section{Context and data}
+\label{sec:data}
+
+\subsection{The July episode}
+
+The July 2024 protests began over quotas for public-sector employment. Student demonstrations and the ensuing violence were underway before the main loss of Internet service \citep{belson2024,amnesty2024protests}. A university-teacher strike over pension rules had also started on July 1 \citep{unb2024strike}. These events form part of the labor and institutional environment in which developers made decisions about work and communication. They also motivate examining whether the unusually high activity in early July makes July a poor guide to the activity that would otherwise have occurred after the cutoff.
+
+The disruption reached different connections at different times. A nationwide mobile-data suspension began late on July 17 UTC. Broadband connections failed the following afternoon and national traffic approached zero around 15:00 UTC on July 18 \citep{raso2025,belson2024}. Bangladesh local time is six hours ahead of UTC. The July 17 mobile suspension therefore began early on July 18 in Bangladesh. All daily and hourly outcomes below use UTC to align the GitHub archive, the network reports and the country comparisons. The boundaries cut across local calendar days, which matters particularly for the first and last days of the shutdown.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Connectivity and public-order measures in Bangladesh}
+\label{tab:timeline}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.25\linewidth}p{.70\linewidth}@{}}
+\toprule
+UTC date & Documented event \\
+\midrule
+17 Jul., 19:29 & Initial nationwide mobile-data suspension \citep{raso2025}. \\
+18 Jul., about 14:30--15:00 & Broadband loss and national traffic near zero \citep{raso2025,belson2024}. \\
+19 Jul., 18:00 & National curfew begins at midnight local time \citep{euaa2025curfew}. \\
+23 Jul., about 12:00--15:00 & Cloudflare detects recovery from 12:00--13:00. Limited fixed service is reported around 15:00 \citep{belson2024,belson2024q3,raso2025}. \\
+24 Jul. & Curfew hours ease and offices reopen on reduced hours \citep{prothom2024reopening}. \\
+28 Jul., about 09:00 & Mobile data returns. Platform restrictions persist \citep{raso2025,belson2024}. \\
+4 Aug., about 06:00 & A renewed mobile-data suspension is reported \citep{raso2025}. \\
+5 Aug., 04:30--08:00 & Broadband fails near 04:30 and returns around 07:20--07:30. Mobile service returns around 08:00 \citep{belson2024q3,raso2025}. \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The main daily window is July 18--23 inclusive. July 19--22 describes the interior days when the interruptions to both fixed and mobile Internet access persisted. The national curfew began about 27 hours after the near-zero national traffic benchmark, during troop deployment \citep{euaa2025curfew}. The difference in onset provides a basis for examining the timing of the GitHub decline. The resulting paths still reflect violence, restrictions on movement and changes in work schedules throughout the episode. As limited fixed service returned, some sectors and locations gained access sooner than others. Office hours began to resume on July 24, with curfew hours varying by district, and major mobile networks returned on July 28 \citep{belson2024,raso2025,prothom2024reopening}. The July 23 range in \cref{tab:timeline} reflects two \supplementlink{connectivity}{documented recovery times}, the first detectable traffic and the reported return of limited fixed service. In this setting the ability to publish could resume before normal work schedules for some developers and after them for others.
+
+The August disruption falls within the post-July observation period. The August 4 mobile restrictions were reported from about 06:00 UTC, with differences in the recorded onset across mobile networks. The following morning included roughly three hours of national broadband disruption, a public holiday and the prime minister's resignation \citep{belson2024q3,raso2025}. Offices and institutions were subsequently scheduled to reopen on August 6 \citep{bss2024reopen}. The two days belong to a renewed political and policy episode. The July estimates and the post-July comparisons distinguish these dates so that their coinciding changes in access and work routines remain visible.
+
+\subsection{Public GitHub outcomes}
+
+GitHub hosts version-controlled repositories and provides tools for discussing, reviewing and releasing software. Git allows a developer to record a set of file changes as a commit on a local computer. When the developer pushes the commit to a remote repository, collaborators can obtain the changes. Pull requests, reviews and issue discussions coordinate work that may involve contributors in several places. Losing access to a remote repository can interrupt these interactions even when a developer can continue writing code locally. An observed push can contain changes saved at several earlier times, and the same underlying change can appear in multiple repositories. The separate analysis in \cref{sec:authorship} uses repository and commit identifiers together with available author and committer timestamps to investigate that timing distinction.
+
+GH Archive records public GitHub events in hourly files \citep{gharchive}. The primary country-day outcome is the share of the fixed cohort with at least one of seven recorded event types. These are pushes, pull requests, pull-request reviews, review comments, issues, releases and creation of a repository, branch or tag. Pull-request and issue events enter across actions. Ordinary issue comments and commit comments also count for cohort eligibility, which uses nine types. The outcome counts an account once on a day even when it generates many events or uses several repositories. This extensive margin is relatively insensitive to very large event counts in a small number of accounts. The hourly measure applies the same seven-event definition and country denominator within each hour. A developer active in consecutive hours can enter both rates, so their sum has a different interpretation from the daily rate. If an observed day has no qualifying activity for a cohort member, that member contributes zero to the numerator.
+
+For a country with a larger developer base, the same number of recorded public actions can imply a much smaller participation rate. Dividing by a fixed eligible-account count makes the daily rates comparable across units and avoids a denominator that changes when poorly connected accounts disappear from the record. It also gives daily outcomes a natural account-day interpretation. Multiplying a rate change by the size of Bangladesh's cohort translates a change in the daily rate into a change in the number of visible accounts. An account that makes forty pushes over a few seconds contributes one entry to that day's numerator. The commit and audit analyses can still separate those individual pushes because they retain the underlying event and object identifiers.
+
+The primary data extraction contains 15,439,015 compact public-event rows over 248 UTC dates, from January 1 to September 4. This count covers the inputs used to form country panels and includes events outside the eligible national cohort. The event archive is checked before filling the country-day panel. A covered date with zero qualifying events for a member gives that member a zero in the outcome. An interrupted archive would leave the day's outcome missing, even for users with complete profiles. The distinction allows a drop in measured participation to be interpreted separately from a data-source interruption.
+
+The outcome captures the ability and decision to register an action on a public platform. Private repository activity, local work never pushed publicly, and collaboration elsewhere are outside the archive. The event types also differ in the time and skill they require, so a change in the fraction of visibly active accounts cannot be converted into hours, completed tasks or the economic value of software. The historical event stream is valuable because it timestamps the act of publication even when the underlying work happened earlier.
+
+\subsection{Cohort construction and comparison countries}
+
+The country lists start from GitHub profiles with a country-associated location. They include Bangladesh, the 14 donor candidates in the May--July design, and five additional candidates, Brazil, Colombia, Egypt, India and Peru. These are available public-profile lists, some obtained using country searches with a limited return of accounts. A profile location is self-reported, and a list assembled later can omit accounts deleted or relocated after the study period. GitHub's separately published country aggregates use a different geographic and coverage definition \citep{githubinnovation}. Throughout this paper a country's data refer to the eligible accounts associated with that country in these lists. Physical presence during the cutoff is unobserved.
+
+The merged profile lists contain 582,763 country-associated records after dropping 153 login rows with conflicting country labels across sources. A location text match determines which records enter these lists. Public event activity determines which of those profiles can enter a study cohort. Among the matched archive users, 82,627 accounts meet the early-activity criterion across all twenty lists, before the comparison support and connectivity screens. The counts therefore distinguish the pool of profiles, the pool of accounts observed before May, and the smaller set that enters the national fit.
+
+I match logins recorded in the events to stable actor IDs and require activity on at least four distinct dates from January 1 through April 30, 2024. A stable ID with conflicting country assignments during eligibility is excluded. An eligible account carries its pre-May assignment into the May--July fitting window and the subsequent observation period. The analysis export resolved all accounts by stable ID and contained no pre-period cross-country conflicts. One later alias disagreed with its frozen country outside the primary donor set. The same cohort governs the national onset and recovery comparisons. Fixing membership in April separates sample inclusion from the early-July activity peak and from which developers returned after the shutdown.
+
+The primary rule excludes accounts explicitly identified as bots by an observed actor-type field or a login ending in \texttt{[bot]}. The actor-type field is empty in this extraction, and no otherwise-eligible account was excluded by the explicit suffix rule. A timing sensitivity flags accounts with at least 1,200 January--April actions that pass either of two tests. The first requires activity in at least 365 distinct hours and in at least 22 hours on ten or more dates. The second requires at least 500 minutes with four or more actions, plus activity in all six four-hour UTC blocks on at least ten dates. Removing flagged accounts changes the July 18--23 gap from $-8.48$ to $-8.44$ percentage points. The tests describe unusual activity, and their ability to identify bots is unknown.
+
+The donor screen applies two requirements. A candidate must have at least 1,000 eligible accounts and pass a documentary check for national disruptions during May 1--September 4. The check considers observed national traffic losses of at least 20\% over an hour or more, documented national interruptions, and flags requiring corroboration. I use the STOP catalogue, IODA signals and network-observatory reports \citep{accessnowstop,ioda,belson2024q3}. A regional or platform-specific report is recorded separately because the evidence can have different implications for access to GitHub. Counts below 1,000 exclude Colombia, Egypt and Jordan. Brazil and India meet the size requirement and have insufficient evidence on coverage or scope for the main comparison. Sri Lanka, Morocco, Peru and Vietnam meet the working screen and supply 13,965 eligible comparison accounts.
+
+The documentary sources observe different margins. IODA's routing signal counts publicly visible network prefixes, while its active probes measure which address blocks respond. Neither series measures the volume of Internet traffic. I check alerts against the documented scope and duration before applying the traffic threshold. For Sri Lanka, IODA recorded one routing alert lasting half an hour. For Morocco, Peru and Vietnam, it recorded half-hour probing alerts beginning at the same UTC time on July 6. Those alerts fall below the duration threshold. The event inventory is available for the study window, while continuous retrieval of historical measurements was incomplete \citep{ioda,iodasignals,cloudflare2024,belson2024q3}. The working comparison is conditional on that documentary evidence. The wider-pool and donor-omission checks in \cref{sec:shock} address how the estimated gap responds to those screening decisions.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Sample and shutdown estimates under the two eligibility designs}
+\label{tab:sample-estimates}
+\begin{threeparttable}
+\begin{tabular}{@{}p{.45\linewidth}rr@{}}
+\toprule
+& May--July eligibility & January--April eligibility \\
+\midrule
+Eligible Bangladesh accounts & 10,241 & 12,586 \\
+Eligible accounts including donors & 59,158 & 26,551 \\
+Donor candidates in the design & 14 & 4 \\
+Activity, July 18--23 (\%) & 2.02 & 1.39 \\
+Synthetic activity, July 18--23 (\%) & 15.28 & 9.86 \\
+Gap, July 18--23 (percentage points) & $-13.26$ & $-8.48$ \\
+Gap, July 19--22 (percentage points) & $-14.47$ & $-9.13$ \\
+Absolute-gap placebo rank & 1 of 15 & 1 of 5 \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[flushleft]\footnotesize
+\item Both estimates use calendar dates in UTC. The comparison changes cohort eligibility and the donor screen at the same time. Each rank compares countries under its respective donor set.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\Cref{tab:sample-estimates} shows the sample and estimates together, so changes in measured activity can be read against the changes in cohort and donor composition. The earlier design required four active days between May 1 and July 17 and also used an automation screen whose thresholds could not be recovered. The revised eligibility window gives more calendar days in which to meet the activity requirement. Across the two samples, 6,872 Bangladesh logins match after spelling normalisation. The January--April comparisons in \cref{sec:shock} report how fit and gaps vary across reference periods and donor sets. The \supplementlink{sample-activity}{replication data and code} provide the extraction rules and activity panels.

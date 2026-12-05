@@ -1,0 +1,58 @@
+\section{Other national outages}
+\label{sec:episodes}
+
+\subsection{Case selection and outage mechanisms}
+
+I examine three episodes with a documented nationwide loss of most Internet connectivity lasting more than one day, a dated onset and recovery, and public GitHub observations on both sides. The cases include two shutdowns during protests and a power failure that could also interrupt offline work. In the last calendar year before each episode, Internet use reached 70.2\% of Iran's population and 90.9\% of Kazakhstan's. The corresponding Venezuelan observation is missing from the World Bank extract \citep{wdiuse}. The GitHub cohorts cover much narrower groups.
+
+\paragraph{Iran, November 2019.} Initial regional restrictions during fuel-price protests were followed by disruptions to major mobile networks around 14:30 UTC on November 16. NetBlocks reported national connectivity at 7\% of its reference level by 18:45 UTC, and IODA detected a marked fall in data-plane reachability during the preceding hours. Probing began to improve on November 21, and fixed service returned unevenly while mobile restrictions remained in place \citep{netblocksiran,iodairan}. The pre-existing restrictions on some GitHub services in Iran also limited the set of activities accessible on the platform, although public repositories remained available for open-source contributions \citep{githubiran}.
+
+\paragraph{Kazakhstan, January 2022.} Early disruptions affected mobile networks on January 4, amid protests sparked by rising fuel prices. National traffic approached zero around 10:30 UTC on January 5. Connectivity returned temporarily on the evening of January 5 and for short periods on January 6 and 7. The regular diurnal pattern became visible again on January 11 \citep{cloudflarekz,cloudflareqone2022}. Activity during the central phase can thus include work published during temporary service returns. The dates also span disruptions to daily life during the protests.
+
+\paragraph{Venezuela, March 2019.} A power-grid failure began around 20:55 UTC on March 7. Network connectivity briefly reached about 2\% of its reference level on March 8. A second wave of grid failure interrupted much of the national telecommunications infrastructure from around 15:40 UTC on March 9 \citep{netblocksve,netblocksve2}. Power availability determines whether many developers can use local equipment as well as whether communication networks function. Backup power and other resources can also differ across locations and employers. The episode shows how public GitHub activity moves during a large network outage with a different immediate cause and a direct channel to local production.
+
+\subsection{A common measurement design}
+
+For each case I set day zero to the UTC date of near-total national disruption. I use dates $-198$ through $-79$ to fix the cohort, dates $-78$ through $-1$ to fit the comparison, and dates through $+28$ to describe activity after onset. A country-associated account enters with at least four active dates in the eligibility window. I exclude explicit bot logins and stable actor IDs that match multiple countries during eligibility. Subsequent events for an included ID follow its frozen assignment. This excluded one otherwise-eligible cross-country ID in the Kazakhstan calendar. The extraction applies the same logic to the 20 candidate lists on each episode's own calendar. Eligibility and the activity rate both use the harmonized historical basket. There were no \texttt{PullRequestReviewEvent} rows in the two 2019 extractions, so I use the six outcome types and the eight eligibility types observed across the three histories. Results with the seven-type definition yield a Kazakhstan gap of $-4.95$ percentage points, close to the six-type gap in \cref{tab:events}. The two 2019 comparisons have the same gaps after harmonization.
+
+I exclude known incomplete GH Archive dates from each case's common fit and follow-up calendar. Iran loses one pre-period date and Kazakhstan loses eight, leaving 77, 70 and 78 fit dates in Iran, Kazakhstan and Venezuela, respectively. All 24 hourly files were present for each central-phase date. File availability establishes archive coverage at the level of the file and leaves open individual omissions \citep{gharchive}. The search is retrospective and available public profile lists are incomplete. Each treated cohort falls below the 1,000-account threshold applied to candidate comparison countries, which further limits the scope of the estimates.
+
+I screen candidate countries for overlapping restrictions using the historical STOP catalogue. It records a national mobile interruption in Bangladesh during the Venezuelan comparison calendar, so that candidate is excluded there. Regional interruptions and platform restrictions are flagged separately. For a strict comparison, I would also require independent documentation sufficient to evaluate interruptions throughout each donor's calendar. The historical records yield zero qualifying donors on that criterion. Catalogue omissions do not establish normal connectivity. The gaps below use eligible countries with incomplete historical coverage. For each case, the exploratory comparison minimizes the pre-period mean squared gap with nonnegative country weights summing to one \citep{accessnowstop,ioda}.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Exploratory same-calendar comparisons for other outages}
+\label{tab:events}
+\begin{threeparttable}
+\begin{tabular}{@{}p{.27\linewidth}rrrr@{}}
+\toprule
+Case & Eligible & Activity (\%) & Comparison (\%) & Gap (pp) \\
+\midrule
+Iran, Nov. 2019 & 933 & 0.83 & 7.66 & $-6.83$ \\
+Kazakhstan, Jan. 2022 & 967 & 3.50 & 8.49 & $-4.99$ \\
+Venezuela, Mar. 2019 & 661 & 2.34 & 7.75 & $-5.41$ \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[flushleft]\footnotesize
+\item Central-phase means cover November 17--20, January 6--10 and March 8--11, respectively. Daily activity uses six public-event types. The exploratory donor pools have nine, twelve and eight candidates with incomplete network coverage.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+The three holdout prediction errors are 1.73, 1.45 and 1.19 percentage points. Excluding every candidate with a catalogued restriction yields gaps of $-8.23$, $-5.44$ and $-5.60$ points for Iran, Kazakhstan and Venezuela, respectively. Iran's holdout error rises to 3.24 points with that screen. Pakistan receives 78.2\% of the weight in the main Iranian fit. An equally weighted difference-in-differences comparison gives gaps of $-6.45$, $-5.56$ and $-5.39$ points. Small cohorts and potentially overlapping disruptions limit interpretation.
+
+For Venezuela, an expanded profile roster raises Colombia's eligible count from 199 to 2,995 under the same rules. Adding Colombia to the eight-country comparison gives it 8.24\% of the weight. The held-out pre-outage RMSPE changes from 1.190 to 1.185 percentage points and the March 8--11 gap from $-5.409$ to $-5.436$ points. The regional gap is $-5.057$ points with Peru alone and $-5.078$ with Peru and Colombia. Excluding October 21 and 22, 2018 from eligibility for all countries because of incomplete archive coverage gives gaps of $-5.433$ with eight donors and $-5.467$ with Colombia added. Colombian Google Web Search traffic averaged 101.5\% of its matched-weekday baseline on March 8--11 \citep{googletraffic}. Historical network coverage remains unverified. The \colombiasupplement{Colombia supplement} provides the underlying series and diagnostics.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{fig_n4_stack.pdf}
+\caption{Activity around other national outages}
+\label{fig:cases}
+\fignote{Each observed series and comparison is scaled to its own mean on available dates $-78$ to $-2$. The figure gives each of the three cases equal weight on dates common to all three and uses six public-event types. Day zero is the UTC date of documented near-total national disruption. The comparison paths use countries with incomplete connectivity evidence.}
+\end{figure}
+
+The case-specific rates in \cref{tab:events} keep the denominators of the treated countries visible. The aligned figure gives the same weight to each case after normalizing its time series. A case with a high ordinary activity rate would dominate an average of gaps expressed in percentage points if every case had the same proportional drop. The normalization makes the plotted change a movement relative to typical pre-outage activity in each separate comparison. Equal episode weights also give a country with 661 fixed eligible accounts the same influence as a country with 967. Reweighting by the number of developers affected would require data on the exposed population that the historical profile lists do not supply.
+
+\Cref{fig:cases} aligns the paths on day zero. The figure omits day $-1$ from fitting and normalization because service had already begun to deteriorate before day zero in Iran and Kazakhstan. On an index with a pre-outage reference of 100, observed activity averages 22.4 over days $+1$ to $+4$, compared with 92.6 for the exploratory paths. Over days $+8$ to $+14$, the averages rise to 84.6 and 96.3. The early difference of 70.3 index points narrows to 11.7. The alignment shows a sharp early decline in visible activity and a subsequent rise across episodes. The elapsed time since day zero includes different degrees of restored access in each country. The exercise cannot assign a common causal effect to connectivity loss or distinguish that channel from local changes associated with protests or the power failure.
+
+The dates of improving connectivity provide another way to read the separate paths in the stacked figure. In Iran, IODA detected a further increase in reachable networks on November 23 \citep{iodairan}. Activity over November 23--29 averages 65.9 on the index, against 90.6 for its exploratory comparison. Following the return of Kazakhstan's regular diurnal traffic pattern on January 11, the index averages 84.4 over January 11--17, against 95.3 in its comparison \citep{cloudflareqone2022}. NetBlocks measured Venezuelan connectivity at 63\% of its reference level late on March 12 \citep{netblocksverecovery}. In the next seven full UTC dates, March 13--19, activity averages 95.7 on the index, against 100.5 for its comparison. Each mean uses the case's own pre-outage reference and the weights used in the figure. The \supplementlink{other-outages}{case-level data and diagnostics} describe different stages of restoration. A causal ranking of the mechanisms would require comparable episodes.

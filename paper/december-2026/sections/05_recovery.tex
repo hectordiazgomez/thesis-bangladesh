@@ -1,0 +1,77 @@
+\section{Recovery and persistence}
+\label{sec:recovery}
+
+\subsection{Cumulative activity}
+
+The daily rate can reach its comparison level while the cumulative balance remains negative. I measure the cumulative balance since July 18 in active account-days. With $N_{\mathrm{BD}}=12{,}586$ fixed, the daily difference in active accounts is $N_{\mathrm{BD}}g_t/100$. For any end date $u$ I sum those differences,
+\begin{equation}
+  C(u)=\frac{N_{\mathrm{BD}}}{100}\sum_{t=\mathrm{Jul.\ 18}}^{u}
+       \left(Y_{\mathrm{BD},t}-\widehat{Y}^{0}_{\mathrm{BD},t}\right).
+  \label{eq:cumulative_activity}
+\end{equation}
+Each eligible account can contribute once per UTC day and can contribute on multiple dates. The gap can be fractional because it subtracts an expected count from an observed one. I report the balance over the six shutdown dates, the additional balance over the 43 dates from July 24 to September 4, and their sum. This unit describes incidence on the public platform. The archive lacks the hours, task completion and output quality needed to value the differences.
+
+Under the May 1--July 17 fit, the shutdown gap sums to $-6{,}401$ account-days. Bangladesh first moves above the synthetic rate on July 27 and the trailing seven-day gap first turns positive on August 2, when the cumulative balance is still $-7{,}693$. The cumulative gap reaches its lowest level, $-9{,}432$, on August 9. Over the full period, negative daily gaps sum to $-9{,}742$ account-days and positive daily gaps to $+8{,}887$. Thirteen of the 43 post-shutdown dates have negative gaps. In net terms the recovery phase adds $5{,}546$ account-days, leaving the September 4 balance at $-855$ under this specification.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Cumulative active account-days through September 4}
+\label{tab:persistence}
+\begin{threeparttable}
+\begin{tabular}{@{}p{.43\linewidth}rrr@{}}
+\toprule
+Reference & Shutdown & Jul. 24--Sep. 4 & Total \\
+\midrule
+Synthetic, May 1--Jul. 17 & $-6{,}401$ & $+5{,}546$ & $-855$ \\
+Synthetic, May 1--Jun. 30 & $-6{,}119$ & $+7{,}624$ & $+1{,}504$ \\
+Synthetic, Jun. 20--Jul. 17 & $-6{,}622$ & $+3{,}845$ & $-2{,}777$ \\
+Synthetic, Jul. 1--17 & $-6{,}780$ & $+1{,}803$ & $-4{,}977$ \\
+\addlinespace
+Own weekdays, May--June & $-7{,}695$ & $-8{,}889$ & $-16{,}583$ \\
+Own weekdays, full pre-period & $-7{,}970$ & $-10{,}712$ & $-18{,}682$ \\
+Own weekdays, Jul. 1--17 & $-8{,}948$ & $-17{,}097$ & $-26{,}045$ \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[flushleft]\footnotesize
+\item Components and totals are rounded independently. Own-weekday expectation is the sum across accounts of the probability of activity on the corresponding weekday in the stated reference.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{fig_persistence.pdf}
+\caption{Cumulative gap under four synthetic-control fit windows}
+\label{fig:persistence}
+\fignote{Each path sums the estimated gap in active accounts since July 18. Shading denotes the main July shutdown window.}
+\end{figure}
+
+\Cref{tab:persistence,fig:persistence} hold the cohort, donor candidates and evaluation dates fixed and vary which pre-shutdown dates determine the weights. The four fits give six-day shutdown gaps of $-8.98$ to $-8.10$ percentage points and shutdown balances of $-6{,}780$ to $-6{,}119$ account-days. All four have positive net gaps in the recovery phase. The size of that addition varies from $+1{,}803$ to $+7{,}624$ account-days, producing a full balance from $-4{,}977$ to $+1{,}504$. The May--June fit puts most weight on Morocco and Vietnam and yields the positive endpoint. The July-only fit puts all its weight on Vietnam and produces the most negative endpoint. The daily comparison therefore depends on which part of the pre-shutdown divergence enters the fit and on how the resulting donor series evolves later.
+
+A one-percentage-point difference in the mean synthetic rate over the 43 recovery dates changes the balance by about 5,412 account-days. For comparison, the main fit's average recovery gap is $+1.02$ percentage points. Refitting through June gives an RMSPE of 3.75 points in the July 1--17 holdout. The holdout gives a historical scale for comparison error. Errors may be serially correlated and change after restoration. Later above-synthetic days can reflect the rescheduling of public contributions, changes in domestic routines, or a drift in the comparison. The \supplementlink{recovery}{recovery estimates} support a large shutdown loss in visible activity, with an uncertain balance by September 4.\footnote{Under May--July eligibility, the same four windows in table order yield $-3{,}633$, $+4{,}494$, $-6{,}885$ and $-10{,}241$ account-days. The sign sensitivity occurs with both eligibility designs.} They leave persistence beyond that date unobserved.
+
+\subsection{Recovery against an account's own history}
+
+A domestic benchmark asks how much public activity returned relative to what the same accounts had previously done on equivalent weekdays. Let $A_{it}$ be one when eligible Bangladesh account $i$ has at least one recorded primary action on UTC date $t$, and zero when an observed date contains no qualifying action for that account. For a reference interval $\mathcal R$ and weekday $d$, I estimate $p_{id}(\mathcal R)$ as the mean of $A_{it}$ over dates in $\mathcal R$ on weekday $d$. An account active on three out of eight reference Mondays, for example, contributes $3/8$ to the expected number of active accounts on each later Monday. Summing $p_{i,d(t)}(\mathcal R)$ over all 12,586 accounts gives the expected count for date $t$. This construction holds cohort membership fixed and compares each date with its corresponding weekday.
+
+An eligible account stays in the denominator even if it has no qualifying event in May--June or ever after eligibility. An account-day with zero recorded actions on a covered date represents zero public participation under the outcome definition. Private work, physical location, connection access and work intentions remain unobserved. A missing archive date would instead leave public activity unmeasured. Source coverage was verified before forming the account-day panel.
+
+For July 28--August 3, Bangladesh's 9.30\% public activity rate was 100.1\% of its synthetic comparison, 79.5\% of its May--June weekday expectation and 70.0\% of its own July 1--17 mean. The differing comparisons were visible before the outage. When eligibility used May--July outcomes, the corresponding first-mobile-week ratios were 94.3\% of the synthetic and 59.7\% of Bangladesh's July mean. In that earlier design the July 1--13 Bangladesh rate was 27.3\% above its synthetic rate, using the synthetic rate as the denominator. The revised estimates use the January--April cohort throughout.
+
+Across the 49 dates beginning July 18, the cohort contributes 55,609 observed active account-days. The May--June weekday benchmark expects 72,192, yielding a deficit of 16,583. Using the full pre-period increases the deficit to 18,682, and the July 1--17 weekdays increase it to 26,045. All three domestic references show a shortfall over July 24--September 4 alone. The first nonnegative trailing seven-day difference under the May--June benchmark occurs on August 19, and the other two rolling comparisons remain negative through September 4. These comparisons describe changes relative to different parts of Bangladesh's own history. Their interpretation remains sensitive to seasonality beyond the day of the week, changing projects or participation, and the course of the protests. An above-reference week leaves the cumulative shortfall and its causes open.
+
+\subsection{Differences by earlier activity}
+
+January--April activity provides a stratification fixed before the period used to fit the synthetic control. The groups contain 3,974 accounts active on 4--7 dates, 4,631 on 8--19 dates and 3,981 on 20 or more dates. I compute group rates with their fixed denominators and compare their phase averages with the corresponding May--June weekday expectations. This allows for different ordinary rates of use across groups. The May--June daily means were 4.76\%, 8.65\% and 22.21\%, respectively.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{fig_recovery_strata.pdf}
+\caption{Recovery by pre-May public activity}
+\label{fig:strata}
+\fignote{Each group is indexed to its own May--June weekday reference. Groups are defined using the number of distinct active UTC days in January--April.}
+\end{figure}
+
+Across the six shutdown dates all three strata were at 10.7--12.5\% of their usual weekday rates. In the first period of fixed-network restoration the groups reached 70.7\%, 58.9\% and 56.4\% of their references in order of prior activity. In the first mobile week they reached 93.5\%, 84.1\% and 74.4\%. At that point the highest-activity group also had the highest absolute rate, 16.51\% compared with 7.27\% and 4.45\% in the other groups. By August 13--September 4 the two lower-activity strata were at 122.2\% and 104.7\% of their references, while the highest-activity stratum was at 91.3\% (\cref{fig:strata}).
+
+These patterns describe differences in the recovery of observed participation. Selection on earlier activity, regression toward usual rates and changes in which accounts or repositories were active could all affect these paths. Group sizes describe coverage. Longer time series and credible group-specific comparisons would be needed to distinguish differential causal effects from different domestic trends. Each group experienced the same national shock, limiting inference on differences between strata. The appendix reports complementary shutdown estimates by repository domain using the earlier eligibility design (\cref{tab:sector_sc}).

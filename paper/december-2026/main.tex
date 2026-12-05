@@ -1,0 +1,62 @@
+\documentclass[12pt,letterpaper]{article}
+
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext,newtxmath,microtype,setspace,amsmath}
+\usepackage{graphicx,booktabs,array,threeparttable,caption,xcolor}
+\usepackage[authoryear,round]{natbib}
+\bibliographystyle{plainnat}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[hidelinks]{hyperref}
+\usepackage[capitalise,noabbrev]{cleveref}
+\input{supplement-links}
+\onehalfspacing
+\setlength{\emergencystretch}{1.5em}
+\graphicspath{{figures/}}
+\captionsetup{font=small,labelfont=bf,justification=raggedright,singlelinecheck=false}
+\captionsetup[table]{position=top}
+\renewcommand{\topfraction}{.9}
+\renewcommand{\bottomfraction}{.7}
+\renewcommand{\textfraction}{.1}
+\newcommand{\fignote}[1]{\par\vspace{3pt}{\footnotesize #1\par}}
+
+\title{Internet Shutdowns and Software Development\\[4pt]\large Evidence from Bangladesh}
+\author{Hector Alberto Diaz Gomez}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+When a nationwide Internet shutdown interrupts collaboration, how much software work is postponed, and how quickly does activity recover? I study Bangladesh using public GitHub events for a cohort fixed before the estimation period. During the shutdown, daily public activity fell by 8.48 percentage points relative to a synthetic comparison. Public commits assigned to the shutdown by their Git author timestamps were 89\% below a synthetic comparison fitted to the commit series. Among matched commits dated during the shutdown and publicly observed within a common follow-up, 29\% appeared after the calendar shutdown window. The cumulative activity balance through early September varies with the synthetic-control fit window. Relative to own-weekday benchmarks, accounts with more frequent prior activity recovered more slowly in proportion to their baseline rates. These findings distinguish delayed publication from a contraction in observed authorship during the shutdown episode.
+\end{abstract}
+
+\noindent\textbf{Keywords} \enspace Internet shutdowns, software development, GitHub, synthetic control, digital economy.
+\clearpage
+
+\input{sections/01_intro}
+\input{sections/02_context_data}
+\input{sections/03_shock}
+\input{sections/04_authorship}
+\input{sections/05_recovery}
+\input{sections/06_other_outages}
+\input{sections/07_limits}
+
+\clearpage
+\label{page:references}
+\begingroup
+\singlespacing
+\raggedright
+\bibliography{references}
+\endgroup
+
+\clearpage
+\appendix
+\label{page:appendix}
+\setstretch{1.18}
+\small
+\setlength{\textfloatsep}{11pt plus 3pt minus 2pt}
+\setlength{\intextsep}{9pt plus 3pt minus 2pt}
+\input{sections/appendix}
+\input{sections/appendix_author}
+
+\end{document}

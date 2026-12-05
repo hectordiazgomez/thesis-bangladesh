@@ -10,19 +10,20 @@ Author: Hector Alberto Diaz Gomez
 This repository contains the manuscript, processed data, empirical results,
 robustness checks, and mechanism analysis for my economics thesis.
 
-## December 2026 manuscript supplement
+## December 2026 review manuscript
 
-The [December 2026 supplement](supplement/) provides the data, code and detailed appendices for the revised analysis, including the January–April eligibility design.
+**[Read the updated thesis (PDF)](paper/december-2026/thesis.pdf)**
 
-## Current manuscript
+The [LaTeX source](paper/december-2026/) builds with Tectonic or XeLaTeX. The
+[replication supplement](supplement/) includes the January–April eligibility
+design. The [Colombia extension](supplement/colombia-2019/) tests the Venezuela
+comparison with an expanded regional donor cohort.
 
-**[Read the current thesis draft (PDF)](paper/latex/thesis.pdf)**
+## October 2026 referee manuscript and replication
 
-The current manuscript is `paper/latex/main.tex` and its included sections,
-with the review PDF at `paper/latex/thesis.pdf`.
-`paper/thesis.docx` and `paper/thesis.txt` are **obsolete historical drafts**,
-retained for provenance only. They are not synchronized and must not be used
-as the current thesis or as an input to revisions.
+The [manuscript reviewed in October](paper/latex/thesis.pdf) and its source are
+in `paper/latex/`. The commands and summaries below describe the October
+design. `paper/thesis.docx` and `paper/thesis.txt` are historical working files.
 
 Install main-analysis dependencies with Python 3.14:
 
@@ -82,7 +83,7 @@ The repository also contains:
 ## Repository structure
 
 `paper/`
-Current thesis manuscript.
+December review manuscript and October referee manuscript.
 
 `results/final/`
 Consolidated final result tables used for manuscript verification.
@@ -160,7 +161,7 @@ and `analysis/tables/make_all_tables.py`.
 
 ## International comparisons and residual-activity audit
 
-The current draft also contains fixed pre-treatment international repository-domain
+The October draft also contains fixed pre-treatment international repository-domain
 comparisons, every country-by-domain trajectory, and a case audit of residual
 publication. The audit distinguishes documented automated publication from
 suggestive patterns and unavailable evidence; it does not classify account

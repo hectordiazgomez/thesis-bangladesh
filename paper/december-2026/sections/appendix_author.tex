@@ -1,0 +1,65 @@
+\subsection{Author-date sampling and recovery of historical metadata}
+\label{app:authorship}
+
+I select the sample within each country and push date from first-listed pairs without a usable cached match. If a stratum has \(M\) such pairs and \(m\) drawn pairs, a sampled qualifying pair contributes \(M/m\) to its author date. Cached pairs contribute one. The country-day rate divides the resulting count by the fixed number of eligible accounts with stable identifiers and multiplies by 1,000. The contribution of a sampled pair without enough metadata to qualify is zero in this observed-commit measure. For a complete push, both the returned list length and the number of distinct valid commit identifiers must equal the reported size. I select the earliest archive listing before applying that condition. The analysis follows author dates from May 1 to September 4 with a uniform 18-day publication horizon.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Mean daily observable commits by Git author date}
+\label{tab:author-phases}
+\begin{threeparttable}
+\begin{tabular}{@{}p{.38\linewidth}rrr@{}}
+\toprule
+Period (UTC) & Bangladesh & Author-date fit & Activity weights \\
+\midrule
+May 1--June 30 & 266.63 & 310.03 & 375.52 \\
+July 1--17 & 341.61 & 250.28 & 327.38 \\
+July 18--23 & 30.98 & 280.73 & 350.70 \\
+July 19--22 & 13.79 & 271.06 & 357.69 \\
+July 28--August 3 & 208.89 & 248.70 & 292.25 \\
+July 24--September 4 & 246.17 & 223.90 & 284.05 \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[flushleft]\footnotesize
+\item Rates are per 1,000 eligible accounts per day. Country weights are fixed within each series. The author-date fit uses May 1--July 17. The alternative applies the active-account weights.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+The relative shutdown gap with fixed active-account weights has a design standard error of about 0.48 percentage points conditional on those weights and the lookup outcomes. This uncertainty reflects the draw within strata. The calculation takes the comparison countries as given and holds the publicly visible frame fixed. Sampling variation is therefore distinct from the sensitivity to the choice of comparison shown in \cref{tab:author-phases}.
+
+The historical Bangladesh file contains 134,479 listed repository--commit pairs first pushed before July 18. Across the earlier sample and the newly audited complement, 110,725 pairs have exact-repository metadata. In the complement, 82,190 satisfy the strict historical conditions, which require an exact linked author login and a nonnegative delay. The 207 separate timestamp recoveries supply timing only. To form the historical uncertainty range, I allow a pair with incomplete metadata or linkage to qualify when its feasible author time could fall in the relevant window. A known author timestamp fixes the feasible date. Otherwise the first observed push determines the latest date and the publication horizon determines the earliest one. The upper limit for the matched pre-outage average allows each pair to occupy only the pre-outage windows that overlap on a single feasible date. This treats repeated use of dates in the six comparison windows consistently.
+
+\clearpage
+\subsection{Audit of residual pushes}
+\label{app:residual-push-audit}
+
+\begin{table}[htbp]
+\centering\small
+\caption{Evidence recorded at the heads of pushes on July 19--22}
+\label{tab:audit}
+\begin{threeparttable}
+\begin{tabular}{@{}lr@{}}
+\toprule
+Category & Pushes \\
+\midrule
+Direct evidence of automation & 113 \\
+\quad Dependency updates & 55 \\
+\quad Profile graphics & 31 \\
+\quad Profile metrics & 15 \\
+\quad Deployments & 8 \\
+\quad Generated data & 4 \\
+Suggestive evidence & 4 \\
+Available head with no identified automation & 48 \\
+Evidence unavailable & 15 \\
+\midrule
+Total & 180 \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[flushleft]\footnotesize
+\item Unit is the push, classified using the available evidence at the head. The five indented rows sum to the direct-evidence total.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+The review uses the historical commit identity, file changes, messages, and workflow evidence where available. The direct category requires corroborating evidence in the public record. Automated workflows may use accounts whose profiles appear regular, while a manually published push may contain machine-generated code. The audit uses AI-assisted case coding. It describes the content and provenance of residual public events from the historical sample. It supplies no adjustment to the author-date estimates for the cohort fixed before May.
