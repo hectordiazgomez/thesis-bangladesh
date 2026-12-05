@@ -1,0 +1,14 @@
+{
+  "primary_frame": 20167,
+  "direct_match": 17418,
+  "legacy_frame": 4044,
+  "excluded_cross_country_ids": 1,
+  "query_accounts": 20167,
+  "candidate_country_search_accounts": 17419,
+  "candidate_city_search_accounts": 0,
+  "pilot_frozen_roster_accounts": 4045,
+  "sha256_of_frames": {
+    "country": "fff3c6a0568759a3ee5c87f8111903fdaa40edbd6978bf887bcaf5935f75ed19"
+  },
+  "query_roster_sha256": "b0dd3ea18033307983235427b76b89311f7816c0794d76948ff3fdecd94ec442"
+}

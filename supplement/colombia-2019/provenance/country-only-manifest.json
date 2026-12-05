@@ -1,0 +1,64 @@
+{
+  "collected_at_utc": "2026-12-05T22:21:23+00:00",
+  "stage": "country",
+  "cutoff": "2018-12-18",
+  "first_creation_date": "2007-01-01",
+  "primary_terms": [
+    "Colombia"
+  ],
+  "city_terms": [
+    "Bogotá",
+    "Bogota",
+    "Medellín",
+    "Medellin",
+    "Barranquilla",
+    "Bucaramanga",
+    "Santiago de Cali",
+    "Cúcuta",
+    "Cucuta",
+    "Ibagué",
+    "Ibague",
+    "Manizales",
+    "Pereira",
+    "Villavicencio"
+  ],
+  "department_terms": [
+    "Antioquia",
+    "Cundinamarca",
+    "Valle del Cauca",
+    "Boyacá",
+    "Boyaca",
+    "Norte de Santander",
+    "Risaralda",
+    "Quindío",
+    "Quindio",
+    "Tolima"
+  ],
+  "legacy_at_cutoff": 1296,
+  "live_explicit_colombia": 17410,
+  "legacy_recovered_live": 1287,
+  "country_only_rows": 17419,
+  "expanded_rows": 17419,
+  "countries": [
+    "CO"
+  ],
+  "geography": "current self-reported public profile geography",
+  "search_status_by_term": [
+    {
+      "term": "Colombia",
+      "status": "done",
+      "n": 28
+    },
+    {
+      "term": "Colombia",
+      "status": "split",
+      "n": 27
+    }
+  ],
+  "sha256": {
+    "colombia-legacy-untouched.csv": "364d54c5003746efe7816cdadcfc10f048f332c241cc0570346eee4f6c0e6b1a",
+    "colombia-country-only.csv": "fff3c6a0568759a3ee5c87f8111903fdaa40edbd6978bf887bcaf5935f75ed19",
+    "colombia-expanded-geography.csv": "fff3c6a0568759a3ee5c87f8111903fdaa40edbd6978bf887bcaf5935f75ed19",
+    "search-slices.csv": "b6fd9b3ecb6f231642732db52156f624f1f356e1e2483dd31d677a0611ca5c04"
+  }
+}

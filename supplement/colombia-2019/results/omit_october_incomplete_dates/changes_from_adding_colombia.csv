@@ -1,0 +1,4 @@
+reference,with_colombia,status,change_in_pre_RMSPE_pp,change_in_holdout_pre_RMSPE_pp,change_in_core_gap_pp,change_in_core_comparison_pct,change_in_core_equal_weight_DiD_pp,colombia_fit_weight
+original_eight,expanded_with_colombia,exploratory,-0.005773605284774108,-0.012000882346531183,-0.0344657691873298,0.034465769187331574,-0.12444732859973495,0.09147481599066899
+original_eight_omit_march6,expanded_with_colombia_omit_march6,exploratory,-0.005928586861670748,-0.012452586583133973,-0.030523019517397998,0.03052301951739711,-0.12704918303194113,0.09176230597771969
+peru_only,peru_and_colombia,exploratory,-0.0026873237673818995,0.0,-0.022991298710461905,0.02299129871046013,-0.45454692373150607,0.06441725976989224

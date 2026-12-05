@@ -2,6 +2,8 @@
 
 This supplement documents the comparison of Iran in November 2019, Kazakhstan in January 2022 and Venezuela in March 2019. It includes both the case-specific exploratory same-calendar fits reported in the paper and the equally weighted event-time figure. The rate measures unique active accounts per fixed country cohort on a UTC day. The six harmonized public events are push, pull request, pull-request review comment, issue, release and creation. No standalone `PullRequestReviewEvent` rows were recovered in the two 2019 extractions. The seven-event basket is retained as a sensitivity.
 
+The [Colombia extension](../colombia-2019/) repeats the Venezuela fit with an expanded Colombian cohort. It reports same-calendar holdout diagnostics and a sensitivity to two partially archived eligibility dates.
+
 ## Files and interpretation
 
 | Path | Content |

@@ -1,0 +1,12 @@
+{
+  "region": "US",
+  "roster_count": 20167,
+  "roster_sha256": "b0dd3ea18033307983235427b76b89311f7816c0794d76948ff3fdecd94ec442",
+  "sql_sha256": "5315b95ebe5de99a7d60b1ce8cd0f8d0371675a9c33e3db14d4c248cf2150d13",
+  "rows": 83533,
+  "estimated_bytes": 12957935804,
+  "maximum_bytes_billed": 16000000000,
+  "actual_bytes_billed": 12958302208,
+  "usd_at_published_rate_before_credits": 0.07365942001342773,
+  "upstream_account_day_export_sha256": "6eee3ec60e1b4d00864125dbac47c28ab48a131c3692b4ed2df66f73a396faf4"
+}

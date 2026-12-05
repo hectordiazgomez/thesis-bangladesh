@@ -1,0 +1,28 @@
+{
+  "dates": [
+    "2018-12-19",
+    "2019-04-04"
+  ],
+  "eligibility_exclusions": [
+    "2018-10-21",
+    "2018-10-22"
+  ],
+  "roster": {
+    "pilot": {
+      "profiles": 4044,
+      "eligible_excluding_bots": 198,
+      "eligible_including_bots": 198
+    },
+    "country": {
+      "profiles": 20167,
+      "eligible_excluding_bots": 2971,
+      "eligible_including_bots": 2971
+    },
+    "expanded": {
+      "profiles": 20167,
+      "eligible_excluding_bots": 2971,
+      "eligible_including_bots": 2971
+    }
+  },
+  "primary_panel": "country"
+}

@@ -14,6 +14,7 @@ This supplement accompanies the manuscript that fixes eligibility using January�
 | [Residual automation](automation/) | Summary of the push-head audit and the documented PyUp sequence |
 | [Recovery and persistence](recovery/) | Four fitting windows, weekday benchmarks and results by pre-May activity |
 | [Other national outages](other-outages/) | Country-calendar diagnostics and normalized paths for Iran, Kazakhstan and Venezuela |
+| [Adding Colombia to the Venezuela comparison](colombia-2019/) | Expanded Colombian cohort, holdout results, regional and archive-coverage checks, and source data |
 | [Detailed appendices from the May–July design](previous-design/) | Country atlas, sector recovery, synthetic difference-in-differences, RDiT and the supporting appendices from the reviewed version |
 
 The current Bangladesh estimates use the January–April cohort. The earlier design is identified explicitly when it supplies a comparison, a historical authorship benchmark, or a supplemental result. The international extension is exploratory because historical documentation of donor connectivity is incomplete.
