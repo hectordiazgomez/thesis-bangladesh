@@ -1,0 +1,44 @@
+[
+  {
+    "country": "IR",
+    "records": 12705,
+    "creation_date_through": "2019-11-16",
+    "location_qualifiers": [
+      "Iran",
+      "ایران"
+    ],
+    "query_status": {
+      "done": 20,
+      "split": 18
+    },
+    "snapshot_scope": "Current public GitHub search location, not historical residence"
+  },
+  {
+    "country": "KZ",
+    "records": 5901,
+    "creation_date_through": "2022-01-05",
+    "location_qualifiers": [
+      "Kazakhstan",
+      "Қазақстан",
+      "Казахстан"
+    ],
+    "query_status": {
+      "done": 12,
+      "split": 9
+    },
+    "snapshot_scope": "Current public GitHub search location, not historical residence"
+  },
+  {
+    "country": "VE",
+    "records": 6051,
+    "creation_date_through": "2019-03-07",
+    "location_qualifiers": [
+      "Venezuela"
+    ],
+    "query_status": {
+      "done": 9,
+      "split": 8
+    },
+    "snapshot_scope": "Current public GitHub search location, not historical residence"
+  }
+]

@@ -1,0 +1,46 @@
+{
+  "observed_dates_with_any_matched_event": {
+    "VE": 227,
+    "KZ": 223,
+    "IR": 227
+  },
+  "common_days_excluded_known_hourly_gap": {
+    "IR": [
+      "2019-09-12"
+    ],
+    "KZ": [
+      "2021-10-22",
+      "2021-10-23",
+      "2021-10-24",
+      "2021-10-25",
+      "2021-10-26",
+      "2021-10-27",
+      "2021-10-28",
+      "2021-10-29"
+    ],
+    "VE": []
+  },
+  "github_productive_types": [
+    "CreateEvent",
+    "IssuesEvent",
+    "PullRequestEvent",
+    "PullRequestReviewCommentEvent",
+    "PushEvent",
+    "ReleaseEvent"
+  ],
+  "pre_country_ambiguous_actors": {
+    "IR": {
+      "all": 0,
+      "would_meet_four_day_requirement": 0
+    },
+    "KZ": {
+      "all": 1,
+      "would_meet_four_day_requirement": 1
+    },
+    "VE": {
+      "all": 0,
+      "would_meet_four_day_requirement": 0
+    }
+  },
+  "post_roster_day_geo_disagreements_assigned_to_frozen_country": {}
+}

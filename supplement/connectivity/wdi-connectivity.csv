@@ -1,0 +1,337 @@
+country_iso3,country,year,indicator,indicator_name,value,observation_status,source_updated,raw_file
+BGD,Bangladesh,2025,IT.NET.USER.ZS,Individuals using the Internet (% of population),,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+BGD,Bangladesh,2024,IT.NET.USER.ZS,Individuals using the Internet (% of population),53.42171316,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+BGD,Bangladesh,2023,IT.NET.USER.ZS,Individuals using the Internet (% of population),44.50274195,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+BGD,Bangladesh,2022,IT.NET.USER.ZS,Individuals using the Internet (% of population),41.61650085,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+BGD,Bangladesh,2021,IT.NET.USER.ZS,Individuals using the Internet (% of population),38.91744466,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+BGD,Bangladesh,2020,IT.NET.USER.ZS,Individuals using the Internet (% of population),36.10910034,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+BGD,Bangladesh,2019,IT.NET.USER.ZS,Individuals using the Internet (% of population),30.38310051,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+BGD,Bangladesh,2018,IT.NET.USER.ZS,Individuals using the Internet (% of population),25.56509972,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+CUB,Cuba,2025,IT.NET.USER.ZS,Individuals using the Internet (% of population),,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+CUB,Cuba,2024,IT.NET.USER.ZS,Individuals using the Internet (% of population),70.47699738,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+CUB,Cuba,2023,IT.NET.USER.ZS,Individuals using the Internet (% of population),69.55580139,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+CUB,Cuba,2022,IT.NET.USER.ZS,Individuals using the Internet (% of population),67.88410187,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+CUB,Cuba,2021,IT.NET.USER.ZS,Individuals using the Internet (% of population),67.64354869,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+CUB,Cuba,2020,IT.NET.USER.ZS,Individuals using the Internet (% of population),71.11907507,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+CUB,Cuba,2019,IT.NET.USER.ZS,Individuals using the Internet (% of population),67.9708086565152,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+CUB,Cuba,2018,IT.NET.USER.ZS,Individuals using the Internet (% of population),62.6789236230601,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+ETH,Ethiopia,2025,IT.NET.USER.ZS,Individuals using the Internet (% of population),,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+ETH,Ethiopia,2024,IT.NET.USER.ZS,Individuals using the Internet (% of population),21.94129944,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+ETH,Ethiopia,2023,IT.NET.USER.ZS,Individuals using the Internet (% of population),20.33749962,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+ETH,Ethiopia,2022,IT.NET.USER.ZS,Individuals using the Internet (% of population),17.9836998,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+ETH,Ethiopia,2021,IT.NET.USER.ZS,Individuals using the Internet (% of population),16.6981031,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+ETH,Ethiopia,2020,IT.NET.USER.ZS,Individuals using the Internet (% of population),16.06959915,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+ETH,Ethiopia,2019,IT.NET.USER.ZS,Individuals using the Internet (% of population),15.98460007,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+ETH,Ethiopia,2018,IT.NET.USER.ZS,Individuals using the Internet (% of population),15.88619995,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+GAB,Gabon,2025,IT.NET.USER.ZS,Individuals using the Internet (% of population),,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+GAB,Gabon,2024,IT.NET.USER.ZS,Individuals using the Internet (% of population),68.72090149,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+GAB,Gabon,2023,IT.NET.USER.ZS,Individuals using the Internet (% of population),68.19789886,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+GAB,Gabon,2022,IT.NET.USER.ZS,Individuals using the Internet (% of population),67.67169952,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+GAB,Gabon,2021,IT.NET.USER.ZS,Individuals using the Internet (% of population),65.76809692,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+GAB,Gabon,2020,IT.NET.USER.ZS,Individuals using the Internet (% of population),63.91790009,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+GAB,Gabon,2019,IT.NET.USER.ZS,Individuals using the Internet (% of population),59.51760101,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+GAB,Gabon,2018,IT.NET.USER.ZS,Individuals using the Internet (% of population),55.42020035,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+IRN,"Iran, Islamic Rep.",2025,IT.NET.USER.ZS,Individuals using the Internet (% of population),,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+IRN,"Iran, Islamic Rep.",2024,IT.NET.USER.ZS,Individuals using the Internet (% of population),85.3404007,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+IRN,"Iran, Islamic Rep.",2023,IT.NET.USER.ZS,Individuals using the Internet (% of population),83.71050262,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+IRN,"Iran, Islamic Rep.",2022,IT.NET.USER.ZS,Individuals using the Internet (% of population),81.71649933,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+IRN,"Iran, Islamic Rep.",2021,IT.NET.USER.ZS,Individuals using the Internet (% of population),78.5957366,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+IRN,"Iran, Islamic Rep.",2020,IT.NET.USER.ZS,Individuals using the Internet (% of population),75.56986637,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+IRN,"Iran, Islamic Rep.",2019,IT.NET.USER.ZS,Individuals using the Internet (% of population),72.4509047672065,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+IRN,"Iran, Islamic Rep.",2018,IT.NET.USER.ZS,Individuals using the Internet (% of population),70.2005650008363,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+IRQ,Iraq,2025,IT.NET.USER.ZS,Individuals using the Internet (% of population),,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+IRQ,Iraq,2024,IT.NET.USER.ZS,Individuals using the Internet (% of population),81.47450256,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+IRQ,Iraq,2023,IT.NET.USER.ZS,Individuals using the Internet (% of population),81.80889893,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+IRQ,Iraq,2022,IT.NET.USER.ZS,Individuals using the Internet (% of population),78.71560926,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+IRQ,Iraq,2021,IT.NET.USER.ZS,Individuals using the Internet (% of population),65.00219727,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+IRQ,Iraq,2020,IT.NET.USER.ZS,Individuals using the Internet (% of population),53.67779922,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+IRQ,Iraq,2019,IT.NET.USER.ZS,Individuals using the Internet (% of population),44.3263465511579,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+IRQ,Iraq,2018,IT.NET.USER.ZS,Individuals using the Internet (% of population),33.92810059,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+KAZ,Kazakhstan,2025,IT.NET.USER.ZS,Individuals using the Internet (% of population),,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+KAZ,Kazakhstan,2024,IT.NET.USER.ZS,Individuals using the Internet (% of population),93.39167254,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+KAZ,Kazakhstan,2023,IT.NET.USER.ZS,Individuals using the Internet (% of population),92.87846096,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+KAZ,Kazakhstan,2022,IT.NET.USER.ZS,Individuals using the Internet (% of population),92.29685266,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+KAZ,Kazakhstan,2021,IT.NET.USER.ZS,Individuals using the Internet (% of population),90.9239507,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+KAZ,Kazakhstan,2020,IT.NET.USER.ZS,Individuals using the Internet (% of population),85.94259898,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+KAZ,Kazakhstan,2019,IT.NET.USER.ZS,Individuals using the Internet (% of population),81.8776204746284,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+KAZ,Kazakhstan,2018,IT.NET.USER.ZS,Individuals using the Internet (% of population),78.9039190578816,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+MRT,Mauritania,2025,IT.NET.USER.ZS,Individuals using the Internet (% of population),,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+MRT,Mauritania,2024,IT.NET.USER.ZS,Individuals using the Internet (% of population),45.77939987,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+MRT,Mauritania,2023,IT.NET.USER.ZS,Individuals using the Internet (% of population),44.95629883,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+MRT,Mauritania,2022,IT.NET.USER.ZS,Individuals using the Internet (% of population),42.46450043,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+MRT,Mauritania,2021,IT.NET.USER.ZS,Individuals using the Internet (% of population),35.63660049,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+MRT,Mauritania,2020,IT.NET.USER.ZS,Individuals using the Internet (% of population),29.90649986,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+MRT,Mauritania,2019,IT.NET.USER.ZS,Individuals using the Internet (% of population),25.0977993,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+MRT,Mauritania,2018,IT.NET.USER.ZS,Individuals using the Internet (% of population),22.96699905,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+PAK,Pakistan,2025,IT.NET.USER.ZS,Individuals using the Internet (% of population),,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+PAK,Pakistan,2024,IT.NET.USER.ZS,Individuals using the Internet (% of population),57.253,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+PAK,Pakistan,2023,IT.NET.USER.ZS,Individuals using the Internet (% of population),,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+PAK,Pakistan,2022,IT.NET.USER.ZS,Individuals using the Internet (% of population),,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+PAK,Pakistan,2021,IT.NET.USER.ZS,Individuals using the Internet (% of population),,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+PAK,Pakistan,2020,IT.NET.USER.ZS,Individuals using the Internet (% of population),18.935,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+PAK,Pakistan,2019,IT.NET.USER.ZS,Individuals using the Internet (% of population),17.070901719916,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+PAK,Pakistan,2018,IT.NET.USER.ZS,Individuals using the Internet (% of population),15.34000015,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+SEN,Senegal,2025,IT.NET.USER.ZS,Individuals using the Internet (% of population),,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+SEN,Senegal,2024,IT.NET.USER.ZS,Individuals using the Internet (% of population),60.11780167,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+SEN,Senegal,2023,IT.NET.USER.ZS,Individuals using the Internet (% of population),59.18740082,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+SEN,Senegal,2022,IT.NET.USER.ZS,Individuals using the Internet (% of population),56.82830048,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+SEN,Senegal,2021,IT.NET.USER.ZS,Individuals using the Internet (% of population),55.04040146,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+SEN,Senegal,2020,IT.NET.USER.ZS,Individuals using the Internet (% of population),53.30879974,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+SEN,Senegal,2019,IT.NET.USER.ZS,Individuals using the Internet (% of population),43.37969971,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+SEN,Senegal,2018,IT.NET.USER.ZS,Individuals using the Internet (% of population),35.29999924,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+SYR,Syrian Arab Republic,2025,IT.NET.USER.ZS,Individuals using the Internet (% of population),,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+SYR,Syrian Arab Republic,2024,IT.NET.USER.ZS,Individuals using the Internet (% of population),,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+SYR,Syrian Arab Republic,2023,IT.NET.USER.ZS,Individuals using the Internet (% of population),,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+SYR,Syrian Arab Republic,2022,IT.NET.USER.ZS,Individuals using the Internet (% of population),,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+SYR,Syrian Arab Republic,2021,IT.NET.USER.ZS,Individuals using the Internet (% of population),,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+SYR,Syrian Arab Republic,2020,IT.NET.USER.ZS,Individuals using the Internet (% of population),,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+SYR,Syrian Arab Republic,2019,IT.NET.USER.ZS,Individuals using the Internet (% of population),,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+SYR,Syrian Arab Republic,2018,IT.NET.USER.ZS,Individuals using the Internet (% of population),33.77000046,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+UGA,Uganda,2025,IT.NET.USER.ZS,Individuals using the Internet (% of population),,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+UGA,Uganda,2024,IT.NET.USER.ZS,Individuals using the Internet (% of population),8.949831061,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+UGA,Uganda,2023,IT.NET.USER.ZS,Individuals using the Internet (% of population),9.286999702,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+UGA,Uganda,2022,IT.NET.USER.ZS,Individuals using the Internet (% of population),9.636899948,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+UGA,Uganda,2021,IT.NET.USER.ZS,Individuals using the Internet (% of population),10,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+UGA,Uganda,2020,IT.NET.USER.ZS,Individuals using the Internet (% of population),7.4,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+UGA,Uganda,2019,IT.NET.USER.ZS,Individuals using the Internet (% of population),11.72579956,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+UGA,Uganda,2018,IT.NET.USER.ZS,Individuals using the Internet (% of population),9.326299667,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+VEN,"Venezuela, RB",2025,IT.NET.USER.ZS,Individuals using the Internet (% of population),,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+VEN,"Venezuela, RB",2024,IT.NET.USER.ZS,Individuals using the Internet (% of population),76.67890167,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+VEN,"Venezuela, RB",2023,IT.NET.USER.ZS,Individuals using the Internet (% of population),76.33190155,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+VEN,"Venezuela, RB",2022,IT.NET.USER.ZS,Individuals using the Internet (% of population),75.82180023,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+VEN,"Venezuela, RB",2021,IT.NET.USER.ZS,Individuals using the Internet (% of population),74.11219788,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+VEN,"Venezuela, RB",2020,IT.NET.USER.ZS,Individuals using the Internet (% of population),72.44110107,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+VEN,"Venezuela, RB",2019,IT.NET.USER.ZS,Individuals using the Internet (% of population),49.05009842,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+VEN,"Venezuela, RB",2018,IT.NET.USER.ZS,Individuals using the Internet (% of population),,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+YEM,"Yemen, Rep.",2025,IT.NET.USER.ZS,Individuals using the Internet (% of population),,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+YEM,"Yemen, Rep.",2024,IT.NET.USER.ZS,Individuals using the Internet (% of population),,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+YEM,"Yemen, Rep.",2023,IT.NET.USER.ZS,Individuals using the Internet (% of population),,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+YEM,"Yemen, Rep.",2022,IT.NET.USER.ZS,Individuals using the Internet (% of population),,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+YEM,"Yemen, Rep.",2021,IT.NET.USER.ZS,Individuals using the Internet (% of population),,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+YEM,"Yemen, Rep.",2020,IT.NET.USER.ZS,Individuals using the Internet (% of population),,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+YEM,"Yemen, Rep.",2019,IT.NET.USER.ZS,Individuals using the Internet (% of population),17.49099922,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+YEM,"Yemen, Rep.",2018,IT.NET.USER.ZS,Individuals using the Internet (% of population),,,2026-11-11,raw/wdi-IT.NET.USER.ZS.json
+BGD,Bangladesh,2025,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+BGD,Bangladesh,2024,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),8.08931134401926,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+BGD,Bangladesh,2023,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),7.89245848428319,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+BGD,Bangladesh,2022,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),7.17020479104462,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+BGD,Bangladesh,2021,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),6.64246518111116,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+BGD,Bangladesh,2020,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),6.04506220711318,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+BGD,Bangladesh,2019,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),4.90288655437254,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+BGD,Bangladesh,2018,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),4.92461851093909,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+CUB,Cuba,2025,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+CUB,Cuba,2024,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),3.08297531927544,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+CUB,Cuba,2023,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),2.97118012807884,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+CUB,Cuba,2022,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),2.89200005063374,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+CUB,Cuba,2021,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),2.67322881654008,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+CUB,Cuba,2020,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),2.07271530590388,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+CUB,Cuba,2019,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),1.6311212347291,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+CUB,Cuba,2018,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),0.880350593981465,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+ETH,Ethiopia,2025,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+ETH,Ethiopia,2024,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),0.593917449513598,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+ETH,Ethiopia,2023,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),0.534823180349513,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+ETH,Ethiopia,2022,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),0.45157652011053,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+ETH,Ethiopia,2021,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),0.399382380284272,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+ETH,Ethiopia,2020,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),0.178274598062049,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+ETH,Ethiopia,2019,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),0.137379985514274,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+ETH,Ethiopia,2018,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+GAB,Gabon,2025,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+GAB,Gabon,2024,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),4.6941021334787,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+GAB,Gabon,2023,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),3.97293291301595,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+GAB,Gabon,2022,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),3.3054859267542,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+GAB,Gabon,2021,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),2.65142494578668,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+GAB,Gabon,2020,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),1.9206136043356,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+GAB,Gabon,2019,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),1.07496298020996,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+GAB,Gabon,2018,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),0.953117951397584,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+IRN,"Iran, Islamic Rep.",2025,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+IRN,"Iran, Islamic Rep.",2024,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),12.0603874696566,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+IRN,"Iran, Islamic Rep.",2023,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),12.0205942239083,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+IRN,"Iran, Islamic Rep.",2022,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),12.2102486068411,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+IRN,"Iran, Islamic Rep.",2021,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),12.068102546673,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+IRN,"Iran, Islamic Rep.",2020,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),10.9026671467968,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+IRN,"Iran, Islamic Rep.",2019,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),9.90926903532027,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+IRN,"Iran, Islamic Rep.",2018,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),11.3875742908004,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+IRQ,Iraq,2025,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+IRQ,Iraq,2024,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),17.6333290365333,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+IRQ,Iraq,2023,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),17.2312565041583,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+IRQ,Iraq,2022,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),14.4912960130678,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+IRQ,Iraq,2021,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),14.8275236561145,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+IRQ,Iraq,2020,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),14.8494851377503,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+IRQ,Iraq,2019,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),11.0677657654898,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+IRQ,Iraq,2018,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),11.1567326014866,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+KAZ,Kazakhstan,2025,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+KAZ,Kazakhstan,2024,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),15.3162031103353,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+KAZ,Kazakhstan,2023,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),14.3457210056574,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+KAZ,Kazakhstan,2022,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),14.4739535470844,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+KAZ,Kazakhstan,2021,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),13.946795830528,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+KAZ,Kazakhstan,2020,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),13.4502836627046,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+KAZ,Kazakhstan,2019,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),13.0799490149564,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+KAZ,Kazakhstan,2018,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),13.0002402717791,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+MRT,Mauritania,2025,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+MRT,Mauritania,2024,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),0.946513083252489,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+MRT,Mauritania,2023,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),0.59041012129361,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+MRT,Mauritania,2022,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),0.415227794850191,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+MRT,Mauritania,2021,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),0.405903092669414,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+MRT,Mauritania,2020,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),0.401227704167555,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+MRT,Mauritania,2019,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),0.242070430744355,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+MRT,Mauritania,2018,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),0.304863077886015,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+PAK,Pakistan,2025,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+PAK,Pakistan,2024,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),1.46559368502535,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+PAK,Pakistan,2023,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),1.35622425766449,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+PAK,Pakistan,2022,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),1.28371909626329,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+PAK,Pakistan,2021,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),1.23144065449307,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+PAK,Pakistan,2020,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),1.03954036154268,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+PAK,Pakistan,2019,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),0.881514330669917,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+PAK,Pakistan,2018,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),0.952870734503035,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+SEN,Senegal,2025,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+SEN,Senegal,2024,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),4.03828584004829,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+SEN,Senegal,2023,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),1.97393200956788,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+SEN,Senegal,2022,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),1.40365165848276,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+SEN,Senegal,2021,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),1.20966034985347,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+SEN,Senegal,2020,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),1.05641006886622,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+SEN,Senegal,2019,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),0.929784903272944,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+SEN,Senegal,2018,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),0.815734181499159,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+SYR,Syrian Arab Republic,2025,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+SYR,Syrian Arab Republic,2024,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+SYR,Syrian Arab Republic,2023,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),6.86124546257849,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+SYR,Syrian Arab Republic,2022,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),7.16283326639858,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+SYR,Syrian Arab Republic,2021,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),7.28562915466706,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+SYR,Syrian Arab Republic,2020,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),7.35459379919522,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+SYR,Syrian Arab Republic,2019,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),7.33616579803782,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+SYR,Syrian Arab Republic,2018,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),6.78669179370865,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+UGA,Uganda,2025,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+UGA,Uganda,2024,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),0.207613333991268,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+UGA,Uganda,2023,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),0.0912969650305002,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+UGA,Uganda,2022,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),0.0850849430150062,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+UGA,Uganda,2021,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),0.0838841644026815,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+UGA,Uganda,2020,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),0.077818750062982,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+UGA,Uganda,2019,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),0.0752797052682096,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+UGA,Uganda,2018,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+VEN,"Venezuela, RB",2025,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+VEN,"Venezuela, RB",2024,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),12.9446636524427,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+VEN,"Venezuela, RB",2023,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),10.638053537183,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+VEN,"Venezuela, RB",2022,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),9.58036143387288,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+VEN,"Venezuela, RB",2021,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),9.2424360147272,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+VEN,"Venezuela, RB",2020,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),9.00606477756336,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+VEN,"Venezuela, RB",2019,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),8.85037434042832,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+VEN,"Venezuela, RB",2018,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),8.73796850144755,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+YEM,"Yemen, Rep.",2025,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+YEM,"Yemen, Rep.",2024,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+YEM,"Yemen, Rep.",2023,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+YEM,"Yemen, Rep.",2022,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),1.27124133725573,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+YEM,"Yemen, Rep.",2021,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),1.09217148089821,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+YEM,"Yemen, Rep.",2020,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),1.08205751326634,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+YEM,"Yemen, Rep.",2019,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),1.08796548403869,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+YEM,"Yemen, Rep.",2018,IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),1.13342507603451,,2026-11-11,raw/wdi-IT.NET.BBND.P2.json
+BGD,Bangladesh,2025,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+BGD,Bangladesh,2024,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),108.077037369691,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+BGD,Bangladesh,2023,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),111.280894357567,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+BGD,Bangladesh,2022,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),109.8665408168,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+BGD,Bangladesh,2021,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),110.012054001037,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+BGD,Bangladesh,2020,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),106.002140470412,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+BGD,Bangladesh,2019,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),100.399571155843,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+BGD,Bangladesh,2018,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),98.9289060885788,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+CUB,Cuba,2025,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+CUB,Cuba,2024,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),72.930002350684,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+CUB,Cuba,2023,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),69.5767786567811,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+CUB,Cuba,2022,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),68.7180442358013,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+CUB,Cuba,2021,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),63.8661095570576,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+CUB,Cuba,2020,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),59.6058696780721,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+CUB,Cuba,2019,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),53.9383385257639,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+CUB,Cuba,2018,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),47.8601543156489,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+ETH,Ethiopia,2025,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+ETH,Ethiopia,2024,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),65.0825091944922,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+ETH,Ethiopia,2023,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),59.8748744402242,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+ETH,Ethiopia,2022,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),56.9642988837987,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+ETH,Ethiopia,2021,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),52.8088633217211,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+ETH,Ethiopia,2020,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),37.4208472347226,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+ETH,Ethiopia,2019,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),36.2199307720652,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+ETH,Ethiopia,2018,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+GAB,Gabon,2025,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+GAB,Gabon,2024,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),125.337107593999,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+GAB,Gabon,2023,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),122.606627765979,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+GAB,Gabon,2022,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),123.233187164275,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+GAB,Gabon,2021,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),132.30865873249,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+GAB,Gabon,2020,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),131.301562643297,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+GAB,Gabon,2019,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),131.975264871196,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+GAB,Gabon,2018,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),132.465314660912,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+IRN,"Iran, Islamic Rep.",2025,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+IRN,"Iran, Islamic Rep.",2024,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),174.066388972063,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+IRN,"Iran, Islamic Rep.",2023,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),166.279821209677,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+IRN,"Iran, Islamic Rep.",2022,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),162.712943709127,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+IRN,"Iran, Islamic Rep.",2021,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),153.624638869213,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+IRN,"Iran, Islamic Rep.",2020,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),145.485569917724,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+IRN,"Iran, Islamic Rep.",2019,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),135.622267599115,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+IRN,"Iran, Islamic Rep.",2018,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),103.024273741245,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+IRQ,Iraq,2025,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+IRQ,Iraq,2024,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),100.080276677726,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+IRQ,Iraq,2023,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),101.388721479182,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+IRQ,Iraq,2022,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),99.1323661916548,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+IRQ,Iraq,2021,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),94.6092832170426,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+IRQ,Iraq,2020,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),88.9799284628949,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+IRQ,Iraq,2019,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),90.3685290100393,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+IRQ,Iraq,2018,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),90.7159740030354,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+KAZ,Kazakhstan,2025,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+KAZ,Kazakhstan,2024,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),127.085151242164,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+KAZ,Kazakhstan,2023,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),127.114775212168,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+KAZ,Kazakhstan,2022,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),125.641583521795,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+KAZ,Kazakhstan,2021,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),123.943942754522,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+KAZ,Kazakhstan,2020,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),124.698460644703,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+KAZ,Kazakhstan,2019,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),133.879728083238,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+KAZ,Kazakhstan,2018,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),137.674831523214,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+MRT,Mauritania,2025,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+MRT,Mauritania,2024,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),92.0748946443443,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+MRT,Mauritania,2023,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),90.7724948884417,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+MRT,Mauritania,2022,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),109.883898247552,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+MRT,Mauritania,2021,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),137.540323142707,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+MRT,Mauritania,2020,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),126.277034284458,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+MRT,Mauritania,2019,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),105.441089704161,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+MRT,Mauritania,2018,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),105.275094895088,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+PAK,Pakistan,2025,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+PAK,Pakistan,2024,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),76.8544559649986,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+PAK,Pakistan,2023,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),76.5397606213172,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+PAK,Pakistan,2022,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),79.1050539061512,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+PAK,Pakistan,2021,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),78.8012296805749,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+PAK,Pakistan,2020,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),74.7332166629945,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+PAK,Pakistan,2019,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),71.6660323753765,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+PAK,Pakistan,2018,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),67.8567658982797,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+SEN,Senegal,2025,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+SEN,Senegal,2024,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),123.894453697506,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+SEN,Senegal,2023,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),123.911572643075,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+SEN,Senegal,2022,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),118.150293497239,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+SEN,Senegal,2021,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),115.325093678501,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+SEN,Senegal,2020,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),113.638091206029,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+SEN,Senegal,2019,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),109.341890091569,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+SEN,Senegal,2018,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),104.055698143919,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+SYR,Syrian Arab Republic,2025,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+SYR,Syrian Arab Republic,2024,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),71.2231424453527,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+SYR,Syrian Arab Republic,2023,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),72.4405852977604,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+SYR,Syrian Arab Republic,2022,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),78.6567844526885,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+SYR,Syrian Arab Republic,2021,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),78.5558300193552,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+SYR,Syrian Arab Republic,2020,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),79.1482419784404,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+SYR,Syrian Arab Republic,2019,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),87.1297289207859,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+SYR,Syrian Arab Republic,2018,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),87.4952069545959,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+UGA,Uganda,2025,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+UGA,Uganda,2024,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),83.165031466902,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+UGA,Uganda,2023,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),76.2966796632588,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+UGA,Uganda,2022,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),70.1401117953081,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+UGA,Uganda,2021,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),65.6220730009172,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+UGA,Uganda,2020,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),62.2824129624858,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+UGA,Uganda,2019,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),59.0598078769828,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+UGA,Uganda,2018,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),58.8753608703264,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+VEN,"Venezuela, RB",2025,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+VEN,"Venezuela, RB",2024,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),71.0075917225029,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+VEN,"Venezuela, RB",2023,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),70.2197325918151,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+VEN,"Venezuela, RB",2022,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),66.4667731210739,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+VEN,"Venezuela, RB",2021,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),60.2344883065715,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+VEN,"Venezuela, RB",2020,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),58.1625657953324,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+VEN,"Venezuela, RB",2019,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),63.8474442929871,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+VEN,"Venezuela, RB",2018,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),69.5499623049054,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+YEM,"Yemen, Rep.",2025,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+YEM,"Yemen, Rep.",2024,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+YEM,"Yemen, Rep.",2023,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),50.8937810578557,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+YEM,"Yemen, Rep.",2022,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),46.4534353720531,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+YEM,"Yemen, Rep.",2021,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),47.8090200303014,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+YEM,"Yemen, Rep.",2020,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),42.0037568704771,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+YEM,"Yemen, Rep.",2019,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),43.3990001198471,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json
+YEM,"Yemen, Rep.",2018,IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),44.8810541777362,,2026-11-11,raw/wdi-IT.CEL.SETS.P2.json

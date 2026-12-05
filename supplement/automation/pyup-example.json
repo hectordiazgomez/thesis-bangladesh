@@ -1,0 +1,36 @@
+{
+  "zobayer1/elastic-migrate": {
+    "one_commit_pushes": 41,
+    "first_push_utc": "2024-07-22T21:24:07+00:00",
+    "last_push_utc": "2024-07-22T21:24:29+00:00",
+    "elapsed_seconds": 22,
+    "push_actor": "zobayer1",
+    "git_author": "pyup-bot",
+    "git_committer": "pyup-bot",
+    "author_to_push_seconds_counts": {
+      "1": 31,
+      "2": 10
+    },
+    "changed_file_counts": {
+      "requirements.txt": 39,
+      "setup.cfg": 2
+    },
+    "github_evidence": "https://api.github.com/repos/zobayer1/elastic-migrate/compare/c6b1edb7842b0d6350a68a3056e4bde20835b2c5...c9533c4a3b9940c9318ed4c0699454357473603a"
+  },
+  "localboy/django-integer-enum": {
+    "one_commit_pushes": 1,
+    "first_push_utc": "2024-07-20T23:43:33+00:00",
+    "last_push_utc": "2024-07-20T23:43:33+00:00",
+    "elapsed_seconds": 0,
+    "push_actor": "localboy",
+    "git_author": "pyup-bot",
+    "git_committer": "pyup-bot",
+    "author_to_push_seconds_counts": {
+      "1": 1
+    },
+    "changed_file_counts": {
+      "requirements_dev.txt": 1
+    },
+    "github_evidence": "https://github.com/localboy/django-integer-enum/commit/64e496f75d543b317aaac75071fc1d14a1d08338"
+  }
+}

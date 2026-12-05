@@ -568,3 +568,7 @@
   identical. This uses the existing installed Python/TeX runtimes, not a fresh
   dependency installation. API refreshes and model retraining were not run.
   Details: `results/evidence_20261020/clean_clone_verification.json`.
+
+## 2026-12-05 — Public supplement for the December manuscript
+
+The [public supplement](../supplement/) groups analyses and supporting data for the December draft by topic. It includes the country-day and hourly series, sample and connectivity checks, authorship and automation results, recovery diagnostics, and the comparative outage extension. The detailed appendices from the May–July eligibility design are available separately within the supplement. The manuscript cites the versioned directories next to the estimates they support.

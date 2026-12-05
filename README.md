@@ -10,6 +10,10 @@ Author: Hector Alberto Diaz Gomez
 This repository contains the manuscript, processed data, empirical results,
 robustness checks, and mechanism analysis for my economics thesis.
 
+## December 2026 manuscript supplement
+
+The [December 2026 supplement](supplement/) provides the data, code and detailed appendices for the revised analysis, including the January–April eligibility design.
+
 ## Current manuscript
 
 **[Read the current thesis draft (PDF)](paper/latex/thesis.pdf)**

@@ -1,0 +1,33 @@
+case_id,country_iso2,country,source,subtype,step_seconds,raw_file,start_inclusive_utc,end_exclusive_utc,rows,nonmissing,missing,alignment
+bangladesh-2024,BD,Bangladesh,gtr,WEB_SEARCH,1800,raw/ioda-signals-bangladesh-2024.json,2024-07-01T00:00:00Z,2024-09-05T00:00:00Z,3168,3168,0,aligned
+bangladesh-2024,BD,Bangladesh,gtr-norm,BLENDED,1800,raw/ioda-signals-bangladesh-2024.json,2024-07-01T00:00:00Z,2024-09-05T00:00:00Z,3168,3168,0,aligned
+bangladesh-2024,BD,Bangladesh,merit-nt,,300,raw/ioda-signals-bangladesh-2024.json,2024-07-01T00:00:00Z,2024-09-05T00:00:00Z,19008,17923,1085,aligned
+bangladesh-2024,BD,Bangladesh,bgp,,300,raw/ioda-signals-bangladesh-2024.json,2024-07-01T00:00:00Z,2024-09-05T00:00:00Z,19008,19008,0,aligned
+bangladesh-2024,BD,Bangladesh,ping-slash24,,600,raw/ioda-signals-bangladesh-2024.json,2024-07-01T00:00:00Z,2024-09-05T00:00:00Z,9504,9159,345,aligned
+bangladesh-2024,BD,Bangladesh,mozilla,,3600,raw/ioda-signals-bangladesh-2024.json,2024-07-01T00:00:00Z,2024-09-05T00:00:00Z,1584,1584,0,aligned
+iran-2019,IR,Iran (Islamic Republic Of),gtr,WEB_SEARCH,1800,raw/ioda-signals-iran-2019.json,2019-11-01T00:00:00Z,2019-12-02T00:00:00Z,1488,1488,0,aligned
+iran-2019,IR,Iran (Islamic Republic Of),gtr-norm,BLENDED,1800,raw/ioda-signals-iran-2019.json,2019-11-01T00:00:00Z,2019-12-02T00:00:00Z,1488,1488,0,aligned
+kazakhstan-2022,KZ,Kazakhstan,gtr,WEB_SEARCH,1800,raw/ioda-signals-kazakhstan-2022.json,2021-12-20T00:00:00Z,2022-01-27T00:00:00Z,1824,1824,0,aligned
+kazakhstan-2022,KZ,Kazakhstan,gtr-norm,BLENDED,1800,raw/ioda-signals-kazakhstan-2022.json,2021-12-20T00:00:00Z,2022-01-27T00:00:00Z,1824,1824,0,aligned
+kazakhstan-2022,KZ,Kazakhstan,merit-nt,,300,raw/ioda-signals-kazakhstan-2022.json,2021-12-20T00:00:00Z,2022-01-27T00:00:00Z,10944,3096,7848,aligned
+kazakhstan-2022,KZ,Kazakhstan,bgp,,300,raw/ioda-signals-kazakhstan-2022.json,2021-12-20T00:00:00Z,2022-01-27T00:00:00Z,10944,2457,8487,aligned
+venezuela-2019,VE,Venezuela,gtr,WEB_SEARCH,1800,raw/ioda-signals-venezuela-2019.json,2019-02-21T00:00:00Z,2019-04-02T00:00:00Z,1920,1920,0,aligned
+venezuela-2019,VE,Venezuela,gtr-norm,BLENDED,1800,raw/ioda-signals-venezuela-2019.json,2019-02-21T00:00:00Z,2019-04-02T00:00:00Z,1920,1920,0,aligned
+ethiopia-2020,ET,,,,,raw/ioda-signals-ethiopia-2020.json,2020-06-15T00:00:00Z,2020-08-07T00:00:00Z,0,0,,no_series
+uganda-2021,UG,,,,,raw/ioda-signals-uganda-2021.json,2021-01-01T00:00:00Z,2021-02-01T00:00:00Z,0,0,,no_series
+gabon-2023,GA,Gabon,gtr,WEB_SEARCH,1800,raw/ioda-signals-gabon-2023.json,2023-08-12T00:00:00Z,2023-09-13T00:00:00Z,1536,1531,5,aligned
+gabon-2023,GA,Gabon,gtr-norm,BLENDED,1800,raw/ioda-signals-gabon-2023.json,2023-08-12T00:00:00Z,2023-09-13T00:00:00Z,1531,1531,0,length_mismatch_raw_only
+gabon-2023,GA,Gabon,merit-nt,,300,raw/ioda-signals-gabon-2023.json,2023-08-12T00:00:00Z,2023-09-13T00:00:00Z,9216,9178,38,aligned
+gabon-2023,GA,Gabon,bgp,,300,raw/ioda-signals-gabon-2023.json,2023-08-12T00:00:00Z,2023-09-13T00:00:00Z,9216,9216,0,aligned
+gabon-2023,GA,Gabon,ping-slash24,,600,raw/ioda-signals-gabon-2023.json,2023-08-12T00:00:00Z,2023-09-13T00:00:00Z,4608,4608,0,aligned
+yemen-2022,YE,Yemen,gtr,WEB_SEARCH,1800,raw/ioda-signals-yemen-2022.json,2022-01-06T00:00:00Z,2022-02-08T00:00:00Z,1584,1584,0,aligned
+yemen-2022,YE,Yemen,gtr-norm,BLENDED,1800,raw/ioda-signals-yemen-2022.json,2022-01-06T00:00:00Z,2022-02-08T00:00:00Z,1584,1584,0,aligned
+yemen-2022,YE,Yemen,merit-nt,,300,raw/ioda-signals-yemen-2022.json,2022-01-06T00:00:00Z,2022-02-08T00:00:00Z,9504,6552,2952,aligned
+yemen-2022,YE,Yemen,bgp,,300,raw/ioda-signals-yemen-2022.json,2022-01-06T00:00:00Z,2022-02-08T00:00:00Z,9504,5913,3591,aligned
+yemen-2022,YE,Yemen,ping-slash24,,600,raw/ioda-signals-yemen-2022.json,2022-01-06T00:00:00Z,2022-02-08T00:00:00Z,4752,845,3907,aligned
+venezuela-2024,VE,Venezuela,gtr,WEB_SEARCH,1800,raw/ioda-signals-venezuela-2024.json,2024-08-16T00:00:00Z,2024-09-13T00:00:00Z,1344,1344,0,aligned
+venezuela-2024,VE,Venezuela,gtr-norm,BLENDED,1800,raw/ioda-signals-venezuela-2024.json,2024-08-16T00:00:00Z,2024-09-13T00:00:00Z,1344,1344,0,aligned
+venezuela-2024,VE,Venezuela,merit-nt,,300,raw/ioda-signals-venezuela-2024.json,2024-08-16T00:00:00Z,2024-09-13T00:00:00Z,8064,8064,0,aligned
+venezuela-2024,VE,Venezuela,bgp,,300,raw/ioda-signals-venezuela-2024.json,2024-08-16T00:00:00Z,2024-09-13T00:00:00Z,8064,8064,0,aligned
+venezuela-2024,VE,Venezuela,ping-slash24,,600,raw/ioda-signals-venezuela-2024.json,2024-08-16T00:00:00Z,2024-09-13T00:00:00Z,4032,4031,1,aligned
+venezuela-2024,VE,Venezuela,mozilla,,3600,raw/ioda-signals-venezuela-2024.json,2024-08-16T00:00:00Z,2024-09-13T00:00:00Z,672,672,0,aligned

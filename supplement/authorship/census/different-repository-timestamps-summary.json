@@ -1,0 +1,70 @@
+{
+  "terminal_exact_pair_misses": 20752,
+  "matched_clock_sha_conflicts": 0,
+  "timestamp_only_pairs_with_verified_different_repository_id": 207,
+  "distinct_sha_values_in_timestamp_supplement": 207,
+  "unverified_name_only_pairs_excluded": 0,
+  "supplemental_pairs_by_original_status": {
+    "repo_unavailable": 207
+  },
+  "supplemental_pairs_by_source": {
+    "3:api-lookups.csv": 117,
+    "5:api-alternate-lookups.csv": 75,
+    "commit_metadata_graphql.parquet": 11,
+    "2:lookups.csv": 4
+  },
+  "supplemental_author_clocks_after_target_push": 0,
+  "supplemental_same_historical_name_different_stable_ids": 0,
+  "inputs": {
+    "integrated_census": {
+      "file": "july-census-pairs.parquet",
+      "sha256": "fb6ea69a7df45afe6c5b56148f17db373c75d08d41ab36c6d1e106ea78c2a061"
+    },
+    "archive_features": {
+      "file": "features.parquet",
+      "sha256": "287dbaa65a344ae0b7c2472efd370e0f44ee8039b33764e43fe3b3e3cf158549"
+    },
+    "live_lookup_exports": [
+      {
+        "file": "july-pilot-export.csv",
+        "sha256": "2abc7a04c372c3fbf77ddf692a828b5986849f6e9de256d81eca438fd20ebdf8"
+      },
+      {
+        "file": "lookups.csv",
+        "sha256": "ec0ee587ebbaa5e7a6ba4b52ef9ded4ae5694bf4ba06f63873be3e2bc116c6cd"
+      },
+      {
+        "file": "api-lookups.csv",
+        "sha256": "e809a6c847663dbdc5b9c630ec2bfb35e72aec1ab75cf7a0d95eecb9a8f375f8"
+      },
+      {
+        "file": "api-rename-lookups.csv",
+        "sha256": "d1b305e95115fd43da57ab30219ada9235f56eddb17b6894d5df298bcd8097c2"
+      },
+      {
+        "file": "api-alternate-lookups.csv",
+        "sha256": "da6ab855158c5281e1e96acf938f83dab75964cc3c376cb1cdd52c09f1bb6952"
+      }
+    ],
+    "historical_records": [
+      {
+        "file": "commit_metadata_graphql.parquet",
+        "sha256": "90728e4cc27236106a294e02084495525d04a8f1900ab464ed2c7a70763b3d22"
+      },
+      {
+        "file": "commit_sha_author_push_master.parquet",
+        "sha256": "fb780647c862435dc7661d115e271bdd694887bf2305fd037d9cab125cf8e250"
+      },
+      {
+        "file": "clean_repo_sha_first_push.parquet",
+        "sha256": "7fd89d1cd93c49fa6ff37f161bddc03da69153f27e1349ab2e77408b03f93898"
+      }
+    ],
+    "alternate_numeric_repo_queue": {
+      "file": "alternate-target-queue.csv",
+      "sha256": "722cae097b02cf602b1b63501e69b2cf1501a4c1e01d283ff8b3b4c35943e641"
+    }
+  },
+  "scope": "Only intrinsic Git timestamps. Separate supplement. No changes to exact repo outcomes or author linkage.",
+  "alternate_queue_terminal_pairs_verified": 401
+}

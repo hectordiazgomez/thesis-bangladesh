@@ -1,0 +1,125 @@
+{
+  "universe_listed_pairs": 203544,
+  "pre_july18_listed_pairs": 134479,
+  "pre_july18_metadata_found": 110725,
+  "pre_july18_linkage_or_metadata_unresolved": 29476,
+  "complement_status": {
+    "found": 96727,
+    "repo_unavailable": 20737,
+    "object_unavailable": 15
+  },
+  "complement_census_attempt_status": {
+    "found": 85714,
+    "repo_unavailable": 18722,
+    "no_census_response": 10745,
+    "repo_id_mismatch": 2283,
+    "object_unavailable": 15
+  },
+  "incremental_attempts_recorded": 106734,
+  "archive_end_exclusive_utc": "2024-08-11T00:00:00+00:00",
+  "historical_legacy_benchmark": [
+    {
+      "cohort": "july_18_23",
+      "strict_observed": 2932,
+      "strict_observed_delayed": 829,
+      "legacy_ipw_baseline": 33787.49716666667,
+      "legacy_ipw_decline_pct": 91.32223382650376,
+      "legacy_ipw_backlog_pct_of_baseline": 2.453570313038329
+    },
+    {
+      "cohort": "from_july_18_1500",
+      "strict_observed": 1097,
+      "strict_observed_delayed": 752,
+      "legacy_ipw_baseline": 30038.262166666667,
+      "legacy_ipw_decline_pct": 96.3479911257405,
+      "legacy_ipw_backlog_pct_of_baseline": 2.5034737223729646
+    }
+  ],
+  "paper_cohorts_in_augmented_observed_metadata": [
+    {
+      "followup": "same_archive_cutoff",
+      "cohort": "july_18_23",
+      "duration_days": 6.0,
+      "strict_observed": 2932,
+      "strict_possible_upper": 15617,
+      "baseline_average_strict_observed": 33482.333333333336,
+      "baseline_average_strict_possible_upper": 67920.5,
+      "observed_only_decline_pct": 91.24314315011897,
+      "decline_possible_lower_pct": 53.357492010712114,
+      "decline_possible_upper_pct": 95.68318843353627,
+      "strict_observed_delayed": 829,
+      "strict_possible_upper_delayed": 12857,
+      "observed_only_backlog_share_pct": 28.274215552523874,
+      "backlog_share_possible_lower_pct": 23.09835608804681,
+      "backlog_share_possible_upper_pct": 85.94251336898395,
+      "observed_only_backlog_pct_of_baseline": 2.475932581361315,
+      "backlog_pct_of_baseline_possible_lower": 1.2205446072982384,
+      "backlog_pct_of_baseline_possible_upper": 38.39935488366999
+    },
+    {
+      "followup": "same_archive_cutoff",
+      "cohort": "from_july_18_1500",
+      "duration_days": 5.375,
+      "strict_observed": 1097,
+      "strict_possible_upper": 13206,
+      "baseline_average_strict_observed": 29746.833333333332,
+      "baseline_average_strict_possible_upper": 63024.33333333333,
+      "observed_only_decline_pct": 96.31221250441223,
+      "decline_possible_lower_pct": 55.60535855357153,
+      "decline_possible_upper_pct": 98.2594024530208,
+      "strict_observed_delayed": 752,
+      "strict_possible_upper_delayed": 12770,
+      "observed_only_backlog_share_pct": 68.55059252506837,
+      "backlog_share_possible_lower_pct": 63.2996632996633,
+      "backlog_share_possible_upper_pct": 97.36942432329394,
+      "observed_only_backlog_pct_of_baseline": 2.528000179290793,
+      "backlog_pct_of_baseline_possible_lower": 1.1931899319310533,
+      "backlog_pct_of_baseline_possible_upper": 42.928939214818385
+    },
+    {
+      "followup": "fixed_14day_followup",
+      "cohort": "july_18_23",
+      "duration_days": 6.0,
+      "strict_observed": 2889,
+      "strict_possible_upper": 12751,
+      "baseline_average_strict_observed": 33451.333333333336,
+      "baseline_average_strict_possible_upper": 56109.16666666667,
+      "observed_only_decline_pct": 91.36357295175081,
+      "decline_possible_lower_pct": 61.881937939693486,
+      "decline_possible_upper_pct": 94.8511087017867,
+      "strict_observed_delayed": 786,
+      "strict_possible_upper_delayed": 9991,
+      "observed_only_backlog_share_pct": 27.206645898234683,
+      "backlog_share_possible_lower_pct": 22.165820642978005,
+      "backlog_share_possible_upper_pct": 82.61121217132462,
+      "observed_only_backlog_pct_of_baseline": 2.3496821252765208,
+      "backlog_pct_of_baseline_possible_lower": 1.4008406231899124,
+      "backlog_pct_of_baseline_possible_upper": 29.867269864679034
+    },
+    {
+      "followup": "fixed_14day_followup",
+      "cohort": "from_july_18_1500",
+      "duration_days": 5.375,
+      "strict_observed": 1064,
+      "strict_possible_upper": 10351,
+      "baseline_average_strict_observed": 29720.0,
+      "baseline_average_strict_possible_upper": 51217.5,
+      "observed_only_decline_pct": 96.41991924629879,
+      "decline_possible_lower_pct": 65.17160161507402,
+      "decline_possible_upper_pct": 97.92258505393664,
+      "strict_observed_delayed": 719,
+      "strict_possible_upper_delayed": 9915,
+      "observed_only_backlog_share_pct": 67.57518796992481,
+      "backlog_share_possible_lower_pct": 62.25108225108225,
+      "backlog_share_possible_upper_pct": 96.6374269005848,
+      "observed_only_backlog_pct_of_baseline": 2.4192462987886945,
+      "backlog_pct_of_baseline_possible_lower": 1.4038170547176259,
+      "backlog_pct_of_baseline_possible_upper": 33.36137281292059
+    }
+  ],
+  "input_sha256": {
+    "clean_repo_sha_first_push.parquet": "7fd89d1cd93c49fa6ff37f161bddc03da69153f27e1349ab2e77408b03f93898",
+    "commit_sha_author_push_master.parquet": "fb780647c862435dc7661d115e271bdd694887bf2305fd037d9cab125cf8e250",
+    "july-census-pairs.parquet": "fb6ea69a7df45afe6c5b56148f17db373c75d08d41ab36c6d1e106ea78c2a061"
+  }
+}

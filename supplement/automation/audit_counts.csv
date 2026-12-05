@@ -1,0 +1,10 @@
+audit_status,activity_kind,push_heads
+direct,,113
+no_direct_evidence,,48
+suggestive,,4
+unavailable,,15
+direct,Dependencies,55
+direct,Deployment,8
+direct,Generated data,4
+direct,Profile graphic,31
+direct,Profile metrics,15

@@ -1,0 +1,62 @@
+{
+  "inputs": {
+    "push_metadata": {
+      "file": "push_metadata.parquet",
+      "bytes": 713722986,
+      "sha256": "525d3ee2e0c4d84522ba5dce941353508f207c51910eedfab0d90a848f0a8904"
+    },
+    "n5_cohort": {
+      "file": "eligible_accounts.parquet",
+      "bytes": 2594218,
+      "sha256": "d980545130ebe92960549c3565af799189397839136e18db447eebb3065b56b6"
+    },
+    "historical_commit_metadata": {
+      "file": "commit_metadata_graphql.parquet",
+      "bytes": 6146049,
+      "sha256": "90728e4cc27236106a294e02084495525d04a8f1900ab464ed2c7a70763b3d22"
+    },
+    "july_metadata_pilot": {
+      "file": "july-pilot-export.csv",
+      "bytes": 9193,
+      "sha256": "2abc7a04c372c3fbf77ddf692a828b5986849f6e9de256d81eca438fd20ebdf8"
+    }
+  },
+  "eligible_identity": "ID-backed N5 accounts only",
+  "push_range_including_end": [
+    "2024-05-01",
+    "2024-09-22"
+  ],
+  "countries": [
+    "BD",
+    "LK",
+    "MA",
+    "VN"
+  ],
+  "sample_cap_per_country_push_day": 32,
+  "prespecified_sampling_seed": "n6-round3-pushday-probability-20261205-v1",
+  "same_followup_days": 18,
+  "network_priority": "July 1 to August 10 first, followed by remaining days",
+  "complete_first_listed_pairs_by_country": [
+    {
+      "country": "BD",
+      "pairs": 744771,
+      "certainty_pairs": 52865
+    },
+    {
+      "country": "LK",
+      "pairs": 327098,
+      "certainty_pairs": 1
+    },
+    {
+      "country": "MA",
+      "pairs": 124499,
+      "certainty_pairs": 0
+    },
+    {
+      "country": "VN",
+      "pairs": 376261,
+      "certainty_pairs": 0
+    }
+  ],
+  "sampled_pairs": 18560
+}

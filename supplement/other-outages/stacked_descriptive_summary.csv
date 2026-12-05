@@ -1,0 +1,3 @@
+window,first_relative_day,last_relative_day,cases,days,treated_index,comparison_index,descriptive_index_gap
+aligned_early_outage,1,4,3,4,22.35728268350177,92.61792697134302,-70.26064428784126
+aligned_later_followup,8,14,3,7,84.62087201241127,96.30481638429795,-11.683944371886687

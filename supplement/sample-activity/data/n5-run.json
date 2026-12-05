@@ -1,0 +1,62 @@
+{
+  "input_sha256": "287dbaa65a344ae0b7c2472efd370e0f44ee8039b33764e43fe3b3e3cf158549",
+  "input_rows": 15439015,
+  "eligibility_window": [
+    "2024-01-01",
+    "2024-04-30"
+  ],
+  "fit_window": [
+    "2024-05-01",
+    "2024-07-17"
+  ],
+  "shutdown_window": [
+    "2024-07-18",
+    "2024-07-23"
+  ],
+  "core_window": [
+    "2024-07-19",
+    "2024-07-22"
+  ],
+  "minimum_eligible_window_days": 4,
+  "minimum_donor_accounts": 1000,
+  "cohort_only": false,
+  "included_donors": [
+    "LK",
+    "MA",
+    "PE",
+    "VN"
+  ],
+  "coverage": {
+    "utc_dates_with_source_rows": 248,
+    "events_with_explicit_actor_type": 0,
+    "excluded_preperiod_cross_country_actor_ids": 0,
+    "ambiguity_by_country": {},
+    "excluded_followup_only_cross_country_actor_ids": 0,
+    "identity_checks_on_compact_account_day_event_type_rows": {
+      "rows_without_resolvable_identity": 0,
+      "rows_joined_by_unique_login_to_actor_id": 0,
+      "rows_with_login_only_identity": 0,
+      "followup_rows_assigned_to_frozen_login_key": 0
+    },
+    "eligible_accounts_all_rosters": 82627,
+    "eligible_accounts_in_primary_design": 26551,
+    "reassigned_geographic_alias_actor_ids": 1
+  },
+  "donor_screen_sha256": "a9a03e79864acab67b4b3d9601a15faa5971ed065686e759374320a55c99f177",
+  "broader_screen_donors": [
+    "BR",
+    "GH",
+    "ID",
+    "IN",
+    "LK",
+    "MA",
+    "MY",
+    "NG",
+    "NP",
+    "PE",
+    "PH",
+    "TH",
+    "TN",
+    "VN"
+  ]
+}

@@ -1,0 +1,211 @@
+case,country,incident_start,incident_end,location_scope,scope_national,full_network_of_affected_network,network,extent,catalog_status,catalog_sources
+IR,BD,2019-09-02,2019-09-09,Refugee Camps in Cox Bazar district and peninsula adjoining the Naf River,False,False,Mobile,Full network,Ended,"https://bdnews24.com/bangladesh/2019/09/03/govt-curbs-3g-4g-mobile-services-at-rohingya-camps-surrounding-areas
+https://www.thedailystar.net/rohingya-crisis/news/3g-4g-services-restricted-ukhia-teknaf-until-further-notice-1798249
+https://globalvoices.org/2019/09/03/bangladesh-cuts-access-to-mobile-phone-services-for-the-rohingya/"
+IR,BD,2019-09-10,,Refugee Camps in Cox Bazar district and peninsula adjoining the Naf River,False,False,Mobile,Full network,Ongoing,https://www.hrw.org/news/2019/09/13/bangladesh-internet-blackout-rohingya-refugees
+IR,BD,2019-09-10,2020-08-28,Cox's Bazar refugee camp,False,False,Mobile,Full network,Ended,"https://www.hrw.org/news/2019/09/13/bangladesh-internet-blackout-rohingya-refugees, https://news.un.org/en/story/2021/07/1095142, https://news.yahoo.com/bangladesh-lift-rohingya-internet-ban-120512911.html, https://clinic.cyber.harvard.edu/files/2021/01/Lockdowns-and-Shutdowns.pdf"
+IR,EG,2019-09-22,2019-09-23,National,True,False,"Broadband, Mobile",Service-based,Ended,"https://netblocks.org/reports/facebook-messenger-social-media-and-news-sites-disrupted-in-egypt-amid-protests-eA1Jd7Bp
+
+https://www.vice.com/en_us/article/pa73nv/sisi-is-already-trying-to-crush-those-anti-government-protests-in-egypt
+https://www.top10vpn.com/assets/2020/01/Top10VPN.com-Cost-of-Internet-Shutdowns-2019-Supporting-Data.pdf"
+IR,ID,2016-09-15,,Nationwide,True,False,"Broadband, Mobile",Service-based,Ongoing,https://explorer.ooni.org/chart/mat?probe_cc=ID&since=2023-01-01&until=2024-04-01&time_grain=day&axis_x=measurement_start_day&test_name=web_connectivity&domain=www.grindr.com; https://ooni.org/post/2023-jordan-blocks-grindr/#conclusion; https://time.com/4496531/indonesia-lgbt-grinder/
+IR,ID,2019-08-22,2019-09-05,Papua,False,False,Mobile,Full network,Ended,https://safenet.or.id/2019/08/keepiton-in-papua-and-west-papua/
+IR,ID,2019-09-25,2019-09-28,Wamena,False,False,Mobile,Full network,Ended,"https://www.kominfo.go.id/content/detail/21719/siaran-pers-no-187hmkominfo092019-tentang-pembatasan-layanan-data-di-wamena/0/siaran_pers
+https://www.theguardian.com/world/2019/sep/28/i-feel-like-im-dying-west-papua-witnesses-unrest-indonesia-police"
+IR,IN,2019-08-03,2020-01-25,"Kashmir Valley, Jammu and Kashmir",False,False,"Broadband, Mobile",Full network,Ended,"https://www.news18.com/news/india/omar-abdullah-mehbooba-put-under-house-arrest-internet-services-snapped-as-kashmir-remains-tense-2257393.html
+
+https://www.livemint.com/politics/news/clampdown-in-kashmir-to-be-lifted-in-phases-1565940804140.html
+
+https://theprint.in/india/mobile-internet-services-again-snapped-in-jammu/278573/"
+IR,IN,2019-10-11,,"Jehanabad, Bihar",False,False,Mobile,Full network,,https://www.hindustantimes.com/india-news/one-dead-12-injured-in-communal-clash/story-mJ41o198Q00wL305dMUtyN.html
+IR,IN,2019-11-09,2019-11-09,"Rajasthan (also in Meerut and Saharanpur in western Uttar Pradesh, Palwal, Haryana, and Maharashtra)",False,False,"Broadband, Mobile","Full network, Service-based",Ended,https://thewire.in/tech/ayodhya-verdict-internet-suspended-in-parts-of-india
+IR,IN,2019-11-10,2019-11-11,"Damoh, Panna, Chhatarpur and Tikamgarh districts, Madhya Pradesh",False,False,"Broadband, Mobile",Full network,Ended,https://wap.business-standard.com/article-amp/pti-stories/internet-services-suspended-in-4-mp-districts-119111000633_1.html
+IR,IN,2019-12-10,2019-12-11,Arunachal Pradesh,False,False,"Broadband, Mobile",Full network,Ended,https://www.hindustantimes.com/india-news/amid-anti-citizenship-bill-protests-internet-shutdown-in-tripura-arunachal/story-jqR4jxiJexKbKIivV6XZBP.html
+IR,IN,2019-12-10,2019-12-11,Tripura,False,False,"Broadband, Mobile",Full network,Ended,https://indianexpress.com/article/north-east-india/north-east-bandh-today-live-updates-citizenship-bill-protests-6159534/
+IR,IN,2019-12-11,2019-12-11,10 districts of Assam,False,False,"Broadband, Mobile",Full network,Ended,https://www.indiatoday.in/india/story/internet-shutdown-blackout-assam-citizenship-amendment-bill-protests-1627435-2019-12-11
+IR,IN,2019-12-12,2019-12-13,"10 districts, Meghalaya",False,False,"Broadband, Mobile",Full network,Ended,https://www.indiatoday.in/india/story/mobile-internet-services-suspended-for-48-hours-in-meghalaya-1627874-2019-12-13
+IR,IN,2019-12-13,2019-12-13,"Aligarh, Uttar Pradesh",False,False,"Broadband, Mobile",Full network,Ended,https://internetshutdowns.in/
+IR,IN,2019-08-03,2020-01-25,"Kashmir Valley, Jammu and Kashmir",False,False,"Broadband, Mobile",Full network,Ended,https://www.news18.com/news/india/omar-abdullah-mehbooba-put-under-house-arrest-internet-services-snapped-as-kashmir-remains-tense-2257393.html;  https://www.livemint.com/politics/news/clampdown-in-kashmir-to-be-lifted-in-phases-1565940804140.html; https://theprint.in/india/mobile-internet-services-again-snapped-in-jammu/278573/; https://www.tribuneindia.com/news/j-k/2g-mobile-internet-services-suspended-in-kashmir-again-38299
+IR,IN,2019-08-05,2021-02-05,Jammu and Kashmir,False,False,Mobile,Full network,Ended,https://indianexpress.com/article/india/jk-4g-internet-mobile-timeline-7176408/; https://www.washingtonpost.com/world/asia_pacific/indias-internet-shutdown-in-kashmir-is-now-the-longest-ever-in-a-democracy/2019/12/15/bb0693ea-1dfc-11ea-977a-15a6710ed6da_story.html; http://jkhome.nic.in/pdf/07(TSTS)%20of%202021%20dated%2005.02.2021.pdf; http://jkhome.nic.in/pdf/02(TSTS)%20of%202021%20dated%2022.01.2021.pdf; http://jkhome.nic.in/pdf/01(TSTS)of2021_0001.pdf
+IR,PK,2016-06-12,2021-12-28,Federally Administered Tribal Area (FATA),False,False,Mobile,Full network,Ended,"https://slate.com/technology/2017/08/the-internet-has-been-shut-down-in-pakistans-fata-for-more-than-a-year.html; https://www.digitalrightsmonitor.pk/mobile-internet-restored-in-former-fatas-kurram-agency/#:~:text=The%20internet%20in%20seven%20districts,border%20joining%20Pakistan%20and%20Afghanistan.;"
+IR,PK,2019-05-31,,Nationwide,True,False,"Broadband, Mobile",Service-based,Ongoing,https://explorer.ooni.org/chart/mat?probe_cc=PK&since=2019-01-01&until=2019-12-31&time_grain=day&axis_x=measurement_start_day&test_name=web_connectivity&domain=www.grindr.com; https://ooni.org/post/2023-jordan-blocks-grindr/#conclusion; https://explorer.ooni.org/chart/mat?probe_cc=PK&since=2023-01-01&until=2024-04-01&time_grain=day&axis_x=measurement_start_day&test_name=web_connectivity&domain=www.grindr.com
+IR,PK,2019-09-07,2019-09-07,Azad Kashmir.,False,False,Mobile,Full network,Ended,"https://netblocks.org/reports/pakistan-shuts-down-internet-in-kashmir-restricts-access-in-punjab-and-beyond-3Anw7dB2
+https://www.top10vpn.com/assets/2020/01/Top10VPN.com-Cost-of-Internet-Shutdowns-2019-Supporting-Data.pdf"
+IR,PK,2019-09-08,2019-09-10,"Faisalabad, Jhang, Multan, Rahimyar Khan, Lahore  Karachi & Islamabad",False,False,Mobile,Full network,Ended,"https://www.indiatoday.in/world/story/pakistan-shuts-internet-services-ahead-muharram-1597032-2019-09-09
+https://twitter.com/arsalanashraff/status/1171321094084747264?s=20
+http://digitalrightsmonitor.pk/reports-of-arbitrary-network-shutdowns-in-karachi-pta-interior-ministry-deny-issuance-of-notices-to-telcos/
+https://netblocks.org/reports/pakistan-shuts-down-internet-in-kashmir-restricts-access-in-punjab-and-beyond-3Anw7dB2"
+IR,PK,2019-10-22,2019-10-23,Islamabad and Khyber Pakhtunkhwa,False,False,Mobile,Full network,Ended,http://digitalrightsmonitor.pk/network-shutdowns-expected-in-islamabad-and-areas-of-kpk-during-jui-f-azadi-march/
+KZ,ID,2016-09-15,,Nationwide,True,False,"Broadband, Mobile",Service-based,Ongoing,https://explorer.ooni.org/chart/mat?probe_cc=ID&since=2023-01-01&until=2024-04-01&time_grain=day&axis_x=measurement_start_day&test_name=web_connectivity&domain=www.grindr.com; https://ooni.org/post/2023-jordan-blocks-grindr/#conclusion; https://time.com/4496531/indonesia-lgbt-grinder/
+KZ,IN,2020-06-29,,Nationwide,True,False,"Broadband, Mobile",Service-based,Ongoing,https://www.nytimes.com/2020/06/29/world/asia/tik-tok-banned-india-china.html; https://explorer.ooni.org/chart/mat?probe_cc=IN&since=2020-03-29&until=2021-03-30&time_grain=day&axis_x=measurement_start_day&test_name=web_connectivity&domain=www.tiktok.com; https://explorer.ooni.org/chart/mat?probe_cc=IN&since=2023-03-29&until=2024-03-30&time_grain=day&axis_x=measurement_start_day&test_name=web_connectivity&domain=www.tiktok.com
+KZ,IN,2021-01-01,2022-01-01,Pulwama and Shupiyan districts in Jammu and Kashmir,False,False,"Broadband, Mobile",Full network,Ended,https://www.accessnow.org/keepiton-data-dashboard/
+KZ,IN,2021-10-18,2021-10-20,"Kulgam, Srinagar, and multiple areas in Jammu and Kashmir",False,False,Mobile,Full network,Ended,https://www.indiatoday.in/india/story/internet-services-jammu-kashmir-districts-terror-attacks-1866205-2021-10-18; https://twocircles.net/2021nov11/444084.html
+KZ,IN,2021-10-20,2021-10-22,"Sringagar, Kulgam, Pulwama, Anantnag, Jammu and Kashmir",False,False,Mobile,Full network,Ended,http://jkhome.nic.in/pdf/46(TSTS)of2021.pdf
+KZ,IN,2021-10-22,2021-10-24,"Srinagar, Kulgam, Pulwama, Anantnag, Jammu and Kashmir",False,False,Mobile,Full network,Ended,http://jkhome.nic.in/pdf/47(TSTS)of2021.pdf
+KZ,IN,2021-10-24,2021-10-26,"Srinagar, Kulgam, Pulwama, Shopian, Anantnag, Jammu and Kashmir",False,False,Mobile,Full network,Ended,http://jkhome.nic.in/pdf/48(TSTS)of2021.pdf
+KZ,IN,2021-10-25,2021-10-25,"Jaipur, Jodhpur, Bikaner, in Rajasthan",False,False,Mobile,Full network,Ended,https://www.opindia.com/2021/10/rajasthan-mobile-internet-shut-12-hours-to-stop-cheating-patwari-exams/
+KZ,IN,2021-10-26,2021-10-27,"Srinagar, Kulgam, Pulwama, Anantnag, Jammu and Kashmir",False,False,Mobile,Full network,Ended,http://jkhome.nic.in/pdf/49(TSTS)of2021.pdf
+KZ,IN,2021-10-27,2021-10-27,"Jaipur, Bharatpur, Sawai Madhopur, Hanumangarh, Ajmer, Bikaner, in Rajasthan",False,False,Mobile,"Full network, Service-based",Ended,https://www.livemint.com/news/india/rpsc-ras-2021-exam-no-internet-in-jaipur-parts-of-rajasthan-till-1-pm-today-11635302827729.html
+KZ,IN,2021-10-28,2021-10-30,"Srinagar, Kulgam, Pulwama, Anantnag, Jammu and Kashmir",False,False,Mobile,Full network,Ended,http://jkhome.nic.in/pdf/50(TSTS)of2021.pdf
+KZ,IN,2021-10-30,2021-11-01,"Srinagar, Kulgam, Pulwama, Anantnag, Jammu and Kashmir",False,False,Mobile,Full network,Ended,http://jkhome.nic.in/pdf/51(TSTS)of2021.pdf
+KZ,IN,2021-11-01,2021-11-03,"Srinagar, Kulgam, Pulwama, Anantnag, Jammu and Kashmir",False,False,Mobile,Full network,Ended,http://jkhome.nic.in/pdf/52(TSTS)of2021.pdf
+KZ,IN,2021-11-03,2021-11-05,"Srinagar, Kulgam, Pulwama, Anantnag, Jammu and Kashmir",False,False,Mobile,Full network,Ended,http://jkhome.nic.in/pdf/53(TSTS)of2021.pdf
+KZ,IN,2021-11-05,2021-11-07,"Srinagar, Kulgam, Pulwama, Anantnag, Jammu and Kashmir",False,False,Mobile,Full network,Ended,http://jkhome.nic.in/pdf/54(TSTS)of2021.pdf
+KZ,IN,2021-11-07,2021-11-09,"Srinagar, Kulgam, Pulwama, Anantnag, Jammu and Kashmir",False,False,Mobile,Full network,Ended,http://jkhome.nic.in/pdf/55(TSTS)of2021.pdf
+KZ,IN,2021-11-09,2021-11-11,"Srinagar, Kulgam, Pulwama, Anantnag, Jammu and Kashmir",False,False,Mobile,Full network,Ended,http://jkhome.nic.in/pdf/56(TSTS)of2021.pdf
+KZ,IN,2021-11-11,2021-11-12,"Kulgam, Jammu and Kashmir",False,False,Mobile,Full network,Ended,http://jkhome.nic.in/pdf/58(TSTS)of2021.pdf
+KZ,IN,2021-11-11,2021-11-13,"Srinagar, Kulgam, Pulwama, Anantnag, Jammu and Kashmir",False,False,Mobile,Full network,Ended,http://jkhome.nic.in/pdf/57(TSTS)of2021.pdf
+KZ,IN,2021-11-13,2021-11-15,"Srinagar, Kulgam, Pulwama, Anantnag, Jammu and Kashmir",False,False,Mobile,Full network,Ended,http://jkhome.nic.in/pdf/59(TSTS)of2021.pdf
+KZ,IN,2021-11-13,2021-11-16,"Amravati, in Maharashtra",False,False,"Broadband, Mobile",Full network,Ended,https://www.indiatvnews.com/news/india/amravati-four-day-curfew-internet-services-shut-fresh-violence-744969
+KZ,IN,2021-11-15,2021-11-17,"Srinagar, Kulgam, Pulwama, Anantnag, Jammu and Kashmir",False,False,Mobile,Full network,Ended,http://jkhome.nic.in/pdf/60(TSTS)of2021.pdf
+KZ,IN,2021-11-17,2021-11-19,"Srinagar, Kulgam, Pulwama, Anantnag, Jammu and Kashmir",False,False,Mobile,Full network,Ended,http://jkhome.nic.in/pdf/61(TSTS)of2021.pdf
+KZ,IN,2021-11-18,2021-11-20,"Kulgam, Jammu and Kashmir",False,False,Mobile,Full network,Ended,http://jkhome.nic.in/pdf/62(TSTS)of2021.pdf
+KZ,IN,2021-11-19,2021-11-21,"Srinagar, Kulgam, Pulwama, Anantnag, Jammu and Kashmir",False,False,Mobile,Full network,Ended,http://jkhome.nic.in/pdf/63(TSTS)of2021.pdf
+KZ,IN,2021-11-20,2021-11-21,"Kulgam, Jammu and Kashmir",False,False,Mobile,Full network,Ended,http://jkhome.nic.in/pdf/64(TSTS)of2021.pdf
+KZ,IN,2021-11-21,2021-11-23,"Srinagar, Kulgam, Pulwama, Anantnag, Jammu and Kashmir",False,False,Mobile,Full network,Ended,http://jkhome.nic.in/pdf/65(TSTS)of2021.pdf
+KZ,IN,2021-11-23,2021-11-25,"Srinagar, Kulgam, Pulwama, Anantnag, Jammu and Kashmir",False,False,Mobile,Full network,Ended,http://jkhome.nic.in/pdf/66(TSTS)of2021.pdf
+KZ,IN,2021-11-24,2021-11-29,"Srinagar, Jammu and Kashmir",False,False,Mobile,Full network,Ended,http://jkhome.nic.in/pdf/67(TSTS)of2021.pdf
+KZ,IN,2021-11-25,2021-11-27,"Srinagar, Kulgam, Pulwama, Anantnag, Jammu and Kashmir",False,False,Mobile,Full network,Ended,http://jkhome.nic.in/pdf/68(TSTS)of2021.pdf
+KZ,IN,2021-11-27,2021-11-29,"Srinagar, Kulgam, Pulwama, Anantnag, Jammu and Kashmir",False,False,Mobile,Full network,Ended,http://jkhome.nic.in/pdf/69(TSTS)of2021.pdf
+KZ,IN,2021-11-29,2021-11-30,"Srinagar, Kulgam, Pulwama, Jammu and Kashmir",False,False,Mobile,Full network,Ended,http://jkhome.nic.in/pdf/70(TSTS)of2021.pdf
+KZ,IN,2021-12-01,2021-12-02,"Pulwama, Jammu and Kashmir",False,False,Mobile,Full network,Ended,http://jkhome.nic.in/pdf/71(TSTS)of2021.pdf
+KZ,IN,2021-12-01,2021-12-07,"Srinagar, Jammu and Kashmir",False,False,Mobile,Full network,Ended,http://jkhome.nic.in/pdf/72(TSTS)of2021.pdf
+KZ,IN,2021-12-05,2021-12-06,"Mon, Nagaland",False,False,Mobile,Full network,Ended,https://news.abplive.com/news/nagaland-civilian-killings-internet-sms-suspended-in-mon-district-governor-condemns-incident-1497824
+KZ,IN,2021-12-08,2021-12-08,"Shopian, Jammu and Kashmir",False,False,Mobile,Full network,Ended,http://jkhome.nic.in/pdf/74(TSTS)of2021.pdf
+KZ,IN,2021-12-08,2021-12-09,"Srinagar, Jammu and Kashmir",False,False,Mobile,Full network,Ended,http://jkhome.nic.in/pdf/73(TSTS)of2021.pdf
+KZ,IN,2021-12-10,2021-12-12,"Srinagar, Jammu and Kashmir",False,False,Mobile,Full network,Ended,http://jkhome.nic.in/pdf/75(TSTS)of2021.pdf
+KZ,IN,2021-12-13,2021-12-15,"Srinagar, Jammu and Kashmir",False,False,Mobile,Full network,Ended,http://jkhome.nic.in/pdf/76(TSTS)of2021.pdf
+KZ,IN,2021-12-16,2021-12-18,"Kulgam, Jammu and Kashmir",False,False,Mobile,Full network,Ended,http://jkhome.nic.in/pdf/77(TSTS)of2021.pdf
+KZ,IN,2021-12-16,2021-12-18,"Srinagar, Jammu and Kashmir",False,False,Mobile,Full network,Ended,http://jkhome.nic.in/pdf/78(TSTS)of2021.pdf
+KZ,IN,2021-12-19,2021-12-21,"Srinagar, Jammu and Kashmir",False,False,Mobile,Full network,Ended,http://jkhome.nic.in/pdf/79(TSTS)of2021.pdf
+KZ,IN,2021-12-22,2021-12-24,"Srinagar, Jammu and Kashmir",False,False,Mobile,Full network,Ended,http://jkhome.nic.in/pdf/80(TSTS)of2021.pdf
+KZ,IN,2021-12-24,2021-12-24,"Anantnag, Jammu and Kashmir",False,False,Mobile,Full network,Ended,http://jkhome.nic.in/pdf/81(TSTS)of2021.pdf
+KZ,IN,2021-12-25,2021-12-25,"Shopian, Jammu and Kashmir",False,False,Mobile,Full network,Ended,http://jkhome.nic.in/pdf/82(TSTS)of2021.pdf
+KZ,IN,2021-12-25,2021-12-26,"Anantnag, Jammu and Kashmir",False,False,Mobile,Full network,Ended,http://jkhome.nic.in/pdf/84(TSTS)of2021.pdf
+KZ,IN,2021-12-25,2021-12-27,"Srinagar, Jammu and Kashmir",False,False,Mobile,Full network,Ended,http://jkhome.nic.in/pdf/83(TSTS)of2021.pdf
+KZ,IN,2021-12-28,2021-12-30,"Srinagar, Jammu and Kashmir",False,False,Mobile,Full network,Ended,http://jkhome.nic.in/pdf/85(TSTS)of2021.pdf
+KZ,IN,2021-12-31,2022-01-02,"Srinagar, Jammu & Kashmir",False,False,Mobile,Full network,Ended,https://jkhome.nic.in/pdf/01(TSTS)of2022.pdf
+KZ,IN,2022-01-03,2022-01-05,"Srinagar, Jammu & Kashmir",False,False,Mobile,Full network,Ended,https://jkhome.nic.in/pdf/02(TSTS)of2022.pdf
+KZ,IN,2022-01-05,2022-01-05,"Pulwama, Jammu & Kashmir",False,False,Mobile,Full network,Ended,https://jkhome.nic.in/pdf/03(TSTS)of2022.pdf
+KZ,IN,2022-01-06,2022-01-08,"Srinagar, Jammu & Kashmir",False,False,Mobile,Full network,Ended,https://jkhome.nic.in/pdf/04(TSTS)of2022.pdf
+KZ,IN,2022-01-09,2022-01-10,"Kulgam, Jammu & Kashmir",False,False,Mobile,Full network,Ended,https://jkhome.nic.in/pdf/06(TSTS)of2022.pdf
+KZ,IN,2022-01-09,2022-01-11,"Srinagar, Jammu & Kashmir",False,False,Mobile,Full network,Ended,https://jkhome.nic.in/pdf/05(TSTS)of2022.pdf
+KZ,IN,2022-01-12,2022-01-14,Itanagar,False,False,Mobile,Full network,Ended,https://twitter.com/netshutdowns/status/1481559939793715202; https://arunachal24.in/itanagar-48-hr-internet-shutdown-over-anya-bandh-call/
+KZ,IN,2022-01-12,2022-01-14,"Srinagar, Jammu & Kashmir",False,False,Mobile,Full network,Ended,https://jkhome.nic.in/pdf/07(TSTS)of2022.pdf
+KZ,IN,2022-01-15,2022-01-17,"Srinagar, Jammu & Kashmir",False,False,Mobile,Full network,Ended,https://jkhome.nic.in/pdf/08(TSTS)of2022.pdf
+KZ,IN,2022-01-18,2022-01-20,"Srinagar, Jammu & Kashmir",False,False,Mobile,Full network,Ended,https://jkhome.nic.in/pdf/09(TSTS)of2022.pdf
+KZ,IN,2022-01-21,2022-01-23,"Srinagar, Jammu & Kashmir",False,False,Mobile,Full network,Ended,https://jkhome.nic.in/pdf/10(TSTS)of2022.pdf
+KZ,IN,2022-01-24,2022-01-26,"Srinagar, Jammu & Kashmir",False,False,Mobile,Full network,Ended,https://jkhome.nic.in/pdf/11(TSTS)of2022.pdf
+KZ,IN,2022-01-26,2022-01-26,Kashmir Valley,False,False,Mobile,Full network,Ended,https://jkhome.nic.in/pdf/12(TSTS)of2022.pdf
+KZ,IN,2022-01-27,2022-01-29,"Srinagar, Jammu & Kashmir",False,False,Mobile,Full network,Ended,https://jkhome.nic.in/pdf/13(TSTS)of2022.pdf
+KZ,IN,2022-01-30,2022-01-30,"Pulwama, Jammu & Kashmir",False,False,Mobile,Full network,Ended,https://jkhome.nic.in/pdf/14(TSTS)of2022.pdf
+KZ,IN,2022-01-30,2022-02-01,"Srinagar, Jammu & Kashmir",False,False,Mobile,Full network,Ended,https://jkhome.nic.in/pdf/15(TSTS)of2022.pdf
+KZ,IN,2022-02-02,2022-02-04,"Srinagar, Jammu & Kashmir",False,False,Mobile,Full network,Ended,https://jkhome.nic.in/pdf/16(TSTS)of2022.pdf
+KZ,JO,2021-03-15,,Entire country,True,False,"Broadband, Mobile",Service-based,Ongoing,https://jordanopensource.org/blog/78/blocking-clubhouse-in-jordan-a-quick-analysis-of-internet-censorship-methods-in-use; https://jordanopensource.org/blog/74/josa-in-light-of-the-latest-internet-shutdowns-the-right-to-internet-access-without-restrictions-must-be-ensured; https://www.accessnow.org/jordanprotests/; https://arabic.rt.com/middle_east/1211951-%D8%B1%D9%88%D9%8A%D8%AA%D8%B1%D8%B2-%D8%A7%D9%84%D8%B4%D8%B1%D8%B7%D8%A9-%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86%D9%8A%D8%A9-%D8%AA%D8%B3%D8%AA%D8%AE%D8%AF%D9%85-%D8%A7%D9%84%D8%BA%D8%A7%D8%B2-%D8%A7%D9%84%D9%85%D8%B3%D9%8A%D9%84-%D9%84%D9%84%D8%AF%D9%85%D9%88%D8%B9-%D9%84%D8%AA%D9%81%D8%B1%D9%8A%D9%82-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%A5%D8%BA%D9%84%D8%A7%D9%82/
+KZ,JO,2021-03-15,,Nationwide,True,False,"Broadband, Mobile",Service-based,Ongoing,https://jordanopensource.org/blog/78/blocking-clubhouse-in-jordan-a-quick-analysis-of-internet-censorship-methods-in-use; https://jordanopensource.org/blog/74/josa-in-light-of-the-latest-internet-shutdowns-the-right-to-internet-access-without-restrictions-must-be-ensured
+KZ,NG,2021-06-04,2022-01-13,Entire country,True,False,"Broadband, Mobile",Service-based,Ended,https://nypost.com/2021/06/04/nigeria-announces-twitter-ban-in-statement-on-twitter/?utm_source=twitter_sitebuttons&utm_medium=site%20buttons&utm_campaign=site%20buttons
+KZ,NG,2021-09-02,,"Kaduna, Katsina, Sokoto, and Zamfara States",False,False,Mobile,Full network,Ongoing,https://www.news24.com/fin24/international/nigeria-cuts-cellphone-network-in-tense-northern-state-20210905; https://humanglemedia.com/birnin-gwari-is-still-offline-three-years-after-nigerias-telecom-shutdown/; https://advocacyassembly.org/documents/30/Muhammed_Bello_Buhari_Nigeria.pdf
+KZ,NG,2021-06-04,2022-01-13,Nationwide,True,False,"Broadband, Mobile",Service-based,Ended,https://nypost.com/2021/06/04/nigeria-announces-twitter-ban-in-statement-on-twitter/?utm_source=twitter_sitebuttons&utm_medium=site%20buttons&utm_campaign=site%20buttons
+KZ,PK,2016-06-12,2021-12-28,Federally Administered Tribal Area (FATA),False,False,Mobile,Full network,Ended,"https://slate.com/technology/2017/08/the-internet-has-been-shut-down-in-pakistans-fata-for-more-than-a-year.html; https://www.digitalrightsmonitor.pk/mobile-internet-restored-in-former-fatas-kurram-agency/#:~:text=The%20internet%20in%20seven%20districts,border%20joining%20Pakistan%20and%20Afghanistan.;"
+KZ,PK,2019-05-31,,Nationwide,True,False,"Broadband, Mobile",Service-based,Ongoing,https://explorer.ooni.org/chart/mat?probe_cc=PK&since=2019-01-01&until=2019-12-31&time_grain=day&axis_x=measurement_start_day&test_name=web_connectivity&domain=www.grindr.com; https://ooni.org/post/2023-jordan-blocks-grindr/#conclusion; https://explorer.ooni.org/chart/mat?probe_cc=PK&since=2023-01-01&until=2024-04-01&time_grain=day&axis_x=measurement_start_day&test_name=web_connectivity&domain=www.grindr.com
+VE,BD,2018-12-28,2018-12-31,Nationwide,True,True,Mobile,Full network,,https://www.accessnow.org/sudan-bangladesh-drc-gabon-start-2019-with-major-digital-rights-violations/
+VE,ID,2016-09-15,,Nationwide,True,False,"Broadband, Mobile",Service-based,Ongoing,https://explorer.ooni.org/chart/mat?probe_cc=ID&since=2023-01-01&until=2024-04-01&time_grain=day&axis_x=measurement_start_day&test_name=web_connectivity&domain=www.grindr.com; https://ooni.org/post/2023-jordan-blocks-grindr/#conclusion; https://time.com/4496531/indonesia-lgbt-grinder/
+VE,ID,2018-04-27,,Nationwide,True,False,"Broadband, Mobile",Service-based,Ongoing,https://twitter.com/InternetIntel/status/991334539388772353
+VE,IN,2018-12-15,2018-12-24,"Srinagar, Baramulla, Kupwara, and Bandipora, Jammu and Kashmir (speed slowed down in Budgam and Ganderbal)",False,False,Mobile,Full network,,https://economictimes.indiatimes.com/news/politics-and-nation/mobile-internet-services-suspended-in-most-parts-of-kashmir/articleshow/67105157.cms
+VE,IN,2018-12-26,,"Pulwama, South Kashmir",False,False,Mobile,Full network,,https://thekashmirwalla.com/2018/12/caso-launched-in-multiple-awantipora-villages-mobile-internet-suspended/
+VE,IN,2018-12-29,,"Pulwama, South Kashmir",False,False,"Broadband, Mobile",Full network,,https://kashmir.today/encounter-update-two-militants-killed-clashes-erupt-internet-suspended/
+VE,IN,2019-01-01,2019-01-02,"Bhima Koregaon village, Pune district, Maharashtra state",False,False,"Broadband, Mobile",Full network,Ended,"https://www.indiatoday.in/india/video/bhima-koregaon-anniversary-internet-services-suspended-to-maintain-order-1421040-2019-01-01
+
+https://indianexpress.com/article/india/bhima-koregaon-anniversary-live-updates-chandrashekhar-azad-pune-police-elgaar-parishad-5517879/"
+VE,IN,2019-01-02,,"Pulwama, Jammu and Kashmir",False,False,"Broadband, Mobile",Full network,,https://www.newsx.com/national/pulwama-encounter-2-civilians-killed-in-clashes-with-security-forces-internet-suspended-complete-shutdown-in-the-district
+VE,IN,2019-01-03,,"Pulwama district, Jammu and Kashmir",False,False,Mobile,Full network,,https://www.newsx.com/national/pulwama-encounter-2-civilians-killed-in-clashes-with-security-forces-internet-suspended-complete-shutdown-in-the-district
+VE,IN,2019-01-05,,"Pulwama district, Jammu and Kashmir",False,False,Mobile,Full network,,"https://freepresskashmir.com/2019/01/05/search-operation-launched-in-tral-internet-suspended-in-pulwama/
+
+https://kashmirlife.net/tral-encounter-internet-services-suspended-in-pulwama-district-197179/"
+VE,IN,2019-01-08,2019-01-12,State of Tripura,False,False,Mobile,Full network,Ended,"https://www.hindustantimes.com/india-news/tripura-suspends-sms-mobile-internet-for-two-days-amid-protest-against-citizenship-bill/story-fcbvbBnJTYPU3dRAHQEsBK.html
+
+https://www.indiatoday.in/india/story/police-fire-at-protesters-of-citizenship-amendment-bill-mobile-internet-services-suspended-in-tripura-1427227-2019-01-09"
+VE,IN,2019-01-09,,"Pulwama district, Jammu and Kashmir",False,False,Mobile,Full network,,https://kashmirlife.net/internet-service-suspended-in-south-kashmirs-pulwama-197534/
+VE,IN,2019-01-12,,"Anantnag, Kulgam, and Shopian, Jammu and Kashmir",False,False,Mobile,Full network,,"https://www.greaterkashmir.com/news/kashmir/two-militants-killed-in-kulgam-gunfight-internet-snapped/
+
+https://freepresskashmir.com/2019/01/12/intense-clashes-erupt-near-kulgam-gunfight-site/
+
+https://greaterkashmir.com/news/kashmir/shutdown-in-south-kashmir-s-shopian-internet-remains-suspended/309507.html"
+VE,IN,2019-01-21,,"Pulwama and Budgam, Jammu and Kashmir",False,False,Mobile,Full network,,"https://www.greaterkashmir.com/news/kashmir/budgam-gunfight-shutdown-clashes-internet-blockade-in-pulwama/310298.html
+
+https://www.thedispatch.in/2-militants-killed-in-an-encounter-in-budgam/
+
+https://www.thekashmirwalla.com/2019/01/budgam-gunfight-clashes-erupt-mobile-internet-suspended-in-district/"
+VE,IN,2019-01-22,,"Shopian, jammu and Kashmir",False,False,Mobile,Full network,,https://kashmirlife.net/shopian-gunfight-internet-service-suspended-in-district-199382/
+VE,IN,2019-01-23,,"Baramulla, Jammu and Kashmir",False,False,Mobile,Full network,,https://www.greaterkashmir.com/news/kashmir/baramulla-gunfight-fallout-internet-suspended/310474.html
+VE,IN,2019-01-24,2019-01-25,"Kendrapara, Odisha",False,False,Mobile,Full network,Ended,"https://www.deccanherald.com/national/internet-services-suspended-714715.html
+
+http://www.millenniumpost.in/nation/internet-services-suspended-in-odishas-kpara-district-337819"
+VE,IN,2019-01-26,2019-01-27,Kashmir,False,False,Mobile,Full network,Ended,"http://www.uniindia.com/~/republic-day-mobile-internet-service-suspended-in-kashmir/States/news/1479446.html
+
+https://www.tribuneindia.com/news/jammu-kashmir/mobile-internet-services-suspended-in-kashmir-in-view-of-r-day/719570.html"
+VE,IN,2019-02-01,,"Pulwama and Shopian, Jammu and Kashmir",False,False,Mobile,Full network,,https://newsroompost.com/india/2-jem-militants-killed-in-jk-mobile-internet-facility-suspended-in-pulwama-and-shopian-districts/430493.html
+VE,IN,2019-02-03,2019-02-04,"Srinagar, jammu and Kashmir",False,False,Mobile,Full network,Ended,"https://www.thehindu.com/news/national/internet-services-snapped-in-srinagar-ahead-of-pms-visit/article26166768.ece
+
+https://kashmirlife.net/mobile-internet-services-restored-2-200598/"
+VE,IN,2019-02-06,,"Pulwama, Jammu and Kashmir",False,False,Mobile,Full network,,https://greaterkashmir.com/news/kashmir/internet-snapped-in-pulwama-after-lashkar-commander-killed-in-shootout/312042.html
+VE,IN,2019-02-10,,"Kulgam, Jammu and Kashmir",False,False,Mobile,Full network,,http://www.uniindia.com/3-militants-killed-in-ongoing-kulgam-encounter/north/news/1494948.html
+VE,IN,2019-02-12,2019-02-17,"Imphal and several other places, Manipur",False,False,Mobile,Full network,Ended,"https://scroll.in/latest/912917/citizenship-bill-to-be-tabled-in-rajya-sabha-prohibitory-orders-issued-in-imphal-ahead-of-protests
+
+http://www.uniindia.com/curfew-imposed-internet-service-suspended-as-stir-against-citizenship-bill-intensifies-in-manipur/east/news/1496777.html
+
+https://indianexpress.com/article/north-east-india/manipur/citizenship-bill-protests-curfew-imposed-in-imphal-mobile-internet-shut-across-manipur-5579751/"
+VE,IN,2019-02-12,,"Pulwama, Jammu and Kashmir",False,False,Mobile,Full network,,"http://www.uniindia.com/news/north/encounter-in-pulwama-2-militants-killed-two-jawans-martyred/1496802.html
+
+https://www.thehansindia.com/posts/index/Latest-News/2019-02-12/2-soldiers-militant-killed-in-JK-gunfight/493242"
+VE,IN,2019-02-12,2019-02-13,"Sawai Madhopur district, Rajasthan",False,False,"Broadband, Mobile",Full network,Ended,"https://scroll.in/latest/912977/rajasthan-gujjar-protests-internet-services-suspended-in-sawai-madhopur-district-till-wednesday
+
+https://www.newsnation.in/india-news/gujjar-community-stir-agitation-rajasthan-sawai-madhopur-trains-affected-internet-suspended-gurjar-kirori-singh-bainsla-chief-minister-ashok-gehlot-article-213872.html"
+VE,IN,2019-02-12,,"Pulwama district, Jammu and Kashmir",False,False,Mobile,Full network,,http://www.uniindia.com/news/north/encounter-in-pulwama-2-militants-killed-two-jawans-martyred/1496802.html
+VE,IN,2019-02-13,2019-02-14,"Aligarh district, Uttar pradesh",False,False,"Broadband, Mobile",Full network,Ended,"https://timesofindia.indiatimes.com/city/agra/internet-suspended-for-24-hours-in-aligarh-following-amu-clash/articleshow/67981464.cms
+
+https://www.indiatoday.in/india/story/amu-sedition-case-agitation-aligarh-1455057-2019-02-13"
+VE,IN,2019-02-14,2019-02-15,"Srinagar, South Kashmir, Kashmir Valley, Jammu and Kashmir",False,False,Mobile,Full network,Ended,"https://timesofindia.indiatimes.com/india/pulwama-attack-mobile-internet-shut-in-south-kashmir-speed-reduced-to-2g-level-in-srinagar/articleshow/67998777.cms
+https://www.firstpost.com/india/pulwama-attack-live-updates-internet-services-snapped-in-south-kashmir-cabinet-committee-on-security-to-meet-tomorrow-6087641.html"
+VE,IN,2019-02-15,2019-02-20,"Jammu, Jammu and Kashmir",False,False,Mobile,Full network,Ended,"https://economictimes.indiatimes.com/news/defence/curfew-continues-in-jammu-army-stages-flag-march-for-second-day/articleshow/68022622.cms
+
+https://www.indiatoday.in/india/video/curfew-in-jammu-till-evening-internet-services-remain-blocked-1458087-2019-02-17
+
+https://www.greaterkashmir.com/news/jammu/life-limping-back-to-normal-in-jammu-2/"
+VE,IN,2019-02-18,2019-02-19,"Pinglan, Pulwama district, Jammu and Kashmir",False,False,"Broadband, Mobile",Full network,Ended,https://www.newsnation.in/india-news/jk-major-among-4-army-men-killed-in-overnight-encounter-in-pulwamas-pinglan-internet-services-suspended--article-214466.html
+VE,IN,2019-02-22,,"Sopore, Jammu and Kashmir",False,False,"Broadband, Mobile",Full network,,https://indianexpress.com/article/india/sopore-encounter-live-updates-jammu-and-kashmir-5595723/
+VE,IN,2019-02-23,2019-03-01,"Itanagar, Arunachal Pradesh",False,False,"Broadband, Mobile",Full network,Ended,http://www.newindianexpress.com/nation/2019/feb/23/arunachal-prc-bandh-curfew-clamped-internet-services-suspended-after-mob-violence-1942771.html
+VE,IN,2019-02-23,,"Rajouri and Poonch, Jammu and Kashmir",False,False,Mobile,"Full network, Service-based",,"https://www.greaterkashmir.com/(X(1)S(pesdra55wmmyjbyqvfn0l545))/news/pir-panjal/mobile-internet-service-remains-suspended-in-rajouri-poonch/314087.html
+
+https://indianexpress.com/article/india/jk-section-144-in-poonch-rajouri-after-shops-vehicles-set-on-fire-5598369/"
+VE,IN,2019-03-01,,"Srinagar, Islamabad, Shopian, Pulwama and Kulgam districts of south Kashmir, Jammu and Kashmir",False,False,"Broadband, Mobile",Full network,,https://kashmirlife.net/high-speed-internet-services-suspended-in-kashmir-parts-2-203370/
+VE,IN,2019-03-01,,"Handwara and Sopore, north Kashmir",False,False,"Broadband, Mobile",Full network,,https://www.hindustantimes.com/india-news/three-security-personnel-killed-in-encounter-with-militants-in-jammu-and-kashmir-s-kupwara/story-aL0XNLboZ0CfJdZ2EPEddP.html
+VE,IN,2019-03-05,,"Mir Mohalla, Jammu and Kashmir",False,False,Mobile,Full network,,https://www.thedispatch.in/encounter-ensued-in-tral-mobile-data-suspended/
+VE,IN,2019-03-07,,"Handwara, Jammu and Kashmir",False,False,Mobile,Full network,,http://www.uniindia.com/militant-killed-in-kupwara-encounter-operation-on/north/news/1520689.html
+VE,IN,2019-03-10,,"Tral, Jammu and Kashmir",False,False,Mobile,Full network,,http://www.uniindia.com/news/north/tral-encounter-three-militants-dead-operations-on/1524591.html
+VE,IN,2019-03-16,,"Kulgam, Jammu and Kashmir",False,False,"Broadband, Mobile",Full network,,https://kashmirlife.net/yaripora-shootout-internet-services-suspended-in-kulgam-204731/
+VE,IN,2019-03-18,,"Pulwama, Jammu and Kashmir",False,False,Mobile,Full network,,http://www.uniindia.com/news/north/sf-launch-caso-in-pulwama-clashes-erupt/1532351.html
+VE,IN,2019-03-19,,"Srinagar, Budgam, Awantipora and adjoining areas, southern Pulwama district, Parts of Kashmir Valley, Jammu and Kashmir",False,False,Mobile,Full network,,"https://kashmirreader.com/2019/03/20/custodial-killing-of-school-teacher-kashmir-shuts-in-protest-train-services-mobile-internet-suspended/
+
+https://www.business-standard.com/article/news-ians/violence-as-man-dies-in-police-custody-in-srinagar-119031900621_1.html
+
+https://www.aljazeera.com/news/southasia/2019/03/clashes-kashmir-teacher-dies-police-custody-190319133729126.html
+
+https://sputniknews.com/asia/201903191073363413-kashmiri-youth-dies-custody/"
+VE,IN,2019-03-20,,"Shopian district, Jammu and Kashmir state",False,False,"Broadband, Mobile",Full network,,https://www.newsnation.in/india-news/encounter-breaks-out-between-security-forces-terrorists-in-jammu-and-kashmirs-shopian-district-article-217754.html
+VE,IN,2019-03-21,2019-03-22,"Sopore, Jammu and Kashmir",False,False,"Broadband, Mobile",Full network,Ended,"https://www.livemint.com/news/india/three-gunfights-on-in-kashmir-valley-1-militant-killed-1553161159704.html
+
+https://www.business-standard.com/article/news-ians/seven-killed-in-jammu-and-kashmir-gunfights-119032200268_1.html"
+VE,IN,2019-03-22,2019-03-24,"Shopian, Jammu and Kashmir",False,False,"Broadband, Mobile",Service-based,Ended,Facebook Transparency Report
+VE,IN,2019-03-28,2019-03-28,"Pulwama and Shopian, Jammu and Kashmir",False,False,"Broadband, Mobile",Full network,Ended,https://thekashmirwalla.com/2019/03/pulwama-shopian-shut-against-militant-killings-clashes-erupt-mobile-internet-suspended/
+VE,IN,2019-03-28,,"Kupwara, Jammu and Kashmir",False,False,"Broadband, Mobile",Full network,,http://www.uniindia.com/militant-killed-in-kupwara-high-hss-closed-internet-suspended/north/news/1543144.html
+VE,IN,2019-04-01,,"Lassipora area, Pulwama, Jammu and Kashmir",False,False,"Broadband, Mobile",Full network,,"https://www.newsx.com/national/pulwama-encounter-4-lashkar-terrorists-killed-3-security-personnel-injured-in-lassipora-area-internet-services-suspended
+
+http://www.ddinews.gov.in/national/jk%C2%A0four-terrorists-killed-encounter-pulwama"
+VE,IN,2019-04-01,2019-04-02,Punjab State,False,False,"Broadband, Mobile",Full network,Ended,https://www.dailypioneer.com/2018/state-editions/punjab-to-shut-down-today.html
+VE,IN,2019-04-03,2019-04-04,"Tarn Taran district, Punjab",False,False,"Broadband, Mobile",Full network,Ended,"https://www.indiatvnews.com/news/india-pakistan-s-drone-spotted-in-punjab-s-khemkaran-sector-blackout-ordered-internet-services-shut-512401
+
+https://www.newindianexpress.com/nation/2019/apr/04/pakistani-drone-which-entered-indian-airspace-in-punjab-shot-at-1960152.html"
+VE,JO,2018-12-20,2019-01-10,National,True,False,"Broadband, Mobile",Service-based,Ended,https://jordanopensource.org/technical-report/?fbclid=IwAR3l1XL4z7gqEOj8hRD9eVgzO-x04OBm1ECb6F7h530-lr9bKBl_eVPjYdU&utm_source=Social+Media+Exchange+%28SMEX%29+Newsletter&utm_campaign=eb2727b27b-EMAIL_CAMPAIGN_2019_07_11_10_20&utm_medium=email&utm_term=0_de3253d538-eb2727b27b-77191031
+VE,PK,2016-06-12,2021-12-28,Federally Administered Tribal Area (FATA),False,False,Mobile,Full network,Ended,"https://slate.com/technology/2017/08/the-internet-has-been-shut-down-in-pakistans-fata-for-more-than-a-year.html; https://www.digitalrightsmonitor.pk/mobile-internet-restored-in-former-fatas-kurram-agency/#:~:text=The%20internet%20in%20seven%20districts,border%20joining%20Pakistan%20and%20Afghanistan.;"
+VE,PK,2019-03-23,2019-03-23,Islamabad & Rawalpindi,False,False,Mobile,Full network,Ended,http://digitalrightsmonitor.pk/islamabad-under-partial-network-shutdown/

@@ -1,0 +1,93 @@
+{
+  "integrated_pairs": 117479,
+  "fresh_queue_pairs": 106734,
+  "fresh_queue_attempts": 106734,
+  "rename_retry_attempts": 21005,
+  "rename_retry_status_counts": {
+    "repo_unavailable": 20737,
+    "found": 268
+  },
+  "all_pairs_terminal": true,
+  "status_counts": {
+    "found": 96727,
+    "repo_unavailable": 20737,
+    "object_unavailable": 15
+  },
+  "successes_by_source": {
+    "census_api": 85714,
+    "legacy_cache": 10374,
+    "expanded_pilot": 344,
+    "rename_api": 268,
+    "july_pilot": 27
+  },
+  "status_by_original_cache_state": {
+    "cached_found": {
+      "found": 10374,
+      "object_unavailable": 0,
+      "repo_unavailable": 0
+    },
+    "cached_unavailable": {
+      "found": 58,
+      "object_unavailable": 0,
+      "repo_unavailable": 1818
+    },
+    "never_requested": {
+      "found": 86295,
+      "object_unavailable": 15,
+      "repo_unavailable": 18919
+    }
+  },
+  "qualifying_legacy_strict": 82190,
+  "resolved_negative_delay": 2307,
+  "resolved_missing_linked_author": 5152,
+  "live_historical_author_link_conflicts": 0,
+  "live_historical_committer_link_conflicts": 0,
+  "queue_repo_id_validation": {
+    "distinct_exact_event_name_joins": 96797,
+    "pairs_with_numeric_repo_id_from_exact_event": 106734,
+    "pairs_with_numeric_repo_id_from_unique_historical_name": 0,
+    "historical_repo_names_with_multiple_numeric_ids": 283
+  },
+  "source_lineage": {
+    "historical_universe": {
+      "name": "july-pre-pairs-absent-from-master.parquet",
+      "bytes": 7410772,
+      "sha256": "3746b6a1e55bd7da9724379f2ca1bbe9ee75effa2792e0f029b5ba3d2c3bcefe"
+    },
+    "legacy_cache": {
+      "name": "commit_metadata_graphql.parquet",
+      "bytes": 6146049,
+      "sha256": "90728e4cc27236106a294e02084495525d04a8f1900ab464ed2c7a70763b3d22"
+    },
+    "july_pilot": {
+      "name": "july-pilot-export.csv",
+      "bytes": 9193,
+      "sha256": "2abc7a04c372c3fbf77ddf692a828b5986849f6e9de256d81eca438fd20ebdf8"
+    },
+    "expanded_pilot": {
+      "name": "lookups.csv",
+      "bytes": 4591991,
+      "sha256": "ec0ee587ebbaa5e7a6ba4b52ef9ded4ae5694bf4ba06f63873be3e2bc116c6cd"
+    },
+    "census_queue": {
+      "name": "target-queue.csv",
+      "bytes": 8543992,
+      "sha256": "4de87addfc1de2b72be0f7f9fe563d7d1808ca1c9a8fa99f11b9bc78fdc6ef1a"
+    },
+    "gh_archive_features": {
+      "name": "features.parquet",
+      "bytes": 771038552,
+      "sha256": "287dbaa65a344ae0b7c2472efd370e0f44ee8039b33764e43fe3b3e3cf158549"
+    },
+    "census_api": {
+      "name": "api-lookups.csv",
+      "bytes": 26203028,
+      "sha256": "e809a6c847663dbdc5b9c630ec2bfb35e72aec1ab75cf7a0d95eecb9a8f375f8"
+    },
+    "rename_api": {
+      "name": "api-rename-lookups.csv",
+      "bytes": 2612806,
+      "sha256": "d1b305e95115fd43da57ab30219ada9235f56eddb17b6894d5df298bcd8097c2"
+    }
+  }
+}

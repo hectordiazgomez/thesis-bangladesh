@@ -1,0 +1,43 @@
+{
+  "feature_sha256": "287dbaa65a344ae0b7c2472efd370e0f44ee8039b33764e43fe3b3e3cf158549",
+  "frozen_roster_sha256": "d980545130ebe92960549c3565af799189397839136e18db447eebb3065b56b6",
+  "rule_window": [
+    "2024-01-01",
+    "2024-04-30"
+  ],
+  "thresholds": {
+    "minimum_actions": 1200,
+    "minimum_active_hours": 365,
+    "hours_per_near_continuous_day": 22,
+    "minimum_near_continuous_days": 10,
+    "actions_per_busy_minute": 4,
+    "minimum_busy_minutes": 500,
+    "minimum_days_with_activity_in_all_six_4h_utc_blocks": 10
+  },
+  "accounts_flagged": 36,
+  "stable_id_coverage": 82627,
+  "donor_pools": {
+    "strict": [
+      "LK",
+      "MA",
+      "PE",
+      "VN"
+    ],
+    "broad": [
+      "BR",
+      "GH",
+      "ID",
+      "IN",
+      "LK",
+      "MA",
+      "MY",
+      "NG",
+      "NP",
+      "PE",
+      "PH",
+      "TH",
+      "TN",
+      "VN"
+    ]
+  }
+}

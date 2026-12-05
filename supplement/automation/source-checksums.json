@@ -1,0 +1,10 @@
+{
+  "historical_commit": "eaae859421f1730dfabeac447c8a21d396c40274",
+  "source_sha256": {
+    "results/evidence_20261020/core_push_audit.csv": "f8724471d2375a9e9563abd8bbe5d840b64a8510996711b236a7b6ddf04da4da",
+    "results/evidence_20261020/core_pushes.parquet": "5b5e63bbfd17dc70bc47a8a7ac1ff24d55ce31f2a06b1c1dacd140c9ed8b2230",
+    "data/evidence_20261020/public_commits.jsonl": "9f46b7b53569d605a12f64ec2404d7ab90946daea566ac2bb8cbc34fdb6e1d7f",
+    "data/evidence_20261020/public_core_commit_diffs.jsonl": "3e3b45a96730649e3e764e7dbd20a59c8e7d7966bf16819984d3d4ac00adde3a"
+  },
+  "coding": "Assisted coding of push heads. Independent agreement was not assessed."
+}

@@ -1,0 +1,17 @@
+{
+  "source": "Earlier five-country January–April 2024 acquisition ZIP",
+  "source_event_member_sha256": "dd07d517fd7a00b4a592b49cbb95c58405b8d3b02857628420cd49884e931dae",
+  "source_rows": 601039,
+  "source_days": 121,
+  "source_dispositions": {
+    "qualifying_type_resolved_actor_key": 528810,
+    "other_event_type": 72229
+  },
+  "country_retained": [
+    "BR",
+    "CO",
+    "EG",
+    "IN",
+    "PE"
+  ]
+}
