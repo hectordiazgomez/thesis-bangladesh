@@ -12,11 +12,17 @@ robustness checks, and mechanism analysis for my economics thesis.
 
 ## December 2026 review manuscript
 
-**[Read the updated thesis (PDF)](paper/december-2026/thesis.pdf)**
+**[Read the final December thesis (PDF)](paper/december-2026/thesis.pdf)**
+
+The December thesis estimates a **−8.48 percentage-point gap** in daily public
+GitHub activity during July 18–23, 2024 (UTC). Activity averaged **1.39%** of
+eligible accounts in Bangladesh and **9.86%** in the synthetic control.
+The [published estimates](supplement/sample-activity/data/summary.csv) use
+eligibility fixed using January–April 2024 activity.
 
 The [LaTeX source](paper/december-2026/) builds with Tectonic or XeLaTeX. The
-[replication supplement](supplement/) includes the January–April eligibility
-design. The [Colombia extension](supplement/colombia-2019/) tests the Venezuela
+[replication supplement](supplement/) includes the data and code for the
+December analysis. The [Colombia extension](supplement/colombia-2019/) tests the Venezuela
 comparison with an expanded regional donor cohort.
 
 ## October 2026 referee manuscript and replication
@@ -55,18 +61,18 @@ records pending methodological decisions. Stage new versioned files, then run
 and retains known export provenance; a blank original_path means unknown or
 repository-created provenance, not an invented Google Drive location. The manifest's own byte-size fields are blank to avoid circular self-sizing.
 
-## Main empirical design
+## October 2026 empirical design
 
 The primary empirical design is Synthetic Control.
 
 The main outcome is observable productive GitHub activity among accounts
 associated with Bangladesh.
 
-Headline Synthetic Control result:
+The October synthetic-control estimate uses the May–July eligibility design.
 
 - Bangladesh during treatment: approximately 2.02%
 - Synthetic counterfactual: approximately 15.28%
-- ATT: approximately -13.26 percentage points
+- October estimate: approximately −13.26 percentage points
 - Relative change: approximately -86.8%
 
 The repository also contains:
@@ -90,7 +96,7 @@ Consolidated final result tables used for manuscript verification.
 
 `results/synthetic_control/`
 Synthetic-control, placebo, donor-weight, DiD, and related outputs.
-The canonical synthetic control now reproduces exactly from the stored
+The October synthetic control reproduces exactly from the stored
 country-day panel: `analysis/synthetic_control/01_reproduce_sc.py` refits the
 weights and stops unless the archived weights, ATT (-13.2559 pp), relative
 effect, RMSPEs, in-space placebos and leave-one-out estimates are reproduced.
@@ -183,7 +189,7 @@ Refreshing public GitHub metadata is optional, uses `requirements_evidence.txt`
 and authenticated `gh`, and is separate from offline reproduction. Historical
 objects that are now unavailable remain flagged.
 
-After generating the tables and figures, build the current paper with
+After generating the tables and figures, rebuild the October manuscript with
 `latexmk -xelatex main.tex` from `paper/latex/`.
 
 ## Interpretation
